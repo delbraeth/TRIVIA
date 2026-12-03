@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivia Night — December 3, 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f0f2f5; color:#1a1a2e; line-height:1.45; padding-bottom:40px; }
+  header { background:linear-gradient(135deg,#5b2a86,#9b1d64); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  header h1 { font-size:26px; letter-spacing:0.5px; }
+  header .date { font-size:14px; opacity:0.9; margin-top:3px; font-weight:600; }
+  .wrap { max-width:1180px; margin:0 auto; padding:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:16px; }
+  .card { background:#fff; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.08); overflow:hidden; border-top:5px solid #ccc; }
+  .card h2 { font-size:16px; padding:11px 16px; background:#fafafa; border-bottom:1px solid #eee; display:flex; align-items:center; gap:8px; }
+  .card .body { padding:12px 16px; font-size:14px; }
+  .card .body p { margin-bottom:7px; }
+  .card .body .q { font-weight:600; }
+  .card .body .a { color:#9b1d64; font-weight:700; }
+  ul { list-style:none; }
+  li { padding:5px 0; border-bottom:1px solid #f3f3f3; font-size:13.5px; }
+  li:last-child { border-bottom:none; }
+  .tag { display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; color:#fff; background:#9b1d64; padding:1px 6px; border-radius:3px; margin-right:6px; letter-spacing:0.5px; }
+  .reds { border-top-color:#c6011f; } .reds h2 { color:#c6011f; }
+  .nfl { border-top-color:#fb4f14; } .nfl h2 { color:#c13d0c; }
+  .box { border-top-color:#e8a317; } .box h2 { color:#b87800; }
+  .sports { border-top-color:#1565c0; } .sports h2 { color:#1565c0; }
+  .deaths { border-top-color:#555; } .deaths h2 { color:#444; }
+  .history { border-top-color:#2e7d32; } .history h2 { color:#2e7d32; }
+  .news { border-top-color:#00838f; } .news h2 { color:#00838f; }
+  .cap { border-top-color:#6a1b9a; } .cap h2 { color:#6a1b9a; }
+  .tv { border-top-color:#ad1457; } .tv h2 { color:#ad1457; }
+  .arts { border-top-color:#4527a0; } .arts h2 { color:#4527a0; }
+  .founded { border-top-color:#00695c; } .founded h2 { color:#00695c; }
+  .gen { border-top-color:#37474f; } .gen h2 { color:#37474f; }
+  .music { border-top-color:#1db954; } .music h2 { color:#179443; }
+  .reds-rec { font-size:46px; font-weight:800; color:#c6011f; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-rec { font-size:46px; font-weight:800; color:#fb4f14; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-team { text-align:center; font-size:15px; font-weight:700; color:#1a1a2e; margin-bottom:2px; }
+  .nfl-sub { text-align:center; font-size:13px; color:#555; margin-bottom:10px; }
+  .bengals-box { background:#fff8f4; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; font-size:13px; margin-top:10px; }
+  .next-row { background:#fff6f0; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#a33a08; margin-top:10px; }
+  .today-row { background:#fff4f4; border:1px solid #f2c9c9; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#8a0f1c; }
+  .sub { border-top:1px dashed #ddd; margin-top:12px; padding-top:10px; }
+  .sub h3 { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#b87800; margin-bottom:6px; }
+  .song-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,0.12);gap:8px;}
+  .song-row:last-of-type{border-bottom:none;}
+  .song-info{flex:1;min-width:0;}
+  .song-title{font-weight:700;font-size:14px;color:#1a1a2e;}
+  .song-meta{font-size:12px;color:rgba(0,0,0,0.55);margin-top:1px;}
+  .song-links{display:flex;gap:6px;flex-shrink:0;}
+  .song-links a{text-decoration:none;font-size:11px;font-weight:700;padding:4px 9px;border-radius:4px;white-space:nowrap;}
+  .song-links a.spotify{background:#1db954;color:#fff;}
+  .song-links a.apple{background:#fa233b;color:#fff;}
+  @media print { body { background:#fff; } .card { break-inside:avoid; box-shadow:none; border:1px solid #ddd; } }
+  .top3 { border-top-color:#ef6c00; } .top3 h2 { color:#e65100; }
+  .top3 h4 { font-size:13px; margin:10px 0 3px; color:#1a1a2e; }
+  .top3 h4:first-child { margin-top:0; }
+  .top3 h4 .src { font-weight:400; font-size:11px; color:#888; }
+  .top3 ol { margin:0 0 4px 20px; font-size:13.5px; }
+  .top3 ol li { border-bottom:none; padding:2px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🎯 Trivia Night</h1>
+    <div class="date">Reference Sheet — Thursday, December 3, 2026</div>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px;">
+    <a href="https://delbraeth.github.io/TRIVIA/states" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">STATES</a>
+    <a href="https://delbraeth.github.io/TRIVIA/presidents" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">PRESIDENTS</a>
+    <a href="https://delbraeth.github.io/tribond/" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">TRIBOND</a>
+    <div style="font-size: 24px;">🍺</div>
+  </div>
+</header>
+<!-- ARCHIVE-NAV -->
+<div style="background:rgba(0,0,0,0.35); padding:5px 24px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+  <span style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:rgba(255,255,255,0.4);">Archive</span>
+  <a href="./index.html" style="color:#fff; background:rgba(255,255,255,0.22); border:1px solid rgba(255,255,255,0.4); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:700; white-space:nowrap;">Today</a>
+  <a href="./thursday-trivia-2026-12-03.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 3</a>
+  <a href="./thursday-trivia-2026-12-02.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 2</a>
+  <a href="./thursday-trivia-2026-12-01.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 1</a>
+  <a href="./thursday-trivia-2026-11-30.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Nov 30</a>
+  <a href="./thursday-trivia-2026-11-27.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Nov 27</a>
+  <a href="./thursday-trivia-2026-11-26.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Nov 26</a>
+  <a href="./thursday-trivia-2026-11-25.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Nov 25</a>
+</div>
+
+
+<div class="wrap">
+<div class="grid">
+
+  <div class="card nfl">
+    <h2>🏈 NFL — Most Total Offense</h2>
+    <div class="body">
+      <div class="nfl-rec">419.5</div>
+      <div class="nfl-team">Detroit Lions — yards per game</div>
+      <div class="nfl-sub">4,615 total yards (2nd in total) · 11 games played</div>
+      <ul>
+        <li><span class="tag">1</span><strong>Detroit Lions</strong> — 419.5/g &nbsp;<span style="color:#777;">(4,615 yds, 11 GP)</span></li>
+        <li><span class="tag">2</span><strong>Chicago Bears</strong> — 400.5/g &nbsp;<span style="color:#777;">(4,406 yds, 11 GP)</span></li>
+        <li><span class="tag">3</span><strong>Los Angeles Rams</strong> — 395.2/g &nbsp;<span style="color:#777;">(4,347 yds, 11 GP)</span></li>
+        <li><span class="tag">4</span><strong>San Francisco 49ers</strong> — 394.6/g &nbsp;<span style="color:#777;">(4,341 yds, 11 GP)</span></li>
+        <li><span class="tag">5</span><strong>Kansas City Chiefs</strong> — 390.8/g &nbsp;<span style="color:#777;">(4,299 yds, 11 GP)</span></li>
+      </ul>
+      <p style="font-size:12px;color:#777;margin-top:4px;"><strong>Dallas (12 GP) leads in total yards with 4,674</strong> but is 6th per game. Week 13 opens <strong>tonight with No. 3 Rams hosting No. 5 Chiefs</strong>, 8:15 p.m. EST (Prime Video).</p>
+      <div class="bengals-box">
+        <strong>🐅 Bengals:</strong> <strong>377.8 yards per game, 9th</strong> in the NFL. <strong>4,156 total yards, 10th</strong> (11 games). Record: <strong>8–3</strong>.
+      </div>
+      <div class="next-row">Next: <strong>Sunday, Dec 6 at Cleveland Browns, 1:00 p.m. EST</strong> <span style="font-weight:400;">(CBS)</span></div>
+      <p style="font-size:11.5px;color:#777;margin-top:8px;">Source: ESPN team-stats endpoint (own offense only, splitId 0), pulled Thursday morning. ESPN's rank column matches.</p>
+    </div>
+  </div>
+
+  <div class="card box">
+    <h2>🎬 Box Office — This Week</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">#1</span><strong>The Hunger Games: Sunrise on the Reaping</strong> (Lionsgate). No. 1 again Monday and Tuesday, with <strong>$5.0M on Tuesday</strong>, bringing it to <strong>$239.8M domestic</strong> after 12 days. It made $56.7M over Thanksgiving weekend (Fri–Sun) and has topped <strong>$419M worldwide</strong>.</li>
+        <li>Through Tuesday: <span class="tag">#2</span><strong>Focker-In-Law</strong> $42.5M · <span class="tag">#3</span><strong>Hexed</strong> $33.6M · <span class="tag">#4</span><strong>Ebenezer</strong> $49.1M (19 days)</li>
+      </ul>
+      <p style="margin-top:9px;"><strong>Fun fact:</strong> This is <strong>Francis Lawrence's fifth Hunger Games film</strong>; he's directed every entry since <em>Catching Fire</em> (2013). Australian actor <strong>Joseph Zada</strong> plays 16-year-old Haymitch Abernathy, the role Woody Harrelson played as an adult.</p>
+      <div class="sub">
+        <h3>Coming This Weekend (Dec 4–6)</h3>
+        <ul>
+          <li><strong>Violent Night 2</strong> (Universal): David Harbour is back as the ass-kicking Santa, with Kristen Bell and Jared Harris joining.</li>
+          <li><strong>Behemoth!</strong> (Disney/Searchlight): Tony Gilroy directs Pedro Pascal in a music dramedy about a cellist who comes home to L.A.</li>
+          <li><strong>Elsinore</strong> (Focus Features): Andrew Scott and Olivia Colman star in a biographical drama.</li>
+          <li><strong>Ray Gunn</strong> (Netflix, limited theaters): Brad Bird's animated sci-fi noir, with Sam Rockwell and Scarlett Johansson.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <h2>🏆 Sports — Past 7 Days</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">NCAA</span>🏈 🏙️ <strong>UC fired Scott Satterfield</strong> on Nov 29 after a 42–10 loss at BYU. He went 21–28 in four seasons. Nic Cardwell is interim coach for the bowl game. ESPN reports UC is <strong>targeting Michigan defensive coordinator Jay Hill</strong>. Saturday's title games: <strong>SEC No. 1 Georgia vs. Texas</strong> (4 p.m. ET, ABC) and <strong>Big Ten Indiana vs. UCLA</strong>. On early signing day, Miami landed the No. 1 recruiting class for the first time since 2008.</li>
+        <li><span class="tag">NCAA</span>🏀 🏙️ <strong>Kentucky beat No. 2 Virginia 76–73</strong>, Duke beat No. 3 Florida 74–63 and Texas beat No. 7 Louisville 77–64 in the SEC/ACC Challenge. Locally, all three won at home on Wednesday: UC 75–53 over Monmouth, Xavier 96–68 over Texas Southern and Dayton 87–43 over Loyola (Md.). The <strong>Crosstown Shootout (UC vs. Xavier) is Saturday</strong>.</li>
+        <li><span class="tag">NFL</span>🏈 <strong>Thursday Night Football: Chiefs at Rams</strong>, 8:15 p.m. EST. Justin Herbert is back at limited practice but hasn't cleared concussion protocol. The Broncos returned to work mourning defensive line coach Jamar Cain.</li>
+        <li><span class="tag">MLS</span>⚽ 🏙️ <strong>FC Cincinnati plays at Charlotte FC in the East semifinals, Sunday, 12:00 p.m. ET</strong>. Out West, St. Louis City knocked out LAFC to reach its first conference semifinal, and San Jose beat Houston 3–1 to set up a semifinal with top seed Vancouver. Messi made the MLS Best XI for a third straight year.</li>
+        <li><span class="tag">NBA</span>🏀 <strong>Luka Dončić had 45 points</strong> in a triple-double as the Lakers beat the Pelicans 129–123. He's the first player with more than one career game of 45 points, 10 rebounds and 10 assists. <strong>Bones Hyland's jumper with 0.6 seconds left</strong> capped a comeback from 23 points down at halftime for a 124–122 Timberwolves win over the Clippers. The Suns are trading Jalen Green to New Orleans for Dejounte Murray. NBA Cup quarterfinals are Friday and Saturday.</li>
+        <li><span class="tag">NHL</span>🏒 <strong>Sidney Crosby, Evgeni Malkin and Kris Letang played their 1,040th game together</strong>, tying the NHL record for a trio, as Pittsburgh beat St. Louis 3–2.</li>
+        <li><span class="tag">MLB</span>⚾ Day 2 of the <strong>lockout</strong>. The union says it "won't be bullied" into a salary cap, and Rob Manfred still hopes for a full 2027 season.</li>
+        <li><span class="tag">Golf</span>⛳ <strong>Tiger Woods returns to competition</strong> today at his Hero World Challenge in Albany, Bahamas (Dec 3–6).</li>
+        <li><span class="tag">Tennis</span>🎾 <strong>Italy won its fourth straight Davis Cup</strong>: Musetti and Vavassori beat Alcaraz and Granollers in the deciding doubles. Jannik Sinner will miss the 2027 Australian Open after knee surgery.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card deaths">
+    <h2>🕯️ Notable Deaths — Past Week</h2>
+    <div class="body">
+      <ul>
+        <li>💰 <strong>Warren Buffett</strong>, 96 (Dec 1). The "Oracle of Omaha" ran Berkshire Hathaway from 1970, stepping down as CEO at the end of 2025 (Greg Abel succeeded him) and as chairman in 2026. He started buying the struggling New Bedford, Mass., textile mill in 1962 and turned it into a conglomerate. With Bill Gates he co-founded the Giving Pledge (2010), and he pledged 99% of his fortune to charity.</li>
+        <li>📺 <strong>Chi McBride</strong>, 65 (announced Dec 2). Principal Steven Harper on <em>Boston Public</em>, Capt. Lou Grover on CBS's <em>Hawaii Five-0</em>, Emerson Cod on <em>Pushing Daisies</em>, and a role in <em>The Terminal</em>.</li>
+        <li>🎷 <strong>Maceo Parker</strong>, 83 (Dec 1). Saxophonist for James Brown and the J.B.'s, then Parliament-Funkadelic. Brown's on-mic cue "Maceo, blow your horn!" made him famous.</li>
+        <li>🎬 <strong>Sir Michael Caine</strong>, 93 (Dec 1). Two-time Oscar winner; <em>Alfie</em>, <em>The Italian Job</em>, Alfred in Nolan's Batman films.</li>
+        <li>🤸 <strong>Mitsuo Tsukahara</strong>, 78 (Dec 1). Japanese gymnast with five Olympic golds (1968–76); the "Tsukahara" vault is named for him.</li>
+        <li>🐭 <strong>Sherry Alberoni</strong>, 79 (Dec 2). Original <em>Mickey Mouse Club</em> Mouseketeer and the voice of Alexandra Cabot on <em>Josie and the Pussycats</em>.</li>
+        <li>🏈 <strong>Oscar Reed</strong>, 82 (Dec 1). Running back for the Minnesota Vikings and Atlanta Falcons.</li>
+        <li style="color:#666;">Earlier this week: Mike Love, 85 (Beach Boys); Haloti Ngata, 42 (Ravens); Paul McGuinness, 75 (U2 manager); Thomas Noguchi, 99 (L.A.'s "coroner to the stars"); Doc Giffin, 98 (Arnold Palmer's longtime assistant).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card history">
+    <h2>📜 This Day in History — December 3</h2>
+    <div class="body">
+      <ul>
+        <li><strong>1818</strong> — <strong>Illinois became the 21st state</strong>.</li>
+        <li><strong>1967</strong> — <strong>Dr. Christiaan Barnard performed the first human heart transplant</strong> at Groote Schuur Hospital in Cape Town. The patient, 53-year-old Louis Washkansky, lived 18 days.</li>
+        <li><strong>1973</strong> — <strong>Pioneer 10 sent back the first close-up images of Jupiter</strong>. It was also the first spacecraft to cross the asteroid belt.</li>
+        <li><strong>1979</strong> — 🏙️ <strong>Eleven fans died in a crowd crush</strong> outside Cincinnati's Riverfront Coliseum before a Who concert. The tragedy led many cities to ban festival (general-admission) seating.</li>
+        <li style="color:#666;">Born today: Gilbert Stuart (1755), Joseph Conrad (1857), Andy Williams (1927), Jean-Luc Godard (1930), Ozzy Osbourne (1948), Daryl Hannah and Julianne Moore (1960), Katarina Witt (1965), Brendan Fraser (1968), Amanda Seyfried (1985).</li>
+      </ul>
+      <div class="sub">
+        <h3 style="color:#2e7d32;">🎉 National Days — Dec 3</h3>
+        <ul>
+          <li>🎉 <strong>National Roof Over Your Head Day</strong> · <strong>Make a Gift Day</strong> · <strong>National Green Bean Casserole Day</strong></li>
+          <li>🎉 <strong>International Day of Persons with Disabilities</strong> (UN) · International Day of Banks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card news">
+    <h2>📰 Current Events</h2>
+    <div class="body">
+      <ul>
+        <li>💰 <strong>Warren Buffett died at 96</strong>, Berkshire Hathaway announced on Tuesday (see Deaths).</li>
+        <li>🏛️ <strong>The Senate unanimously passed the Epstein Files Transparency Act II</strong>, which the House passed 419–9. It would let lawmakers, state prosecutors and Epstein's victims sue the Justice Department over records they say were wrongly withheld. The White House hasn't said whether the president will sign it.</li>
+        <li>⚖️ <strong>The Supreme Court heard arguments on state bans of AR-15-style rifles</strong>, which 11 states and D.C. have. The justices appeared closely divided.</li>
+        <li>💻 Nvidia CEO <strong>Jensen Huang testifies before the Senate Banking Committee today</strong>. Lawmakers say Nvidia's chief lawyer contradicted Huang's earlier testimony.</li>
+        <li>🇺🇦 <strong>Russian strikes killed at least 25 people across Ukraine</strong> and damaged the German embassy in Kyiv. At NATO, Secretary of State Rubio warned the war could spread.</li>
+        <li>🥫 <strong>The U.S. proposed its first federal definition of "ultra-processed" foods</strong>: products with artificial colors, chemical preservatives and certain sweeteners or thickeners. It's open for 30 days of public comment.</li>
+        <li>🇵🇬 <strong>Papua New Guinea's parliament voted 81–25 against independence for Bougainville</strong>, short of the three-quarters majority needed.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card top3">
+    <h2>🔟 Top 3 of the Top 10</h2>
+    <div class="body">
+      <h4>🏙️ Tallest Buildings in the World <span class="src">(architectural height, Wikipedia/CTBUH)</span></h4>
+      <ol>
+        <li><strong>Burj Khalifa</strong> (Dubai, UAE) — 829.8 m / 2,722 ft</li>
+        <li><strong>Merdeka 118</strong> (Kuala Lumpur, Malaysia) — 680.1 m / 2,231 ft</li>
+        <li><strong>Shanghai Tower</strong> (Shanghai, China) — 632 m / 2,073 ft</li>
+      </ol>
+      <h4>🎥 Highest-Grossing Films Worldwide <span class="src">(Box Office Mojo, lifetime)</span></h4>
+      <ol>
+        <li><strong><em>Avengers: Endgame</em></strong> (2019) — $2.943B</li>
+        <li><strong><em>Avatar</em></strong> (2009) — $2.924B</li>
+        <li><strong><em>Spider-Man: Brand New Day</em></strong> (2026) — $2.524B</li>
+      </ol>
+      <h4>👥 Most Populous Countries <span class="src">(latest official estimates)</span></h4>
+      <ol>
+        <li><strong>India</strong> — about 1.43 billion</li>
+        <li><strong>China</strong> — about 1.40 billion</li>
+        <li><strong>United States</strong> — about 342 million</li>
+      </ol>
+      <h4>💿 Billboard 200 Albums <span class="src">(chart dated Dec 5, 2026)</span></h4>
+      <ol>
+        <li><strong><em>Grand Theft Auto VI: The Album</em></strong> — Soundtrack</li>
+        <li><strong><em>you seem pretty sad for a girl so in love</em></strong> — Olivia Rodrigo</li>
+        <li><strong><em>PERFECT STORM</em></strong> (EP) — TOMORROW X TOGETHER</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card cap">
+    <h2>🌍 Capitals</h2>
+    <div class="body">
+      <p><span class="q">🇺🇿 What's the capital of Uzbekistan, Central Asia's largest city, which was largely rebuilt after a 1966 earthquake?</span><br><span class="a">Tashkent</span></p>
+      <p><span class="q">🇲🇿 Which African capital was called Lourenço Marques until 1976?</span><br><span class="a">Maputo, Mozambique</span></p>
+      <p><span class="q">🇿🇼 Zimbabwe's capital was called Salisbury until 1982. What is it called now?</span><br><span class="a">Harare</span></p>
+      <p><span class="q">🇳🇮 Which capital sits on a lake of the same name in Central America's largest country?</span><br><span class="a">Managua, Nicaragua</span></p>
+    </div>
+  </div>
+
+  <div class="card tv">
+    <h2>📺 Classic TV — Actors &amp; Roles</h2>
+    <div class="body">
+      <p><span class="q">Chi McBride played Lou Grover on the 2010 <em>Hawaii Five-0</em>. On the original <em>Hawaii Five-O</em> (1968–80), who played Steve McGarrett, the man who said "Book 'em, Danno"?</span><br><span class="a">Jack Lord</span></p>
+      <p><span class="q">On <em>Bonanza</em>, who played Eric "Hoss" Cartwright, the gentle giant of the Ponderosa?</span><br><span class="a">Dan Blocker</span></p>
+      <p><span class="q">"Whatchu talkin' 'bout, Willis?" Who played Arnold Jackson on <em>Diff'rent Strokes</em> (1978–86)?</span><br><span class="a">Gary Coleman</span></p>
+      <p><span class="q">Which British actress joined <em>Dynasty</em> in its second season (1981) as the scheming Alexis Carrington?</span><br><span class="a">Joan Collins</span></p>
+      <p><span class="q">Deep cut: who won a 1993 Emmy playing Sheriff Jimmy Brock of Rome, Wisconsin, on David E. Kelley's <em>Picket Fences</em>?</span><br><span class="a">Tom Skerritt</span></p>
+      <p><span class="q">On <em>Gilligan's Island</em>, who played Jonas Grumby, better known as the Skipper?</span><br><span class="a">Alan Hale Jr.</span></p>
+    </div>
+  </div>
+
+  <div class="card arts">
+    <h2>🎨 Arts &amp; Literature</h2>
+    <div class="body">
+      <p><span class="q">Which Polish-born novelist, born this day in 1857, wrote <em>Heart of Darkness</em>, in which Kurtz dies whispering "The horror! The horror!"?</span><br><span class="a">Joseph Conrad (born Józef Teodor Konrad Korzeniowski). He didn't learn English until his 20s.</span></p>
+      <p><span class="q">Lerner and Loewe's <em>Camelot</em> opened on Broadway this day in 1960. Which T.H. White novel was it based on?</span><br><span class="a"><em>The Once and Future King</em> (Richard Burton played Arthur, Julie Andrews played Guinevere)</span></p>
+      <p><span class="q">Which painter, born this day in 1755, made the unfinished George Washington portrait that's on the $1 bill?</span><br><span class="a">Gilbert Stuart (the "Athenaeum" portrait)</span></p>
+      <p><span class="q">Which Impressionist, who died this day in 1919, painted <em>Luncheon of the Boating Party</em> (1881)?</span><br><span class="a">Pierre-Auguste Renoir</span></p>
+      <p><span class="q">Warren Buffett called which 1949 book by his Columbia professor "by far the best book about investing ever written"? Name the book and author.</span><br><span class="a"><em>The Intelligent Investor</em>, Benjamin Graham</span></p>
+      <p><span class="q">This weekend's film <em>Elsinore</em> is named for the Danish castle where which Shakespeare tragedy is set?</span><br><span class="a"><em>Hamlet</em> (Kronborg Castle, Helsingør)</span></p>
+    </div>
+  </div>
+
+  <div class="card founded">
+    <h2>🏭 Founded &amp; Invented</h2>
+    <div class="body">
+      <p><span class="q">On Dec 3, 1992, engineer Neil Papworth sent the world's first text message from a PC to a Vodafone phone. What did it say?</span><br><span class="a">"Merry Christmas"</span></p>
+      <p><span class="q">Which game console launched in Japan on Dec 3, 1994? It grew out of a scrapped CD-ROM add-on deal with Nintendo.</span><br><span class="a">Sony PlayStation (engineer Ken Kutaragi, the "father of the PlayStation")</span></p>
+      <p><span class="q">French engineer Georges Claude unveiled which kind of lighting at the 1910 Paris Motor Show?</span><br><span class="a">Neon lighting</span></p>
+      <p><span class="q">Which IBM programming language, released in 1957, was created by a team led by John Backus, born this day in 1924?</span><br><span class="a">FORTRAN ("Formula Translation")</span></p>
+      <p><span class="q">Warren Buffett's favorite acquisition was a candy company founded in Los Angeles in 1921, which Berkshire bought in 1972 for $25 million. What's it called?</span><br><span class="a">See's Candies (named for founder Charles See; his mother Mary See's portrait is on the boxes)</span></p>
+      <p><span class="q">When Buffett started buying Berkshire Hathaway stock in 1962, what kind of business was it?</span><br><span class="a">A textile mill in New Bedford, Massachusetts. Buffett later called the purchase his biggest mistake.</span></p>
+    </div>
+  </div>
+
+  <div class="card gen">
+    <h2>🧩 General Trivia</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">Money</span>🏠 <strong>Warren Buffett lived for decades in the Omaha house he bought in 1958 for $31,500</strong>.</li>
+        <li><span class="tag">Money</span>🍽️ <strong>The record winning bid for lunch with Buffett was $19,000,100 in 2022</strong>. His charity auctions raised more than $53 million for San Francisco's GLIDE Foundation.</li>
+        <li><span class="tag">Space</span>🪐 <strong>Jupiter's moon Himalia was discovered on Dec 3, 1904</strong> by Charles Dillon Perrine at California's Lick Observatory. It's Jupiter's largest irregular moon.</li>
+        <li><span class="tag">Engineering</span>🌉 <strong>The Quebec Bridge</strong>, opened Dec 3, 1919, still has the <strong>world's longest cantilever span</strong> (549 m). It collapsed during construction in 1907 and again in 1916, killing 89 workers in all.</li>
+        <li><span class="tag">Sports</span>⛸️ <strong>Katarina Witt</strong>, born today in 1965, won back-to-back Olympic figure skating golds for East Germany, in 1984 and 1988.</li>
+        <li><span class="tag">Sports</span>🏃 <strong>Cuba's Alberto Juantorena</strong>, born today in 1950, is the only man to win <strong>both the 400 m and 800 m at the same Olympics</strong> (Montreal 1976).</li>
+        <li><span class="tag">Sports</span>⛷️ <strong>Franz Klammer</strong>, born today in 1953, won downhill gold at the 1976 Innsbruck Olympics, on home snow.</li>
+        <li><span class="tag">Film</span>🧜 In <em>Splash</em> (1984), <strong>Daryl Hannah's mermaid takes the name "Madison" from a Madison Avenue street sign</strong>, which helped make it a popular girls' name.</li>
+        <li><span class="tag">Film</span>🏆 <strong>Julianne Moore</strong>, born today in 1960, won Best Actress for <em>Still Alice</em> (2014) after four earlier nominations.</li>
+        <li><span class="tag">Music</span>🦇 <strong>Ozzy Osbourne</strong>, born today in 1948, died on July 22, 2025, about two weeks after Black Sabbath's farewell show, "Back to the Beginning," in Birmingham.</li>
+        <li><span class="tag">Gymnastics</span>🤸 <strong>Mitsuo Tsukahara</strong>, who died this week, gave his name to a vault, the "Tsuk." His son Naoya also won Olympic team gold for Japan in 2004.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card music">
+    <h2>🎵 Song &amp; Artist (1990–2010)</h2>
+    <div class="body">
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Billionaire</div>
+          <div class="song-meta">Travie McCoy feat. Bruno Mars · 2010 · <em>Lazarus</em> (for the Oracle of Omaha)</div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/2qPUnoasNe4Ep43emVXEig" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/billionaire-feat-bruno-mars/374419634?i=374419706" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Dreamer</div>
+          <div class="song-meta">Ozzy Osbourne · 2001 · <em>Down to Earth</em> (born today in 1948)</div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/78PKCefXwDLbl4FVO1Pjzh" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/dreamer/307631269?i=307631403" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Gotta Get Thru This</div>
+          <div class="song-meta">Daniel Bedingfield · 2001 · <em>Gotta Get Thru This</em> (born today in 1979; UK No. 1)</div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/747tpec1a0Hfqvj2za1pBs" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/gotta-get-thru-this-dnd-radio-edit/1444133988?i=1444134333" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Lay All Your Love On Me</div>
+          <div class="song-meta">Dominic Cooper &amp; Amanda Seyfried · 2008 · <em>Mamma Mia! The Movie Soundtrack</em> (Seyfried born today in 1985)</div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/74wySERHHxB8Ul9A0CNBla" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/lay-all-your-love-on-me/1440767912?i=1440768626" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Sunrise</div>
+          <div class="song-meta">Norah Jones · 2004 · <em>Feels Like Home</em> (for box office champ <em>Sunrise on the Reaping</em>)</div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/7zkLpY72g6lKQbiHDqri1S" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/sunrise/721258539?i=721258700" target="_blank">Apple</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
