@@ -22,6 +22,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 3 | Uzbekistan | Tashkent (largest city in Central Asia; rebuilt after 1966 earthquake) |
+| Dec 3 | Mozambique | Maputo (Lourenço Marques until 1976) |
+| Dec 3 | Zimbabwe | Harare (Salisbury until 1982) |
+| Dec 3 | Nicaragua | Managua (on Lake Managua; largest Central American country) |
 | Dec 2 | Estonia (closed Russian border this week) | Tallinn (UNESCO Old Town; Skype built there) |
 | Dec 2 | Mongolia | Ulaanbaatar (coldest national capital) |
 | Dec 2 | Burkina Faso | Ouagadougou (hosts FESPACO film festival) |
@@ -254,10 +258,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 10 | Bulgaria | Sofia (named for the 6th-c. Hagia Sophia church; motto "Grows but does not age") |
 | Sep 10 | Serbia | Belgrade ("white city"; Danube + Sava confluence; destroyed/rebuilt ~40 times) |
 | Sep 10 | Lebanon | Beirut (continuously inhabited ~5,000 years) |
-| Sep 9 | Ireland | Dublin (from Irish Dubh Linn, "black pool"; Viking settlement c. 841) |
-| Sep 9 | Romania | Bucharest (Palace of the Parliament — heaviest building on Earth) |
-| Sep 9 | Armenia | Yerevan (founded 782 BC as the fortress of Erebuni; older than Rome) |
-| Sep 9 | Honduras | Tegucigalpa (officially Tegucigalpa, M.D.C., merged with Comayagüela) |
 
 
 
@@ -269,6 +269,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Show | Character | Actor |
 |------|------|-----------|-------|
+| Dec 3 | Hawaii Five-O (1968–80) | Steve McGarrett | Jack Lord (Chi McBride tie-in: Lou Grover on 2010 reboot) |
+| Dec 3 | Bonanza (1959–73) | Eric "Hoss" Cartwright | Dan Blocker |
+| Dec 3 | Diff'rent Strokes (1978–86) | Arnold Jackson | Gary Coleman |
+| Dec 3 | Dynasty (1981–89) | Alexis Carrington | Joan Collins (joined season 2, 1981) |
+| Dec 3 | Picket Fences (1992–96) | Sheriff Jimmy Brock | Tom Skerritt (1993 Emmy) |
+| Dec 3 | Gilligan's Island (1964–67) | Jonas Grumby, the Skipper | Alan Hale Jr. |
 | Dec 2 | Batman (1966–68) | Alfred Pennyworth | Alan Napier (Michael Caine tie-in) |
 | Dec 2 | Jack the Ripper (1988 miniseries) | Insp. Frederick Abberline | Michael Caine (Golden Globe) |
 | Dec 2 | Hogan's Heroes (1965–71) | Col. Wilhelm Klink | Werner Klemperer (2 Emmys; son of Otto Klemperer) |
@@ -610,12 +616,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 10 | Designing Women (1986–93) | Julia Sugarbaker | Dixie Carter |
 | Sep 10 | Seinfeld (1989–98) | Cosmo Kramer | Michael Richards (based on Kenny Kramer) |
 | Sep 10 | Mad About You (1992–99) | Paul Buchman | Paul Reiser |
-| Sep 9 | McHale's Navy (1962–66) | Ensign Charles Parker | Tim Conway |
-| Sep 9 | Batman (1966–68) | The Riddler | Frank Gorshin |
-| Sep 9 | The Mod Squad (1968–73) | Linc Hayes | Clarence Williams III |
-| Sep 9 | Dragnet (1967–70) | Officer Bill Gannon | Harry Morgan (later Col. Potter, M*A*S*H) |
-| Sep 9 | Newhart (1982–90) | Larry (of Larry, Darryl & Darryl) | William Sanderson |
-| Sep 9 | China Beach (1988–91) | Nurse Colleen McMurphy | Dana Delany |
 
 
 
@@ -629,6 +629,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Topic / Question | Answer |
 |------|-----------------|--------|
+| Dec 3 | Heart of Darkness author born Dec 3, 1857 ("The horror!") | Joseph Conrad (Józef Korzeniowski) |
+| Dec 3 | Camelot (opened Dec 3, 1960) source novel | The Once and Future King, T.H. White |
+| Dec 3 | Unfinished Washington portrait on $1 bill; painter born Dec 3, 1755 | Gilbert Stuart (Athenaeum portrait) |
+| Dec 3 | Luncheon of the Boating Party; painter died Dec 3, 1919 | Pierre-Auguste Renoir |
+| Dec 3 | Book Buffett called best ever on investing | The Intelligent Investor, Benjamin Graham |
+| Dec 3 | Elsinore = castle setting of which Shakespeare play | Hamlet (Kronborg, Helsingør) |
 | Dec 2 | "La Divina," soprano born Dec 2, 1923 | Maria Callas |
 | Dec 2 | The Coronation of Napoleon (Louvre), Dec 2, 1804 | Jacques-Louis David |
 | Dec 2 | The Cider House Rules novel; Caine Oscar as Dr. Wilbur Larch | John Irving |
@@ -976,12 +982,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 10 | Samuel Langhorne Clemens' pen name | Mark Twain (riverboat call for two fathoms) |
 | Sep 10 | The Seagull / The Cherry Orchard / "Chekhov's gun" | Anton Chekhov |
 | Sep 10 | Appalachian Spring / Rodeo / Fanfare for the Common Man | Aaron Copland ("Hoe-Down" = Beef ad music) |
-| Sep 9 | The Arnolfini Portrait (1434) painter | Jan van Eyck ("Jan van Eyck was here" signed on the wall) |
-| Sep 9 | The Call of the Wild (1903) author | Jack London (from his Klondike year) |
-| Sep 9 | "Mother died today. Or maybe yesterday" opener | The Stranger (1942) — Albert Camus |
-| Sep 9 | "I, too, sing America" / "Harlem" poet | Langston Hughes |
-| Sep 9 | The Importance of Being Earnest (1895) playwright | Oscar Wilde |
-| Sep 9 | Brandenburg Concertos (1721) composer | Johann Sebastian Bach |
 
 
 
@@ -994,6 +994,17 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Category | Topic/Fact |
 |------|----------|-----------|
+| Dec 3 | Money | Buffett lived in Omaha house bought 1958 for $31,500 |
+| Dec 3 | Money | Buffett charity lunch record $19,000,100 (2022), GLIDE |
+| Dec 3 | Space | Himalia discovered Dec 3, 1904 by Perrine at Lick; Jupiter's largest irregular moon |
+| Dec 3 | Engineering | Quebec Bridge opened Dec 3, 1919; longest cantilever span 549 m; collapses 1907/1916 |
+| Dec 3 | Sports | Katarina Witt back-to-back Olympic golds 1984/1988 |
+| Dec 3 | Sports | Alberto Juantorena only man to win 400 & 800 at same Olympics (1976) |
+| Dec 3 | Sports | Franz Klammer 1976 Innsbruck downhill gold |
+| Dec 3 | Film | Splash: mermaid named Madison from Madison Avenue sign |
+| Dec 3 | Film | Julianne Moore Best Actress, Still Alice |
+| Dec 3 | Music | Ozzy Osbourne died July 22, 2025 after Back to the Beginning farewell |
+| Dec 3 | Gymnastics | Tsukahara vault; son Naoya 2004 team gold |
 | Dec 2 | Film | Michael Caine born Maurice Micklewhite; name from The Caine Mutiny marquee |
 | Dec 2 | Film | Caine on Jaws: The Revenge — "never seen it... seen the house it paid for" |
 | Dec 2 | Music | Thriller video premiered on MTV Dec 2, 1983; ~14 min; John Landis; first video in National Film Registry |
@@ -1628,20 +1639,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 10 | Weather | Lightning ~50,000°F, ~5x hotter than the sun's surface |
 | Sep 10 | Local (Cincinnati) | Roebling Suspension Bridge 1866, then world's longest; dry run for the Brooklyn Bridge |
 | Sep 10 | Reds bar-bet | #1 is retired for manager Fred Hutchinson (d. 1964) — the Fred Hutchinson Cancer Center's namesake |
-| Sep 9 | Space | No permanent "dark side" of the Moon — far side gets equal sunlight |
-| Sep 9 | Science | Metal feels colder than wood at the same temp because it conducts heat faster |
-| Sep 9 | Geography | Big/Little Diomede — US and Russia ~2.4 mi apart across the Date Line |
-| Sep 9 | Animals | Sharks (~450M yrs) predate trees (~350M yrs) |
-| Sep 9 | Body | Body heat in 30 min could boil a half-gallon of water |
-| Sep 9 | Food | Pound cake = 1 lb each butter, sugar, eggs, flour |
-| Sep 9 | Language | "Uncopyrightable" — longest common word with no repeated letters (15) |
-| Sep 9 | History | Betty White (b. Jan 1922) was born before sliced bread (1928) |
-| Sep 9 | Math | Zero has no Roman numeral |
-| Sep 9 | Sports | ~11 minutes of live-ball action in an NFL broadcast |
-| Sep 9 | Pop Culture | Simpsons' Springfield named for Springfield, Oregon |
-| Sep 9 | Weather | Raindrops are hamburger-bun shaped, not teardrops |
-| Sep 9 | Local (Cincinnati) | Nearly 400 sets of public outdoor hillside staircases |
-| Sep 9 | Reds bar-bet | 1990 Reds — only NL team to lead their division wire-to-wire, then swept the A's |
 
 
 
@@ -1653,6 +1650,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Calendar Date Used for "This Day in History" |
 |------|----------------------------------------------|
+| Dec 3 | December 3 (Illinois 21st state 1818; Barnard first human heart transplant, Louis Washkansky 1967; Pioneer 10 first close-up Jupiter images 1973; Who concert crowd crush at Riverfront Coliseum, Cincinnati, 11 killed 1979. Born: Gilbert Stuart, Joseph Conrad, Andy Williams, Godard, Ozzy Osbourne, Daryl Hannah, Julianne Moore, Katarina Witt, Brendan Fraser, Amanda Seyfried) |
 | Dec 2 | December 2 (Napoleon crowns himself at Notre-Dame 1804; Monroe Doctrine 1823; Senate censures McCarthy 67–22 1954; UAE formed 1971. Born: Seurat, Callas, Versace, Lucy Liu, Seles, Nelly Furtado, Britney Spears, Aaron Rodgers) |
 | Dec 1 | December 1 (Rosa Parks arrested in Montgomery 1955, 381-day boycott; Nancy Astor first woman seated in House of Commons 1919; Antarctic Treaty signed by 12 nations 1959; Channel Tunnel breakthrough 1990, Graham Fagg & Philippe Cozette) |
 | Nov 30 | November 30 (preliminary peace articles in Paris 1782; Scotland 0–0 England first international soccer match 1872; Crystal Palace fire 1936, 90th anniv; Hodges meteorite hits Ann Hodges, Sylacauga AL 1954; Barbados independence 1966, 60th anniv; births Swift 1667, Twain 1835, Churchill 1874) |
@@ -1711,7 +1709,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 14 | September 14 |
 | Sep 11 | September 11 |
 | Sep 10 | September 10 (Battle of Lake Erie 1813 — Perry's "We have met the enemy and they are ours"; first drunk-driving arrest, London cabbie George Smith 1897; Large Hadron Collider first beam 2008) |
-| Sep 9 | September 9 (Continental Congress names the nation "United States" 1776 — 250th anniv; California 31st state 1850; Elvis's first Ed Sullivan appearance 1956 — 70th anniv, ~60M viewers; Attica prison uprising begins 1971 — 55th anniv) |
 
 
 
@@ -1722,6 +1719,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | National Days |
 |------|--------------|
+| Dec 3 | National Roof Over Your Head Day; Make a Gift Day; National Green Bean Casserole Day; International Day of Persons with Disabilities; International Day of Banks |
 | Dec 2 | National Fritters Day; National Mutt Day; National Special Education Day; International Day for the Abolition of Slavery; UAE National Day; Lao National Day |
 | Dec 1 | Giving Tuesday; World AIDS Day; Rosa Parks Day; National Eat a Red Apple Day; National Pie Day; Romania's National Day; Portugal's Restoration of Independence Day |
 | Nov 30 | Cyber Monday; St. Andrew's Day; Computer Security Day; Barbados Independence Day (60th); National Mousse Day; Stay Home Because You're Well Day; Mason Jar Day; Personal Space Day; Bonifacio Day (Philippines) |
@@ -1780,7 +1778,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 14 | National Cream-Filled Donut Day; National Coloring Day; National Sober Day; National Boss/Employee Exchange Day; National Live Creative Day; National Virginia Day; I'm On Top Of It Day |
 | Sep 11 | Patriot Day & National Day of Service and Remembrance; National Hot Cross Bun Day; National Make Your Bed Day; Stand Up to Cancer Day; Popcorn Days (Sept 11–13) |
 | Sep 10 | National TV Dinner Day; National Swap Ideas Day; National School Picture Day; Blame It on the Large Hadron Collider Day; World Suicide Prevention Day; Teachers' Day (China) |
-| Sep 9 | National Teddy Bear Day; Care Bears Share Your Care Day; National "I Love Food" Day; National Wiener Schnitzel Day; National Grilled Chicken Day |
 
 
 ---
@@ -1793,6 +1790,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | List | Top 3 |
 |------|------|-------|
+| Dec 3 | Tallest buildings (evergreen) | Burj Khalifa 829.8 m; Merdeka 118 680.1 m; Shanghai Tower 632 m |
+| Dec 3 | Highest-grossing films worldwide, Box Office Mojo (evergreen) | Avengers: Endgame $2.943B; Avatar $2.924B; Spider-Man: Brand New Day $2.524B |
+| Dec 3 | Most populous countries (evergreen) | India ~1.43B; China ~1.40B; United States ~342M |
+| Dec 3 | Billboard 200, chart dated Dec 5, 2026 (current chart) | Grand Theft Auto VI: The Album (Soundtrack); you seem pretty sad for a girl so in love (Olivia Rodrigo); PERFECT STORM EP (TOMORROW X TOGETHER) |
 | Dec 2 | Longest-reigning monarchs, sovereign states (evergreen) | Louis XIV 72y 110d; Elizabeth II 70y 214d; Bhumibol (Rama IX) 70y 126d |
 | Dec 2 | Most Stanley Cups (evergreen) | Canadiens 24; Maple Leafs 13; Red Wings 11 |
 | Dec 2 | Most-spoken languages, Ethnologue 2026 (evergreen) | English 1.49B; Mandarin 1.18B; Hindi 611M |
@@ -1815,6 +1816,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 3 | First SMS, Dec 3, 1992 | "Merry Christmas," Neil Papworth to Vodafone |
+| Dec 3 | PlayStation launched in Japan Dec 3, 1994 | Sony; Ken Kutaragi; from scrapped Nintendo CD-ROM deal |
+| Dec 3 | Neon lighting, 1910 Paris Motor Show | Georges Claude |
+| Dec 3 | FORTRAN, IBM 1957 | John Backus (born Dec 3, 1924) |
+| Dec 3 | See's Candies, LA 1921 | Charles See; Berkshire bought 1972 for $25M |
+| Dec 3 | Berkshire Hathaway in 1962 | New Bedford, Mass. textile mill; Buffett's "biggest mistake" |
 | Dec 2 | Ford Model A unveiled Dec 2, 1927 | Replaced Model T after ~15 million built |
 | Dec 2 | Jarvik-7 artificial heart, Barney Clark Dec 2, 1982 | Robert Jarvik; Clark lived 112 days |
 | Dec 2 | First electric Christmas tree lights 1882 | Edward H. Johnson (Edison partner), 80 red/white/blue bulbs |
@@ -2162,12 +2169,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 10 | Life Savers | Clarence Crane, Cleveland chocolatier, 1912; hole from a pill press; father of poet Hart Crane |
 | Sep 10 | Popsicle | Frank Epperson, age 11, 1905; patented 1924 as the "Epsicle" |
 | Sep 10 | LaRosa's (Local) | 1954, Buddy LaRosa, Boudinot Ave., West Price Hill |
-| Sep 9 | 7-Eleven name origin | Southland Ice Co. 1927 Dallas; renamed 1946 for 7am–11pm hours |
-| Sep 9 | Silly Putty | James Wright, GE, 1943; Peter Hodgson put it in plastic eggs, 1950 |
-| Sep 9 | Pop-up toaster | Charles Strite, 1919, Minnesota factory mechanic |
-| Sep 9 | Scotch tape / name origin | Richard Drew, 3M, 1930; "Scotch" was an auto painter's insult about skimpy adhesive |
-| Sep 9 | First manned hot air balloon flight | Montgolfier brothers, Paris, Nov 1783 (test flight: sheep, duck, rooster) |
-| Sep 9 | Cincinnati Observatory (Local) | 1843 — oldest professional observatory in the US; John Quincy Adams laid the cornerstone in his last public speech; Mount Adams named for him |
 
 
 
@@ -2178,6 +2179,11 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Song | Artist | Year |
 |------|------|--------|------|
+| Dec 3 | Billionaire | Travie McCoy feat. Bruno Mars | 2010 |
+| Dec 3 | Dreamer | Ozzy Osbourne | 2001 |
+| Dec 3 | Gotta Get Thru This | Daniel Bedingfield | 2001 |
+| Dec 3 | Lay All Your Love On Me | Dominic Cooper & Amanda Seyfried | 2008 |
+| Dec 3 | Sunrise | Norah Jones | 2004 |
 | Dec 2 | Say It Right | Nelly Furtado | 2006 |
 | Dec 2 | Beautiful Day | U2 | 2000 |
 | Dec 2 | Whiskey Lullaby | Brad Paisley feat. Alison Krauss | 2004 |
@@ -2514,12 +2520,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 10 | Lose Yourself | Eminem | 2002 | 8 Mile |
 | Sep 10 | Meant to Live | Switchfoot | 2003 | The Beautiful Letdown |
 | Sep 10 | How to Save a Life | The Fray | 2005 | How to Save a Life |
-| Sep 9 | Only Wanna Be with You | Hootie & the Blowfish | 1994 | Cracked Rear View |
-| Sep 9 | One Headlight | The Wallflowers | 1996 | Bringing Down the Horse |
-| Sep 9 | Save Tonight | Eagle-Eye Cherry | 1997 | Desireless |
-| Sep 9 | Genie in a Bottle | Christina Aguilera | 1999 | Christina Aguilera |
-| Sep 9 | Absolutely (Story of a Girl) | Nine Days | 2000 | The Madding Crowd |
-| Sep 9 | Numb | Linkin Park | 2003 | Meteora |
 
 ---
 
@@ -2697,17 +2697,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 
 
-
-## September 9, 2026 (v61)
-
-| Section | Notes |
-|---------|-------|
-| Reds | 69–76, .476, 5th NL Central, 20.5 GB (MLB Stats API, standings + schedule endpoints). L2 streak, L10 5–5, 8.5 GB of the last WC. Tonight: at LAD, 10:10 p.m. ET. |
-| Box office | Spider-Man: Brand New Day #1, $18.25M (Sept 4–6 frame, -19%), $918.0M domestic in 38 days. Fun fact rotated to Coyote vs. Acme's tax-write-off shelving story (prior run used the $355M opening / 6-weekends fact). |
-| Sports | NFL opener tonight SEA-NE; Bengals open Sun vs TB (Open in Orange); MLB races + Misiorowski/Alvarez; US Open semi week; CFB week 2 (OSU at Texas); Solheim Cup at Bernardus Golf, Netherlands. |
-| Deaths | No new names surfaced for Sept 8–9; carried the Sept 2–6 set (Suhey, Dundee, Joe Morgan, Andy Williams, Steinem, Carla Jeffery). |
-| Current events | West Bank settlement-goods bans by France/Canada; Witkoff & Kushner in Kyiv after Moscow; US strikes on Iranian tankers; Houthi strikes on Saudi sites; Iceland summons US ambassador; Venice Film Festival wrap. |
-| NOTE | Ran WEDNESDAY Sept 9 — task continues to fire on non-Thursdays. Sept 9 not previously used for This Day in History. Michelangelo was swapped out of Arts (used Aug 13) for Bach; Rage Against the Machine and Lit were dropped from the music card because their studio tracks are not in the US iTunes catalog — replaced with Save Tonight. All 6 Spotify IDs verified via the public oEmbed endpoint; Apple IDs from the iTunes Search API. Pruned Jun 17 rows (past the 12-week window) and thursday-trivia-2026-08-28.html per the 7-file archive window. |
 
 ## September 10, 2026 (v62)
 
@@ -3476,4 +3465,19 @@ MLB lockout began 12:01 a.m. ET Dec 2 (10th work stoppage, first since 2021–22
 ### Notes
 Run fired Wednesday Dec 2, 2026 (~12:02 UTC); header dated Wednesday, December 2, 2026. Dec 2 not previously used for This Day in History. Built from the Dec 1 local log; the Nov 30 and Dec 1 sheets and log entries had not reached the repo (remote HEAD was the Nov 27 cleanup), so both sheets were published to the archive in this run. 5 songs: Spotify IDs from artist embed pages (Kirk Franklin artist ID via Wikidata P1902), all oEmbed-verified; Apple IDs from the iTunes Search API (device shell; cloud returned 403). Cloud git push refused by the session git proxy; pushed from the connected device shell. Pruned table rows dated before Sep 9 and the Sep 8 per-run section.
 
-_Last updated: December 2, 2026_
+
+## December 3, 2026 (v120)
+
+### NFL
+ESPN byteam 2026, splitId 0, pulled Thu Dec 3 (no games since MNF; unchanged): Detroit Lions 419.5 yds/g (4,615 total, 11 GP, 2nd in total); top 5 Lions / Bears 400.5 (4,406, 11) / Rams 395.2 (4,347, 11) / 49ers 394.6 (4,341, 11) / Chiefs 390.8 (4,299, 11). Cowboys No. 1 total 4,674 (12 GP, 6th per game). Bengals 377.8 yds/g 9th, 4,156 total 10th, 8–3. Next: Sun Dec 6 at CLE 1 p.m. EST, CBS (ESPN schedule API). TNF tonight KC at LAR 8:15 EST. ESPN rank arrays matched.
+
+### Box Office
+Box Office Mojo daily: Sunrise on the Reaping No. 1 Mon $3.53M, Tue $5.03M; $239.75M domestic through Tue Dec 1 (12 days); $56.7M Thanksgiving 3-day; $419M+ WW. Focker-In-Law $42.5M; Hexed $33.6M; Ebenezer $49.1M. Fun fact used: Francis Lawrence's fifth Hunger Games film; Joseph Zada as young Haymitch. Coming Dec 4–6 (BOM calendar): Violent Night 2 (Universal), Behemoth! (Disney/Searchlight), Elsinore (Focus), Ray Gunn (Netflix, limited).
+
+### Sports / Deaths / Current Events
+UC fired Scott Satterfield Nov 29 (21–28; Nic Cardwell interim); UC targeting Michigan DC Jay Hill. SEC title Georgia–Texas Sat 4 ET ABC; Big Ten Indiana–UCLA; Miami No. 1 recruiting class. CBB: Kentucky 76–73 No. 2 Virginia; Duke 74–63 No. 3 Florida; Texas 77–64 No. 7 Louisville; UC 75–53 Monmouth, Xavier 96–68 Texas Southern, Dayton 87–43 Loyola MD; Crosstown Shootout Sat. MLS: FCC at Charlotte Sun 12 ET; St. Louis City beat LAFC; San Jose 3–1 Houston; Messi Best XI. NBA: Luka 45-pt triple-double, LAL 129–123 NOP; Hyland winner, MIN 124–122 LAC from 23 down; Jalen Green to NOP for Dejounte Murray. NHL: Crosby/Malkin/Letang 1,040th game together (ties record), PIT 3–2 STL. MLB lockout day 2. Tiger Woods returns at Hero World Challenge. Italy won Davis Cup (4th straight). Deaths: Warren Buffett 96 (Dec 1), Chi McBride 65, Maceo Parker 83, Michael Caine 93, Mitsuo Tsukahara 78, Sherry Alberoni 79, Oscar Reed 82; recap Mike Love, Haloti Ngata, Paul McGuinness, Thomas Noguchi, Doc Giffin. News: Buffett death; Senate passed Epstein Files Transparency Act II unanimously (House 419–9); SCOTUS AR-15 ban arguments; Jensen Huang Senate Banking testimony; Russian strikes kill 25+, German embassy in Kyiv damaged; first federal ultra-processed food definition proposed; PNG parliament rejects Bougainville independence 81–25.
+
+### Notes
+Run fired Thursday Dec 3, 2026 (~12:02 UTC); header dated Thursday, December 3, 2026. Dec 3 not previously used for This Day in History. Buffett's Dec 1 death was not on the Dec 2 sheet; led today's deaths card. 5 songs: Spotify IDs from artist embed pages (Wikidata P1902 artist IDs), all oEmbed-verified; Apple IDs from the iTunes Search/Lookup API (device shell). Montell Jordan and Love Spit Love dropped (no Spotify artist ID / not on Apple Music). Cloud git push refused by the session git proxy; pushed from the connected device shell. Pruned table rows dated Sep 9 and the Sep 9 per-run section.
+
+_Last updated: December 3, 2026_
