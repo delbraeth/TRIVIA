@@ -22,6 +22,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 16 | Namibia | Windhoek (geographic center; between Namib and Kalahari) |
+| Dec 16 | Slovenia | Ljubljana (dragon symbol; Dragon Bridge) |
+| Dec 16 | Papua New Guinea | Port Moresby (800+ languages) |
+| Dec 16 | Eritrea | Asmara (UNESCO Italian modernist city; Fiat Tagliero station) |
 | Dec 16 | Turkmenistan | Ashgabat (Guinness record for most white-marble buildings) |
 | Dec 16 | Brunei | Bandar Seri Begawan (Kampong Ayer water village on stilts) |
 | Dec 16 | Jamaica | Kingston (Bob Marley Museum; replaced Spanish Town 1872) |
@@ -269,6 +273,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Show | Character | Actor |
 |------|------|-----------|-------|
+| Dec 16 | Mister Ed (1961–66) | Wilbur Post | Alan Young |
+| Dec 16 | The Rifleman (1958–63) | Lucas McCain | Chuck Connors |
+| Dec 16 | Kolchak: The Night Stalker (1974–75) | Carl Kolchak | Darren McGavin (also A Christmas Story dad) |
+| Dec 16 | Eight Is Enough (1977–81) | Tom Bradford | Dick Van Patten |
+| Dec 16 | Airwolf (1984–86) | Stringfellow Hawke | Jan-Michael Vincent |
+| Dec 16 | Coach (1989–97) | Hayden Fox | Craig T. Nelson |
 | Dec 16 | The Green Hornet (1966–67) | Kato | Bruce Lee |
 | Dec 16 | Combat! (1962–67) | Sgt. Chip Saunders | Vic Morrow |
 | Dec 16 | The Partridge Family (1970–74) | Keith Partridge | David Cassidy (Shirley Jones his real stepmother) |
@@ -629,6 +639,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Topic / Question | Answer |
 |------|-----------------|--------|
+| Dec 16 | "Yes, Virginia, there is a Santa Claus" 1897 editorial newspaper | The (New York) Sun (Virginia O'Hanlon, 8) |
+| Dec 16 | "Silent Night" first performed Christmas Eve 1818, Oberndorf — country | Austria (Gruber music, Mohr words) |
+| Dec 16 | The Hunters in the Snow (1565) painter | Pieter Bruegel the Elder |
+| Dec 16 | "White Christmas" songwriter; Crosby best-selling single | Irving Berlin |
+| Dec 16 | 1922 book where a stuffed toy becomes "Real" | The Velveteen Rabbit (Margery Williams) |
+| Dec 16 | "Ring out, wild bells" poet, In Memoriam A.H.H. (1850) | Alfred, Lord Tennyson |
 | Dec 16 | Philip K. Dick (born Dec 16, 1928) novel Do Androids Dream of Electric Sheep? became which 1982 film | Blade Runner |
 | Dec 16 | Noël Coward (born Dec 16, 1899) 1941 comedy, ghost of first wife Elvira | Blithe Spirit |
 | Dec 16 | Huckleberry Finn: man escaping slavery who travels with Huck | Jim |
@@ -994,6 +1010,16 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Category | Topic/Fact |
 |------|----------|-----------|
+| Dec 16 | Animals | Reindeer eyes change from gold (summer) to blue (winter) |
+| Dec 16 | History | Christmas banned in Massachusetts 1659–1681, 5-shilling fine |
+| Dec 16 | Geography | Santa's Canada Post postal code H0H 0H0 |
+| Dec 16 | Science | Wilson "Snowflake" Bentley first snowflake photo 1885, 5,000+ |
+| Dec 16 | Film | It's a Wonderful Life lost money; copyright lapsed 1974 |
+| Dec 16 | Words | Mistletoe "dung on a twig" etymology |
+| Dec 16 | Aviation | Wright brothers first flight Dec 17, 1903: 120 ft, 12 s, shorter than 747 wingspan |
+| Dec 16 | Words | Xmas: X is Greek chi for Christos |
+| Dec 16 | Sports | Golf balls have 300–500 dimples |
+| Dec 16 | Places | North Pole, Alaska: candy-cane streetlights, Santa Claus House |
 | Dec 16 | History | Boston Tea Party tea largely Bohea black tea from Fujian, China |
 | Dec 16 | Geography | Bahrain's "Tree of Life," ~400-year-old mesquite in the desert |
 | Dec 16 | Animals | Belgica antarctica, wingless midge ~6 mm, Antarctica's largest purely land animal |
@@ -1625,6 +1651,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Calendar Date Used for "This Day in History" |
 |------|----------------------------------------------|
+| Dec 16 | December 16, evening rerun (Cromwell Lord Protector 1653; Great White Fleet departs Hampton Roads 1907; United/TWA mid-air collision over NYC, 134 dead 1960; Operation Desert Fox begins 1998) |
 | Dec 16 | December 16 (Boston Tea Party, 342 chests 1773; Battle of the Bulge begins 1944; Pakistan surrenders in Dhaka, Bangladesh Victory Day 1971; Kazakhstan last Soviet republic to declare independence 1991. Born: Beethoven, Jane Austen, Noël Coward, Margaret Mead, Arthur C. Clarke, Philip K. Dick, Liv Ullmann, Billy Gibbons, Benjamin Bratt) |
 | Dec 15 | December 15 (Bill of Rights ratified, Virginia 1791; Sitting Bull killed at Standing Rock 1890; Gone with the Wind premiere, Loew's Grand Atlanta, Hattie McDaniel barred 1939; Gemini 6A/7 first crewed rendezvous 1965. Born: Gustave Eiffel, J. Paul Getty, Tim Conway, Don Johnson) |
 | Dec 14 | December 14 (George Washington died at Mount Vernon 1799; Alabama 22nd state 1819; Planck quantum theory 1900; Amundsen reaches South Pole 1911. Born: Nostradamus, Tycho Brahe, Spike Jones, Patty Duke, Vanessa Hudgens) |
@@ -1694,6 +1721,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | National Days |
 |------|--------------|
+| Dec 16 | National Chocolate-Covered Anything Day; Barbie and Barney Backlash Day; Las Posadas begins; Bahrain National Day; Victory Day (Bangladesh) — evening rerun, same day |
 | Dec 16 | National Chocolate-Covered Anything Day; Barbie and Barney Backlash Day; Las Posadas begins; Bahrain National Day; Kazakhstan Independence Day; Victory Day (Bangladesh); Day of Reconciliation (South Africa) |
 | Dec 15 | National Cupcake Day; Bill of Rights Day; International Tea Day; Cat Herders Day; National Wear Your Pearls Day; Kingdom Day (Netherlands) |
 | Dec 14 | Monkey Day; National Bouillabaisse Day; National Alabama Day; Martyred Intellectuals Day (Bangladesh) |
@@ -1765,6 +1793,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | List | Top 3 |
 |------|------|-------|
+| Dec 16 | Longest bridges by total length (evergreen) | Danyang–Kunshan 164.8 km; Changhua–Kaohsiung 157.3 km; Kita–Yaita 114.4 km |
+| Dec 16 | Busiest airports by passengers, ACI World 2025 (evergreen) | Atlanta 106.3M; Dubai 95.2M; Tokyo Haneda 91.7M |
+| Dec 16 | Most men's Grand Slam singles titles through 2026 (evergreen) | Djokovic 24; Nadal 22; Federer 20 |
+| Dec 16 | Netflix US Top 10 TV, week of Dec 7–13, 2026 (current chart) | The Murder of JonBenét Ramsey (limited series); Trinity S1; The Hunting Wives S2 |
 | Dec 16 | Deepest lakes by maximum depth (evergreen) | Baikal 1,642 m; Tanganyika 1,470 m; Caspian Sea 1,025 m |
 | Dec 16 | Most FIFA World Cup titles through 2026 (evergreen) | Brazil 5; Germany 4; Italy 4 (Spain won 2026, its 2nd) |
 | Dec 16 | Longest-running Broadway shows, Broadway League May 2026 (evergreen) | Phantom of the Opera 13,981; Chicago 11,632; The Lion King 11,257 |
@@ -1827,6 +1859,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 16 | Term Hasbro used for G.I. Joe (1964) instead of "doll" | Action figure |
+| Dec 16 | Game invented by student John Spinello, rights sold for $500 | Operation (Milton Bradley, 1965) |
+| Dec 16 | 1983 block-stacking game named from Swahili "to build" | Jenga (Leslie Scott) |
+| Dec 16 | Antonio Pasin's 1917 Chicago wagon company renamed 1930 | Radio Flyer |
+| Dec 16 | Dolls behind Christmas 1983 shopping riots, created as "Little People" | Cabbage Patch Kids (Xavier Roberts) |
+| Dec 16 | City of first Salvation Army red kettle, Capt. Joseph McFee 1891 | San Francisco |
 | Dec 16 | First electric Christmas tree lights, 1882, 80 red/white/blue bulbs in NYC home | Edward H. Johnson (Edison partner) |
 | Dec 16 | 7 Up 1929 "Bib-Label Lithiated Lemon-Lime Soda" ingredient until 1948 | Lithium (lithium citrate) |
 | Dec 16 | Tinsel, Nuremberg c. 1610, original material | Real silver, hammered thin |
@@ -2190,6 +2228,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Song | Artist | Year |
 |------|------|--------|------|
+| Dec 16 | Under the Bridge | Red Hot Chili Peppers | 1991 |
+| Dec 16 | Grown-Up Christmas List | Amy Grant | 1992 |
+| Dec 16 | Christmas Eve / Sarajevo 12/24 | Trans-Siberian Orchestra | 1996 |
+| Dec 16 | Song 2 | Blur | 1997 |
+| Dec 16 | No Scrubs | TLC | 1999 |
+| Dec 16 | Hollaback Girl | Gwen Stefani | 2005 |
 | Dec 16 | Enter Sandman | Metallica | 1991 |
 | Dec 16 | Mr. Jones | Counting Crows | 1993 |
 | Dec 16 | This Kiss | Faith Hill | 1998 |
@@ -3502,4 +3546,6 @@ Sports: Bengals 30–20 KC, at CAR Sun; UC Fifth Third Arena renamed Herche Aren
 ### Notes
 Run fired Wednesday Dec 16, 2026 (~13:30 UTC; scheduled 12:01); header dated Wednesday, December 16, 2026. Dec 16 not previously used for This Day in History. The Dec 11, Dec 14 and Dec 15 sheets existed only in the local trivia folder (remote HEAD was the Dec 10 cleanup, despite the Dec 15 note); all three published to the archive with this run, and this log is built on the local Dec 15 copy. Netflix TSV had a new week (ending Dec 13), so Netflix Films used. 6 songs: Spotify IDs from artist embed pages (Wikidata P1902 artist IDs), all oEmbed-verified; Apple IDs from the iTunes Search API. Coldplay "Christmas Lights" dropped (no Spotify ID found); replaced by "Lose Yourself." Cloud git push refused by the session git proxy; pushed from the connected device shell. Pruned table rows and per-run sections dated before Sep 23.
 
-_Last updated: December 16, 2026_
+Evening rerun, Wednesday Dec 16, 2026 (~22:12 UTC, task re-created and fired 22:11–22:12 UTC); replaced the morning Dec 16 sheet (commit 47852f7) with a fresh one at the same filename. Live sections refreshed (new deaths: José E. Serrano, Pasqual Maragall, Monte Moore; new news: SCOTUS takes Carroll appeal, Kyiv strike/POW swap, Klarna FTC settlement). NFL: Lions 412.3 yds/g leader; Bengals 376.4 yds/g, 9th (ESPN byteam, splitId 0, all teams 13 GP); next game Sun Dec 20 at Carolina 1:00 p.m. EST (FOX). Spotify IDs from kworb artist song pages, all oEmbed-verified; Apple IDs from iTunes Search API. Netflix TV chart used.
+
+_Last updated: December 16, 2026 (evening)_
