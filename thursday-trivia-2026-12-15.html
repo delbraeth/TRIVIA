@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivia Night — December 15, 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f0f2f5; color:#1a1a2e; line-height:1.45; padding-bottom:40px; }
+  header { background:linear-gradient(135deg,#5b2a86,#9b1d64); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  header h1 { font-size:26px; letter-spacing:0.5px; }
+  header .date { font-size:14px; opacity:0.9; margin-top:3px; font-weight:600; }
+  .wrap { max-width:1180px; margin:0 auto; padding:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:16px; }
+  .card { background:#fff; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.08); overflow:hidden; border-top:5px solid #ccc; }
+  .card h2 { font-size:16px; padding:11px 16px; background:#fafafa; border-bottom:1px solid #eee; display:flex; align-items:center; gap:8px; }
+  .card .body { padding:12px 16px; font-size:14px; }
+  .card .body p { margin-bottom:7px; }
+  .card .body .q { font-weight:600; }
+  .card .body .a { color:#9b1d64; font-weight:700; }
+  ul { list-style:none; }
+  li { padding:5px 0; border-bottom:1px solid #f3f3f3; font-size:13.5px; }
+  li:last-child { border-bottom:none; }
+  .tag { display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; color:#fff; background:#9b1d64; padding:1px 6px; border-radius:3px; margin-right:6px; letter-spacing:0.5px; }
+  .reds { border-top-color:#c6011f; } .reds h2 { color:#c6011f; }
+  .nfl { border-top-color:#fb4f14; } .nfl h2 { color:#c13d0c; }
+  .box { border-top-color:#e8a317; } .box h2 { color:#b87800; }
+  .sports { border-top-color:#1565c0; } .sports h2 { color:#1565c0; }
+  .deaths { border-top-color:#555; } .deaths h2 { color:#444; }
+  .history { border-top-color:#2e7d32; } .history h2 { color:#2e7d32; }
+  .news { border-top-color:#00838f; } .news h2 { color:#00838f; }
+  .cap { border-top-color:#6a1b9a; } .cap h2 { color:#6a1b9a; }
+  .tv { border-top-color:#ad1457; } .tv h2 { color:#ad1457; }
+  .arts { border-top-color:#4527a0; } .arts h2 { color:#4527a0; }
+  .founded { border-top-color:#00695c; } .founded h2 { color:#00695c; }
+  .gen { border-top-color:#37474f; } .gen h2 { color:#37474f; }
+  .music { border-top-color:#1db954; } .music h2 { color:#179443; }
+  .reds-rec { font-size:46px; font-weight:800; color:#c6011f; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-rec { font-size:46px; font-weight:800; color:#fb4f14; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-team { text-align:center; font-size:15px; font-weight:700; color:#1a1a2e; margin-bottom:2px; }
+  .nfl-sub { text-align:center; font-size:13px; color:#555; margin-bottom:10px; }
+  .bengals-box { background:#fff8f4; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; font-size:13px; margin-top:10px; }
+  .next-row { background:#fff6f0; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#a33a08; margin-top:10px; }
+  .today-row { background:#fff4f4; border:1px solid #f2c9c9; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#8a0f1c; }
+  .sub { border-top:1px dashed #ddd; margin-top:12px; padding-top:10px; }
+  .sub h3 { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#b87800; margin-bottom:6px; }
+  .song-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,0.12);gap:8px;}
+  .song-row:last-of-type{border-bottom:none;}
+  .song-info{flex:1;min-width:0;}
+  .song-title{font-weight:700;font-size:14px;color:#1a1a2e;}
+  .song-meta{font-size:12px;color:rgba(0,0,0,0.55);margin-top:1px;}
+  .song-links{display:flex;gap:6px;flex-shrink:0;}
+  .song-links a{text-decoration:none;font-size:11px;font-weight:700;padding:4px 9px;border-radius:4px;white-space:nowrap;}
+  .song-links a.spotify{background:#1db954;color:#fff;}
+  .song-links a.apple{background:#fa233b;color:#fff;}
+  @media print { body { background:#fff; } .card { break-inside:avoid; box-shadow:none; border:1px solid #ddd; } }
+  .top3 { border-top-color:#ef6c00; } .top3 h2 { color:#e65100; }
+  .top3 h4 { font-size:13px; margin:10px 0 3px; color:#1a1a2e; }
+  .top3 h4:first-child { margin-top:0; }
+  .top3 h4 .src { font-weight:400; font-size:11px; color:#888; }
+  .top3 ol { margin:0 0 4px 20px; font-size:13.5px; }
+  .top3 ol li { border-bottom:none; padding:2px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🎯 Trivia Night</h1>
+    <div class="date">Reference Sheet — Tuesday, December 15, 2026</div>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px;">
+    <a href="https://delbraeth.github.io/TRIVIA/states" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">STATES</a>
+    <a href="https://delbraeth.github.io/TRIVIA/presidents" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">PRESIDENTS</a>
+    <a href="https://delbraeth.github.io/tribond/" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">TRIBOND</a>
+    <div style="font-size: 24px;">🍺</div>
+  </div>
+</header>
+<!-- ARCHIVE-NAV -->
+<div style="background:rgba(0,0,0,0.35); padding:5px 24px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+  <span style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:rgba(255,255,255,0.4);">Archive</span>
+  <a href="./index.html" style="color:#fff; background:rgba(255,255,255,0.22); border:1px solid rgba(255,255,255,0.4); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:700; white-space:nowrap;">Today</a>
+  <a href="./thursday-trivia-2026-12-15.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 15</a>
+  <a href="./thursday-trivia-2026-12-14.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 14</a>
+  <a href="./thursday-trivia-2026-12-11.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 11</a>
+  <a href="./thursday-trivia-2026-12-10.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 10</a>
+  <a href="./thursday-trivia-2026-12-09.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 9</a>
+  <a href="./thursday-trivia-2026-12-08.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 8</a>
+  <a href="./thursday-trivia-2026-12-07.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 7</a>
+</div>
+
+<div class="wrap">
+<div class="grid">
+
+  <div class="card nfl">
+    <h2>🏈 NFL — Most Total Offense</h2>
+    <div class="body">
+      <div class="nfl-rec">412.3</div>
+      <div class="nfl-team">Detroit Lions — yards per game</div>
+      <div class="nfl-sub">5,360 total yards (1st in total) · 13 games played</div>
+      <ul>
+        <li><span class="tag">1</span><strong>Detroit Lions</strong> — 412.3/g &nbsp;<span style="color:#777;">(5,360 yds, 13 GP)</span></li>
+        <li><span class="tag">2</span><strong>San Francisco 49ers</strong> — 396.8/g &nbsp;<span style="color:#777;">(5,158 yds, 13 GP)</span></li>
+        <li><span class="tag">3</span><strong>Carolina Panthers</strong> — 390.7/g &nbsp;<span style="color:#777;">(5,079 yds, 13 GP)</span></li>
+        <li><span class="tag">4</span><strong>Chicago Bears</strong> — 389.8/g &nbsp;<span style="color:#777;">(5,067 yds, 13 GP)</span></li>
+        <li><span class="tag">5</span><strong>Kansas City Chiefs</strong> — 386.6/g &nbsp;<span style="color:#777;">(5,026 yds, 13 GP)</span></li>
+      </ul>
+      <p style="font-size:12px;color:#777;margin-top:4px;">All of Week 14 is in, including Monday night (Jaguars 27, Steelers 9). Every team in the top 5 has played 13 games. Buffalo is a close 6th at 386.2.</p>
+      <div class="bengals-box">
+        <strong>🐅 Bengals:</strong> <strong>376.4 yards per game, 9th</strong> in the NFL. <strong>4,893 total yards, 9th</strong> (13 games). Record: <strong>9–4</strong>. Sunday's opponent, Carolina, ranks 3rd in offense.
+      </div>
+      <div class="next-row">Next: <strong>Sunday, Dec 20 at Carolina Panthers, 1:00 p.m. EST</strong> <span style="font-weight:400;">(FOX)</span></div>
+      <p style="font-size:11.5px;color:#777;margin-top:8px;">Source: ESPN team-stats endpoint (own offense only, splitId 0), pulled Tuesday morning. ESPN's rank column matches.</p>
+    </div>
+  </div>
+
+  <div class="card box">
+    <h2>🎬 Box Office — This Week</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">#1</span><strong>Zero A.D.: The Birth of Christ</strong> (Angel Studios). <strong>$14.4M opening</strong> (Monday's final count) from 3,355 theaters. It ended <em>Sunrise on the Reaping</em>'s three-weekend run at No. 1.</li>
+        <li>💡 <strong>Fun fact:</strong> The Virgin Mary is played by <strong>Deva Cassel</strong>, the daughter of <strong>Monica Bellucci</strong> and Vincent Cassel. Her mother played <strong>Mary Magdalene</strong> in <em>The Passion of the Christ</em> (2004).</li>
+        <li><span class="tag">#2</span><strong>The Hunger Games: Sunrise on the Reaping</strong>: about $13.2M (4th weekend), about $290M total</li>
+        <li><span class="tag">#3</span><strong>Focker In-Law</strong>: $63.9M total &nbsp;·&nbsp; <span class="tag">#4</span><strong>Disney's Hexed</strong>: $47.8M total</li>
+        <li><span class="tag">#5</span><strong>Ebenezer</strong>: $60.0M total &nbsp;·&nbsp; <strong>The Odyssey</strong> re-release: $3.3M, mostly in 70mm IMAX</li>
+      </ul>
+      <div class="sub">
+        <h3>Coming This Weekend (Dec 18–20)</h3>
+        <ul>
+          <li><strong>Avengers: Doomsday</strong> (Marvel/Disney): directed by Joe and Anthony Russo. Robert Downey Jr. is back in the MCU, this time as the villain Doctor Doom.</li>
+          <li><strong>Dune: Part Three</strong> (Warner Bros.): Denis Villeneuve adapts <em>Dune Messiah</em>, with Timothée Chalamet and Zendaya.</li>
+          <li>The two open on the same day, so fans call it <strong>"Dunesday."</strong> Box office trackers expect the biggest weekend ever.</li>
+          <li><strong>The Angry Birds Movie 3</strong> opens the following Wednesday, Dec 23.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <h2>🏆 Sports — Past 7 Days</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">NFL</span>🏈 🏙️ <strong>Bengals 30, Chiefs 20</strong> on Sunday. Cincinnati is 9–4 and visits Carolina. <strong>Monday night: Jaguars 27, Steelers 9</strong> in steady rain. Jacksonville (9–4) won with its running game and defense; Pittsburgh fell to 8–5.</li>
+        <li><span class="tag">NCAA</span>🏀 🏙️ <strong>UC beat Stetson 89–64</strong> Monday to go 10–1. The Bearcats host Clemson Sunday. <strong>Xavier beat FIU 92–73</strong> and plays at Marquette Saturday.</li>
+        <li><span class="tag">NCAA</span>🏈 <strong>The College Football Playoff starts Friday:</strong> Indiana at BYU, 8 p.m. ET. The other three first-round games are Saturday. Georgia, Utah, Notre Dame and Wake Forest have byes.</li>
+        <li><span class="tag">NBA</span>🏀 <strong>The Celtics won the NBA Cup, 94–84 over the Spurs</strong>, at Hinkle Fieldhouse. Jayson Tatum was Cup MVP. He and Victor Wembanyama made the All-Tournament Team.</li>
+        <li><span class="tag">NHL</span>🏒 <strong>The Devils have won 10 straight.</strong> Montreal ended Edmonton's win streak 4–1 Monday. Utah scored 3 short-handed goals in a 7–1 win over Chicago.</li>
+        <li><span class="tag">MLS</span>⚽ <strong>MLS Cup is Friday: New England at Vancouver.</strong></li>
+        <li><span class="tag">Golf</span>⛳ <strong>Lottie Woad and Alex Fitzpatrick</strong> won the Grant Thornton Invitational, the mixed PGA Tour/LPGA team event in Naples, Florida.</li>
+        <li><span class="tag">MLB</span>⚾ 🏙️ The lockout is in its third week, with no progress on a salary cap. The Reds are mourning <strong>Leo Cárdenas</strong>, their five-time All-Star shortstop of the 1960s.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card deaths">
+    <h2>🕯️ Notable Deaths — Past Week</h2>
+    <div class="body">
+      <ul>
+        <li><strong>Lee Majors</strong>, 87 (Dec 12): Steve Austin on <em>The Six Million Dollar Man</em>, Colt Seavers on <em>The Fall Guy</em>.</li>
+        <li><strong>Paul Martin</strong>, 88 (Dec 13): Canada's 21st prime minister (2003–06).</li>
+        <li><strong>Don McLean</strong>, 81 (Dec 10): "American Pie" and "Vincent (Starry, Starry Night)."</li>
+        <li><strong>Leo Cárdenas</strong>, 87 (Dec 10): 🏙️ Cuban-born Reds shortstop (1960–68). Five-time All-Star and 1965 Gold Glove winner.</li>
+        <li><strong>Ethel Caterham</strong>, 117 (Dec 10): British; the <strong>world's oldest living person</strong> since 2025.</li>
+        <li><strong>Al Leong</strong>, 74 (Dec 10): stuntman and actor. A henchman in <em>Die Hard</em> and <em>Lethal Weapon</em>, and Genghis Khan in <em>Bill &amp; Ted's Excellent Adventure</em>.</li>
+        <li><strong>Raoni Metuktire</strong>, 94 (Dec 14): Kayapó chief from Brazil. He campaigned for the Amazon rainforest alongside Sting.</li>
+        <li>Also: <strong>José E. Serrano</strong>, 83, Bronx congressman for 30 years (Dec 14); <strong>Pat Farrah</strong>, Home Depot co-founder (Dec 9); <strong>Pasqual Maragall</strong>, 85, mayor of Barcelona during the 1992 Olympics (Dec 13); Journey drummer <strong>Deen Castronovo</strong>, 62 (Dec 12).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card history">
+    <h2>📜 This Day in History — December 15</h2>
+    <div class="body">
+      <ul>
+        <li><strong>1791</strong>: The <strong>Bill of Rights</strong> was ratified when Virginia approved it, making the first 10 amendments part of the Constitution.</li>
+        <li><strong>1890</strong>: <strong>Sitting Bull</strong> was killed by tribal police at the Standing Rock Reservation. Two weeks later came the Wounded Knee Massacre.</li>
+        <li><strong>1939</strong>: <strong><em>Gone with the Wind</em></strong> premiered at Loew's Grand Theatre in Atlanta. Hattie McDaniel, who won an Oscar for the film, was not allowed to attend the segregated premiere.</li>
+        <li><strong>1965</strong>: <strong>Gemini 6A and Gemini 7</strong> made the first crewed space rendezvous, coming within about a foot of each other.</li>
+        <li>Born today: Gustave Eiffel (1832), J. Paul Getty (1892), Tim Conway (1933), Don Johnson (1949).</li>
+      </ul>
+      <p style="margin-top:8px;font-size:13px;">🎉 National Cupcake Day · 🎉 Bill of Rights Day · 🎉 International Tea Day · 🎉 Cat Herders Day · 🎉 National Wear Your Pearls Day · 🎉 Kingdom Day (Netherlands)</p>
+    </div>
+  </div>
+
+  <div class="card news">
+    <h2>📰 Current Events</h2>
+    <div class="body">
+      <ul>
+        <li>🌐 <strong>The G20 summit ends today</strong> at Trump National Doral near Miami. On Monday Putin spoke by video, Xi Jinping called for "unfettered trade," and Modi and Trump signed a $500 million India–U.S. trade deal. Trump hosts Xi for dinner tonight.</li>
+        <li>🌏 A <strong>magnitude 5.4 earthquake in northwest China</strong> (Ningxia and Gansu) killed at least 61 people and injured more than 120.</li>
+        <li>📖 <strong>Merriam-Webster's 2026 Word of the Year is "agency."</strong></li>
+        <li>💶 The European Central Bank picked a new <strong>euro banknote design featuring birds and rivers</strong>. It should be in circulation by 2030 or 2031.</li>
+        <li>🚁 <strong>Dubai</strong> completed its first test flight of an electric air taxi, from Dubai International Airport to Dubai Marina.</li>
+        <li>🗳️ Moldova's breakaway region of <strong>Transnistria</strong> elected Vitali Neagu as its president.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card top3">
+    <h2>🔟 Top 3 of the Top 10</h2>
+    <div class="body">
+      <h4>🗺️ Smallest Countries by Area <span class="src">(CIA World Factbook)</span></h4>
+      <ol>
+        <li><strong>Vatican City</strong>: 0.49 km² (0.19 sq mi)</li>
+        <li><strong>Monaco</strong>: 2.02 km²</li>
+        <li><strong>Nauru</strong>: 21 km²</li>
+      </ol>
+      <h4>✨ Brightest Stars in the Night Sky <span class="src">(apparent magnitude, lower is brighter)</span></h4>
+      <ol>
+        <li><strong>Sirius</strong> (Canis Major): −1.46</li>
+        <li><strong>Canopus</strong> (Carina): −0.74</li>
+        <li><strong>Alpha Centauri</strong> (Centaurus): −0.27, counting its two main stars together</li>
+      </ol>
+      <h4>🏈 Most Career NFL Rushing Yards <span class="src">(Pro Football Reference)</span></h4>
+      <ol>
+        <li><strong>Emmitt Smith</strong> (Cowboys, Cardinals): 18,355</li>
+        <li><strong>Walter Payton</strong> (Bears): 16,726</li>
+        <li><strong>Frank Gore</strong> (49ers and others): 16,000</li>
+      </ol>
+      <h4>💿 Billboard 200 <span class="src">(chart dated Dec 19, 2026)</span></h4>
+      <ol>
+        <li><strong>Nitrous</strong>: Don Toliver (debuts at No. 1)</li>
+        <li><strong>Grand Theft Auto VI: The Album</strong>: Soundtrack</li>
+        <li><strong>you seem pretty sad for a girl so in love</strong>: Olivia Rodrigo</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card cap">
+    <h2>🌍 Capitals</h2>
+    <div class="body">
+      <p><span class="q">🇨🇳 Monday's deadly quake hit Ningxia, China's Hui Muslim autonomous region. What's its capital, near the Yellow River?</span><br><span class="a">Yinchuan</span></p>
+      <p><span class="q">🇲🇩 Transnistria, Moldova's breakaway region, just held an election. Its capital's soccer club, Sheriff, stunned Real Madrid 2–1 at the Bernabéu in 2021. Name the city.</span><br><span class="a">Tiraspol</span></p>
+      <p><span class="q">🇧🇬 Which EU capital is named for a church of Holy Wisdom and sits at the foot of Mount Vitosha?</span><br><span class="a">Sofia, Bulgaria</span></p>
+      <p><span class="q">🇨🇾 Which EU capital is still split by a UN buffer zone, the "Green Line"?</span><br><span class="a">Nicosia, Cyprus</span></p>
+    </div>
+  </div>
+
+  <div class="card tv">
+    <h2>📺 Classic TV — Actors &amp; Roles</h2>
+    <div class="body">
+      <p><span class="q">Who played Los Angeles private eye Joe Mannix on <em>Mannix</em> (1967–75)?</span><br><span class="a">Mike Connors</span></p>
+      <p><span class="q">On the soap-opera spoof <em>Soap</em> (1977–81), who played Jodie Dallas, one of TV's first openly gay regular characters?</span><br><span class="a">Billy Crystal</span></p>
+      <p><span class="q"><em>Soap</em> spun off <em>Benson</em> (1979–86), in which the butler rose to lieutenant governor. Who played Benson DuBois?</span><br><span class="a">Robert Guillaume (Emmys for both shows)</span></p>
+      <p><span class="q">Which former Rams defensive end played Sgt. Rick Hunter ("Works for me") on <em>Hunter</em> (1984–91)?</span><br><span class="a">Fred Dryer</span></p>
+      <p><span class="q">On <em>Wings</em> (1990–97), set at a Nantucket airport, who played Italian cab driver Antonio Scarpacci?</span><br><span class="a">Tony Shalhoub (later <em>Monk</em>)</span></p>
+      <p><span class="q">Who played vain anchorman Bill McNeal at WNYX on <em>NewsRadio</em> (1995–99)?</span><br><span class="a">Phil Hartman</span></p>
+    </div>
+  </div>
+
+  <div class="card arts">
+    <h2>🎨 Arts &amp; Literature</h2>
+    <div class="body">
+      <p><span class="q">Which author-illustrator won the 1986 Caldecott Medal for <em>The Polar Express</em>? He also wrote <em>Jumanji</em>.</span><br><span class="a">Chris Van Allsburg</span></p>
+      <p><span class="q">Andrew Wyeth's 1948 painting shows a woman in a pink dress in a field, looking up at a farmhouse in Maine. What's it called?</span><br><span class="a"><em>Christina's World</em> (Museum of Modern Art)</span></p>
+      <p><span class="q">Georges Seurat painted <em>A Sunday on La Grande Jatte</em> using tiny dots of color. What's the technique called, and which museum has the painting?</span><br><span class="a">Pointillism; the Art Institute of Chicago</span></p>
+      <p><span class="q">Athos, Porthos and Aramis are the Three Musketeers. Who is the young Gascon who joins them in Dumas's 1844 novel?</span><br><span class="a">d'Artagnan</span></p>
+      <p><span class="q">In Gustav Holst's suite <em>The Planets</em>, which planet is "the Bringer of Jollity"?</span><br><span class="a">Jupiter (Earth isn't in the suite)</span></p>
+      <p><span class="q">Debussy's "Clair de lune" is the third movement of which piano suite?</span><br><span class="a"><em>Suite bergamasque</em></span></p>
+    </div>
+  </div>
+
+  <div class="card founded">
+    <h2>🏭 Founded &amp; Invented</h2>
+    <div class="body">
+      <p><span class="q">Jesse Reno's "inclined elevator" was first installed as an amusement ride at Coney Island in 1896. What do we call it now?</span><br><span class="a">The escalator ("Escalator" was an Otis trademark until 1950)</span></p>
+      <p><span class="q">In 1905, 11-year-old Frank Epperson left a soda with a stirring stick on his porch overnight. What did he invent?</span><br><span class="a">The Popsicle (first patented as the "Epsicle" in 1924)</span></p>
+      <p><span class="q">🏙️ Cincinnati's Procter &amp; Gamble launched Pringles in 1968. What was buried with part of the ashes of can designer Fredric Baur in 2008?</span><br><span class="a">A Pringles can</span></p>
+      <p><span class="q">James Dewar invented the Twinkie in 1930. What was the original filling before World War II rationing?</span><br><span class="a">Banana cream (it switched to vanilla)</span></p>
+      <p><span class="q">Edwin Perkins created Kool-Aid in 1927 in Hastings, in which state? It's now the official state soft drink there.</span><br><span class="a">Nebraska</span></p>
+      <p><span class="q">Richard Sears's first mail-order business, started in Minnesota in 1886, sold what?</span><br><span class="a">Watches (his partner Alvah Roebuck was a watchmaker; Sears, Roebuck and Co. took that name in 1893)</span></p>
+    </div>
+  </div>
+
+  <div class="card gen">
+    <h2>🧩 General Trivia</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">Today</span>It's <strong>National Cupcake Day</strong>. The first known recipe for "a light cake to bake in small cups" appeared in Amelia Simmons's <em>American Cookery</em> (1796).</li>
+        <li><span class="tag">History</span>Congress sent the states <strong>12 amendments</strong> in 1789, but only 10 became the Bill of Rights. One of the others, on congressional pay, was ratified in <strong>1992 as the 27th Amendment</strong>, after a Texas college student made it his cause.</li>
+        <li><span class="tag">Myth</span><strong>Walt Disney</strong> died on this date in 1966. He was <strong>not frozen</strong>: he was cremated and buried at Forest Lawn in Glendale.</li>
+        <li><span class="tag">Science</span>An <strong>octopus has three hearts</strong> and blue blood, because its blood uses copper instead of iron.</li>
+        <li><span class="tag">Geography</span>Measured from its base on the ocean floor, Hawaii's <strong>Mauna Kea</strong> is about 33,500 ft tall, taller than Everest (29,032 ft).</li>
+        <li><span class="tag">Animals</span><strong>Wombats</strong> produce cube-shaped poop.</li>
+        <li><span class="tag">History</span>The shortest war on record, the <strong>Anglo-Zanzibar War</strong> of 1896, lasted about 40 minutes.</li>
+        <li><span class="tag">People</span>The longest verified human life was <strong>Jeanne Calment</strong>'s: 122 years, 164 days (France, died 1997).</li>
+        <li><span class="tag">Space</span><strong>Neptune</strong> was discovered in 1846 and finished its first orbit since then in 2011. Its year is about 165 Earth years.</li>
+        <li><span class="tag">Sports</span>The <strong>Panthers and Jaguars</strong> both began play in 1995, and both reached their conference championship games in their second season.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card music">
+    <h2>🎵 Song &amp; Artist (1990–2010)</h2>
+    <div class="body">
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Hey Jealousy</div>
+          <div class="song-meta">Gin Blossoms · 1992 · <em>New Miserable Experience</em></div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/4o7ZPI2fmEi3piRe0Hrfpy" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/hey-jealousy/1440749157?i=1440749453" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">All I Wanna Do</div>
+          <div class="song-meta">Sheryl Crow · 1994 · <em>Tuesday Night Music Club</em></div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/3ZpQiJ78LKINrW9SQTgbXd" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/all-i-wanna-do/1440651031?i=1440651211" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Buddy Holly</div>
+          <div class="song-meta">Weezer · 1994 · <em>Weezer (Blue Album)</em></div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/1Y5sd2MGvTluFFecr5MySW" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/buddy-holly/1440869641?i=1440869921" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Stacy's Mom</div>
+          <div class="song-meta">Fountains of Wayne · 2003 · <em>Welcome Interstate Managers</em></div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/27L8sESb3KR79asDUBu8nW" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/stacys-mom/712721721?i=712721787" target="_blank">Apple</a>
+        </div>
+      </div>
+      <div class="song-row">
+        <div class="song-info">
+          <div class="song-title">Take Me Out</div>
+          <div class="song-meta">Franz Ferdinand · 2004 · <em>Franz Ferdinand</em></div>
+        </div>
+        <div class="song-links">
+          <a class="spotify" href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN" target="_blank">Spotify</a>
+          <a class="apple" href="https://music.apple.com/us/album/take-me-out/315843479?i=315844084" target="_blank">Apple</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
