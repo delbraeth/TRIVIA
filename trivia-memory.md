@@ -22,6 +22,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 18 | Nepal | Kathmandu (Everest base city; only non-rectangular national flag) |
+| Dec 18 | Guyana | Georgetown (only English-official country in South America) |
+| Dec 18 | North Macedonia | Skopje (Mother Teresa birthplace, 1910) |
+| Dec 18 | Zambia | Lusaka (shares Victoria Falls; Northern Rhodesia until 1964) |
 | Dec 17 | Qatar (National Day Dec 18) | Doha (2022 World Cup final on National Day, at Lusail) |
 | Dec 17 | Bosnia and Herzegovina | Sarajevo (1984 Winter Olympics; Franz Ferdinand shot 1914) |
 | Dec 17 | Chile | Santiago (Congress meets in Valparaíso) |
@@ -258,10 +262,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 25 | Netherlands | Amsterdam (constitutional capital) but The Hague is the seat of government, parliament, Supreme Court and the monarch |
 | Sep 25 | Togo | Lomé (sits directly on the Ghana border) |
 | Sep 25 | Indonesia | Jakarta, officially being replaced by Nusantara on Borneo; Jakarta sinking up to 10 in/yr in places |
-| Sep 24 | Belarus | Minsk (leveled in WWII; rebuilt as a showcase of Stalinist architecture) |
-| Sep 24 | Kiribati | South Tarawa (Kiribati is the only country in all four hemispheres; first to greet the new year) |
-| Sep 24 | Eswatini (Swaziland) | Mbabane (administrative) / Lobamba (legislative & royal; Queen Mother's seat) |
-| Sep 24 | Trinidad and Tobago | Port of Spain (birthplace of the steelpan; Republic Day is Sept 24) |
 
 
 
@@ -273,6 +273,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Show | Character | Actor |
 |------|------|-----------|-------|
+| Dec 18 | The Invaders (1967–68) | David Vincent | Roy Thinnes |
+| Dec 18 | Starsky & Hutch (1975–79) | Ken "Hutch" Hutchinson | David Soul (No. 1 hit "Don't Give Up on Us") |
+| Dec 18 | Vega$ (1978–81) | Dan Tanna | Robert Urich |
+| Dec 18 | Hart to Hart (1979–84) | Jonathan Hart | Robert Wagner |
+| Dec 18 | Guiding Light (soap) | Reva Shayne | Kim Zimmer |
+| Dec 18 | Major Dad (1989–93) | Maj. John D. "Mac" MacGillis | Gerald McRaney |
 | Dec 17 | Marcus Welby, M.D. (1969–76) | Dr. Marcus Welby | Robert Young (also Jim Anderson, Father Knows Best) |
 | Dec 17 | Cannon (1971–76) | Frank Cannon | William Conrad (radio voice of Matt Dillon, Gunsmoke) |
 | Dec 17 | Little House on the Prairie (1974–83) | Nellie Oleson | Alison Arngrim |
@@ -620,12 +626,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 25 | Knight Rider (1982–86) | Michael Knight | David Hasselhoff (KITT voiced by William Daniels — later Mr. Feeny — uncredited by his own request) |
 | Sep 25 | The Equalizer (1985–89) | Robert McCall | Edward Woodward (The Wicker Man; heart attack mid-run, Robert Mitchum filled in) |
 | Sep 25 | A Different World (1987–93) | Whitley Gilbert | Jasmine Guy (trained dancer; Debbie Allen took over directing in S2) |
-| Sep 24 | Sea Hunt (1958–61) | Mike Nelson | Lloyd Bridges (father of Jeff and Beau; all three networks passed, ran in syndication) |
-| Sep 24 | The Avengers (1961–69) | Emma Peel | Diana Rigg (name from production shorthand "man appeal" / M-appeal) |
-| Sep 24 | The Big Valley (1965–69) | Victoria Barkley | Barbara Stanwyck (film star of the '30s–'40s; Emmy winner, did her own riding) |
-| Sep 24 | What's Happening!! (1976–79) | Rerun Stubbs | Fred Berry (dancer with The Lockers; the red beret was his idea) |
-| Sep 24 | Growing Pains (1985–92) | Mike Seaver | Kirk Cameron (DiCaprio joined final season as Luke) |
-| Sep 24 | Sliders (1995–2000) | Quinn Mallory | Jerry O'Connell (was Vern in Stand by Me; brother Charlie joined in S4) |
 
 
 
@@ -639,6 +639,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Topic / Question | Answer |
 |------|-----------------|--------|
+| Dec 18 | Paul Klee (born Dec 18, 1879) taught with Kandinsky at which school | The Bauhaus |
+| Dec 18 | Pen name of H. H. Munro ("The Open Window") | Saki |
+| Dec 18 | Fictional republic in The Handmaid's Tale (Atwood) | Gilead |
+| Dec 18 | "Mother died today" opening of The Stranger | Albert Camus |
+| Dec 18 | Canterbury Tales pilgrims' destination shrine (Chaucer) | Thomas Becket |
+| Dec 18 | Time's "Jack the Dripper" | Jackson Pollock |
 | Dec 17 | Beethoven's only opera (baptized Dec 17, 1770) | Fidelio |
 | Dec 17 | 2007 Pulitzer novel, father and son in burned-out America | The Road — Cormac McCarthy |
 | Dec 17 | I Know Why the Caged Bird Sings; "On the Pulse of Morning" 1993 | Maya Angelou |
@@ -992,12 +998,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 25 | "so much depends / upon / a red wheel / barrow" poet | William Carlos Williams (full-time pediatrician in Rutherford NJ for 40+ years) |
 | Sep 25 | A Raisin in the Sun (1959) playwright | Lorraine Hansberry (first play by a Black woman on Broadway; title from Hughes's "Harlem"; died at 34) |
 | Sep 25 | "The past is a foreign country: they do things differently there" opener | The Go-Between, L.P. Hartley, 1953 |
-| Sep 24 | Baroque painter, tenebrism, fled Rome 1606 after a killing | Caravaggio (died at 38; body never found) |
-| Sep 24 | Black grid lines with red/blue/yellow rectangles | Piet Mondrian (Neoplasticism; last canvas Victory Boogie Woogie) |
-| Sep 24 | The Catcher in the Rye (1951) author | J.D. Salinger (published nothing after 1965) |
-| Sep 24 | Piano Concerto No. 2, written after hypnotherapy | Sergei Rachmaninoff (dedicated to Dr. Nikolai Dahl) |
-| Sep 24 | "Stop all the clocks" / "Funeral Blues" poet | W.H. Auden (began as satire in a 1936 play) |
-| Sep 24 | Apollo and Daphne sculptor / St. Peter's colonnade | Gian Lorenzo Bernini |
 
 
 
@@ -1010,6 +1010,16 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Category | Topic/Fact |
 |------|----------|-----------|
+| Dec 18 | Sports | 1932 first NFL playoff game moved indoors to Chicago Stadium, 80-yard dirt field after a circus |
+| Dec 18 | Music | Keith Richards dreamed the Satisfaction riff; tape had ~40 min of snoring |
+| Dec 18 | Movies | Spielberg rejected by USC film school; Cal State Long Beach degree 2002 |
+| Dec 18 | Baseball | Ty Cobb .367 MLB record until 2024 Negro Leagues stats (Josh Gibson .372) |
+| Dec 18 | History | Mississippi ratified 13th Amendment 1995, filed 2013 |
+| Dec 18 | Geography | Angel Falls named for pilot Jimmie Angel (1937); Pemón name Kerepakupai Merú |
+| Dec 18 | Soccer | Mbappé hat trick in 2022 final, only other final hat trick Geoff Hurst 1966 |
+| Dec 18 | Space | Epimetheus (found Dec 18, 1966) and Janus swap orbits about every four years |
+| Dec 18 | Science | Edwin Armstrong (born Dec 18, 1890) invented FM radio; patent fights with RCA |
+| Dec 18 | Food | Segovia cochinillo (roast suckling pig) carved with the edge of a plate, Mesón de Cándido |
 | Dec 17 | Food | ~40 gallons of maple sap per gallon of syrup; Quebec ~70% of world supply |
 | Dec 17 | History | Saturnalia began Dec 17; gifts, feasting, masters served slaves |
 | Dec 17 | Space | Venus day (243 Earth days) longer than its year (225); spins backward |
@@ -1623,20 +1633,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 25 | Weather | Mawsynram, India — wettest inhabited place, ~467 in/yr; huts roofed with grass to muffle the rain noise |
 | Sep 25 | Local (Cincinnati) | Mount Airy Forest (1911) — first municipal reforestation project in the US; ~1,470 acres, over a million trees on exhausted farmland |
 | Sep 25 | Reds bar-bet | Only double no-hitter in MLB history — Fred Toney (CIN) vs. Hippo Vaughn (CHC), May 2, 1917; Vaughn lost his in the 10th, Jim Thorpe drove in the run, Toney finished a 10-inning no-no, Reds 1–0 |
-| Sep 24 | Space | Saturn's rings may be younger than the dinosaurs — Cassini puts them at ~100–400M yrs, and they are raining into the planet |
-| Sep 24 | Science | Diamond and graphite are both pure carbon; graphite is more stable, so every diamond is slowly becoming pencil lead |
-| Sep 24 | Geography | Point Nemo, South Pacific — 1,670 mi from land; nearest humans are often aboard the ISS |
-| Sep 24 | Animals | Mantis shrimp punch accelerates like a .22 bullet; cavitation bubble boils water and emits light |
-| Sep 24 | Body | Humans have roughly the same hair-follicle density as chimpanzees; ours are thin, short and pale |
-| Sep 24 | Food | Caesar salad invented in Tijuana, Mexico, by Caesar Cardini on July 4, 1924 |
-| Sep 24 | Language | Contronyms — words that are their own opposite: cleave, sanction, dust, oversight |
-| Sep 24 | History | The Great Emu War, Australia 1932 — machine guns vs. emus; the emus won |
-| Sep 24 | Math | Benford's Law — ~30% of real-world numbers start with 1; used to detect accounting fraud |
-| Sep 24 | Sports | Dick Fosbury won 1968 Olympic high jump going over backwards; the Flop took over within 12 years |
-| Sep 24 | Pop Culture | Decca rejected The Beatles Jan 1, 1962 — "guitar groups are on the way out"; signed Brian Poole & the Tremeloes |
-| Sep 24 | Weather | It can snow above freezing but essentially never below −40° — air that cold holds no moisture |
-| Sep 24 | Local (Cincinnati) | Five hillside inclines (1872–1948) built Mount Adams, Price Hill and Clifton; Mount Adams incline closed 1948 |
-| Sep 24 | Reds bar-bet | The 1919 Reds — the team the Black Sox threw to — went 96–44; Hod Eller struck out six straight in Game 5 |
 
 
 
@@ -1648,6 +1644,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Calendar Date Used for "This Day in History" |
 |------|----------------------------------------------|
+| Dec 18 | December 18 (New Jersey 3rd state 1787; 13th Amendment certified 1865; first NFL playoff game Bears 9–0 Portsmouth 1932; Project SCORE 1958; Argentina wins World Cup 2022. Born: Ty Cobb, Keith Richards, Spielberg, Brad Pitt, Steve Austin, Sia, Katie Holmes, Christina Aguilera, Billie Eilish) |
 | Dec 17 | December 17 (Bolívar dies Santa Marta 1830; Wright brothers first flights Kill Devil Hills 1903; The Simpsons series premiere "Simpsons Roasting on an Open Fire" 1989; Bouazizi self-immolation sparks Arab Spring 2010. Born: Beethoven (bapt.), Pope Francis, Eugene Levy, Bill Pullman, Milla Jovovich) |
 | Dec 16 | December 16, evening rerun (Cromwell Lord Protector 1653; Great White Fleet departs Hampton Roads 1907; United/TWA mid-air collision over NYC, 134 dead 1960; Operation Desert Fox begins 1998) |
 | Dec 16 | December 16 (Boston Tea Party, 342 chests 1773; Battle of the Bulge begins 1944; Pakistan surrenders in Dhaka, Bangladesh Victory Day 1971; Kazakhstan last Soviet republic to declare independence 1991. Born: Beethoven, Jane Austen, Noël Coward, Margaret Mead, Arthur C. Clarke, Philip K. Dick, Liv Ullmann, Billy Gibbons, Benjamin Bratt) |
@@ -1707,7 +1704,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 29 | September 29 (Willie Mays' "The Catch" in Game 1 of the 1954 World Series — 72nd anniv; Chicago Tylenol murders begin 1982, source of tamper-evident packaging; Rudolf Diesel vanishes from a steamer 1913. Also noted: Hindenburg Line breached 1918 after a 56-hour bombardment, Babi Yar massacre begins 1941, Stacy Allison first American woman to summit Everest 1988, Dow falls a then-record 777.68 points in 2008, Gene Autry born 1907) |
 | Sep 28 | September 28 (Alexander Fleming discovers penicillin at St Mary's, London 1928 — 98th anniv; Ted Williams goes 6-for-8 in a doubleheader to finish at .406 in 1941 — 85th anniv, last .400 season; Paul Henderson's Summit Series Game 8 winner in Moscow with 34 seconds left, 1972. Also noted: siege of Yorktown begins 1781 (245th), first round-the-world flight completed in Seattle 1924 after 175 days, MS Estonia sinks in the Baltic 1994 killing 852, Rabin and Arafat sign Oslo II 1995, SpaceX Falcon 1 first privately developed liquid-fueled rocket to orbit 2008) |
 | Sep 25 | September 25 (first Tommy John surgery, Dr. Frank Jobe on Tommy John 1974 — odds put at 1 in 100, John won 164 more games; Publick Occurrences, first American newspaper, Boston 1690, shut down after one issue; Sonny Liston KOs Floyd Patterson in 2:06 at Comiskey 1962. Also noted: Congress sends 12 amendments to the states 1789, Little Rock Nine's first full day 1957, Arnold Palmer dies 2016, Stamford Bridge 1066) |
-| Sep 24 | September 24 (Nirvana's Nevermind released 1991 — 35th anniv, 46,251 copies pressed; "Black Friday" gold panic 1869, Gould & Fisk; 60 Minutes premieres on CBS 1968 — 58th anniv. Also noted: Judiciary Act 1789, Ben Johnson 9.79 in Seoul 1988, NMAAHC opens 2016) |
 
 
 
@@ -1718,6 +1714,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | National Days |
 |------|--------------|
+| Dec 18 | National Ugly Christmas Sweater Day; Answer the Telephone Like Buddy the Elf Day; National Twin Day; National Underdog Day; National Roast Suckling Pig Day; Qatar National Day; International Migrants Day; UN Arabic Language Day |
 | Dec 17 | Wright Brothers Day; National Maple Syrup Day; National Say It Now Day; Saturnalia begins; Bhutan National Day; Las Posadas continues |
 | Dec 16 | National Chocolate-Covered Anything Day; Barbie and Barney Backlash Day; Las Posadas begins; Bahrain National Day; Victory Day (Bangladesh) — evening rerun, same day |
 | Dec 16 | National Chocolate-Covered Anything Day; Barbie and Barney Backlash Day; Las Posadas begins; Bahrain National Day; Kazakhstan Independence Day; Victory Day (Bangladesh); Day of Reconciliation (South Africa) |
@@ -1777,7 +1774,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 29 | National Coffee Day; National VFW Day; World Heart Day; Urban National Wildlife Refuge Day; National Silent E Day |
 | Sep 28 | National Drink Beer Day; National Good Neighbor Day; National Family Day; National Strawberry Cream Pie Day; National North Carolina Day; National Prop Trading Day; International Poke Day; World Rabies Day; International Day for Universal Access to Information (UNESCO) |
 | Sep 25 | National Comic Book Day; National One-Hit Wonder Day; National Quesadilla Day; National Lobster Day; National Daughter's Day; Math Storytelling Day; National Tune-Up Day; National Research Administrator Day; National Open the Magic Day; National Gay Men's HIV/AIDS Awareness Day (last Friday in September) |
-| Sep 24 | National Punctuation Day; National Bluebird of Happiness Day; National Cherries Jubilee Day; National Horchata Day; World Maritime Day (last Thursday in September); Heritage Day (South Africa); Republic Day (Trinidad and Tobago) |
 
 
 ---
@@ -1790,6 +1786,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | List | Top 3 |
 |------|------|-------|
+| Dec 18 | Best-selling albums of all time, reported sales (evergreen) | Thriller (Michael Jackson) ~70M; Back in Black (AC/DC) ~50M; The Dark Side of the Moon (Pink Floyd) ~45M |
+| Dec 18 | Highest waterfalls (evergreen) | Angel Falls 979 m; Tugela Falls ~947 m; Tres Hermanas 914 m |
+| Dec 18 | Most abundant elements in the universe by mass (evergreen) | Hydrogen ~74%; Helium ~24%; Oxygen ~1% |
+| Dec 18 | Most women's Grand Slam singles titles through 2026 (evergreen, used in place of a current chart) | Margaret Court 24; Serena Williams 23; Steffi Graf 22 |
 | Dec 17 | Most Oscars won by an individual, competitive (evergreen) | Walt Disney 22; Cedric Gibbons 11; Alfred Newman 9 |
 | Dec 17 | Gases in Earth's dry air by volume, NASA/NOAA (evergreen) | Nitrogen 78.08%; Oxygen 20.95%; Argon 0.93% |
 | Dec 17 | Most Heisman Trophies by school through 2026 (evergreen) | Ohio State 8; USC 8; Notre Dame & Oklahoma 7 |
@@ -1860,6 +1860,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 18 | DreamWorks SKG 1994, the K and G with Spielberg | Jeffrey Katzenberg and David Geffen |
+| Dec 18 | Wallpaper cleaner from Kutol Products, Cincinnati | Play-Doh (toy from 1956) |
+| Dec 18 | Spencer Silver's weak glue (1968) + Art Fry's hymnal bookmarks | Post-it Notes (national 1980) |
+| Dec 18 | Adi Dassler's 1949 company after split with Rudolf (Puma) | Adidas |
+| Dec 18 | Richard James's falling spring 1943, Gimbels 1945 | Slinky |
+| Dec 18 | Kevin Plank, grandmother's basement, 1996 | Under Armour |
 | Dec 17 | Henry Ford + 11 investors, $28,000, June 1903 | Ford Motor Company |
 | Dec 17 | Harley and Davidson first motorcycle, 10×15 ft shed, 1903 | Milwaukee |
 | Dec 17 | Mattel die-cast line 1968, "Sweet 16" | Hot Wheels |
@@ -2213,12 +2219,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 25 | Red Bull | Dietrich Mateschitz, Austria 1987, adapted from Thai Krating Daeng ("red gaur") after it cured his jet lag |
 | Sep 25 | First drive-thru-only restaurant | In-N-Out, 1948, Baldwin Park CA; Harry & Esther Snyder's two-way speaker box, no indoor seating, no carhops |
 | Sep 25 | Cintas (Local) | 1929, Richard "Doc" Farmer collecting and laundering Cincinnati factory rags; now a Fortune 500 uniform company in Mason OH |
-| Sep 24 | Honda Motor Company founded | September 24, 1948, Soichiro Honda; started with surplus war-radio engines on bicycles; world's largest motorcycle maker |
-| Sep 24 | Shipping container | Malcom McLean, 1956; first voyage of the Ideal X cut loading from ~$5.83/ton to ~16 cents |
-| Sep 24 | Disposable safety razor | King C. Gillette, patented 1904; also wrote a utopian book proposing one giant company city powered by Niagara Falls |
-| Sep 24 | Jell-O | 1897 LeRoy NY; Pearle Wait sold the rights for $450 |
-| Sep 24 | Aspirin trademark | Bayer, 1899 — same company coined the brand name "Heroin" for a cough suppressant; Germany lost both trademarks at Versailles |
-| Sep 24 | Christian Moerlein Brewing (Local) | 1853 Over-the-Rhine; Ohio's largest brewery by the 1890s, first US beer to pass Germany's purity standard for export; killed by Prohibition 1919, revived 1981 |
 
 
 
@@ -2229,6 +2229,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Song | Artist | Year |
 |------|------|--------|------|
+| Dec 18 | Jump Around | House of Pain | 1992 |
+| Dec 18 | Black Hole Sun | Soundgarden | 1994 |
+| Dec 18 | Love Is Strong | The Rolling Stones | 1994 |
+| Dec 18 | Kiss from a Rose | Seal | 1994 |
+| Dec 18 | Bitter Sweet Symphony | The Verve | 1997 |
+| Dec 18 | Breathe Me | Sia | 2004 |
 | Dec 17 | Smells Like Teen Spirit | Nirvana | 1991 |
 | Dec 17 | Say My Name | Destiny's Child | 1999 |
 | Dec 17 | Gold Digger (feat. Jamie Foxx) | Kanye West | 2005 |
@@ -2565,12 +2571,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 25 | Try Again | Aaliyah | 2000 |
 | Sep 25 | Fat Lip | Sum 41 | 2001 |
 | Sep 25 | 1985 | Bowling for Soup | 2004 |
-| Sep 24 | Run-Around | Blues Traveler | 1994 |
-| Sep 24 | Bullet With Butterfly Wings | The Smashing Pumpkins | 1995 |
-| Sep 24 | Brick | Ben Folds Five | 1997 |
-| Sep 24 | Truly Madly Deeply | Savage Garden | 1997 |
-| Sep 24 | The Reason | Hoobastank | 2004 |
-| Sep 24 | Stronger | Kanye West | 2007 |
 
 ---
 
@@ -2749,11 +2749,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 
 
-
-## September 24, 2026 (v72)
-
-### Notes
-Thursday run. Reds 73–85 verified from the MLB Stats API standings + schedule endpoints (L1 streak, last 10 4–6, 26.0 GB, 5th NL Central, officially eliminated); last night 2–3 at Atlanta; today at Atlanta 7:15 p.m. ET, series finale. Box office weekend still Sept 18–20 (Resident Evil, $60.0M) — fourth run on the same weekend, so the fun fact was rotated again to the Afterlife full-run comparison ($60.1M lifetime vs. $60.0M in three days) plus the franchise-best B+ CinemaScore; Sep 21/22/23 framings all avoided. All 6 Spotify IDs oEmbed-verified in-session; all 6 Apple Music IDs from the iTunes Search API. First-draft picks were re-checked against the full memory log and a large number were caught as repeats and replaced: Arts (Hopper/Nighthawks, Tolstoy, Melville, Vivaldi, Dylan Thomas, Toni Morrison all previously used → Caravaggio, Mondrian, Salinger, Rachmaninoff, Auden, Bernini); Founded (ballpoint pen, bubble gum, three-point seat belt, P&G all previously used → Gillette, Jell-O, Bayer/aspirin, Moerlein); General (cranberry bounce, Alaska/Aleutians, sharks-older-than-trees, "nice"/nescius, paper folded 42, marathon 26.2, James Earl Jones, Cincinnati staircases all used → Point Nemo, mantis shrimp, Caesar salad, contronyms, Benford's Law, Fosbury, Decca/Beatles, Cincinnati inclines); TV (Matlock/Andy Griffith used Jul 8 → Sliders); Reds bar-bet (Redlegs name used Sep 3 → 1919 Black Sox Series); Music (Everybody Hurts, You Get What You Give, This Love all used → Run-Around, Brick, The Reason). Sept 24 not previously used for This Day in History. Capitals all-world and all fresh (Belarus, Kiribati, Eswatini's two capitals, Trinidad and Tobago — the last tied to today's Republic Day). New local Founded entry: Christian Moerlein Brewing. New local General entry: the five Cincinnati hillside inclines. No 12-week pruning needed (oldest table rows Aug 13). Pruned thursday-trivia-2026-09-15.html per the 7-file archive window.
 
 ## September 25, 2026 (v73)
 
@@ -3559,4 +3554,18 @@ Sports: TNF 49ers (12–1) at Chargers (2–11); Sat Bears (11–2) at Bills (11
 ### Notes
 Run fired Thursday Dec 17, 2026 (~12:03 UTC); header dated Thursday, December 17, 2026. Dec 17 not previously used for This Day in History. Billboard Hot 100 used (previous run used Netflix TV). 6 songs: Spotify IDs from kworb artist song pages, all oEmbed-verified; Apple IDs from the iTunes Search API. Bush "Glycerine" and RATM "Killing in the Name" dropped (no verified IDs). Cloud git push succeeded. No local trivia folder connected. Pruned table rows and per-run sections dated before Sep 24.
 
-_Last updated: December 17, 2026_
+## December 18, 2026 (v131)
+
+### NFL
+ESPN byteam 2026, splitId 0, pulled Fri Dec 18 after TNF (SF 31–21 at LAC): Detroit Lions 412.3 yds/g (5,360 total, 13 GP); 49ers 400.4 (5,606 total, 14 GP, 1st in total); Panthers 390.7 (5,079, 13); Bears 389.8 (5,067, 13); Chiefs 386.6 (5,026, 13). Bengals 376.4 yds/g 9th, 4,893 total 9th, 9–4. Next: Sun Dec 20 at CAR 1 p.m. EST, FOX (ESPN schedule API). ESPN rank array for totalYards mirrors per-game order, so total rank was computed from sorted totals.
+
+### Box Office
+Avengers: Doomsday record Thursday previews $72M+ (beat Spider-Man: Brand New Day $72M incl. Wed fan shows); Dune: Part Three $19M+ previews. Fun fact used: Russos hold three of the top 10 preview nights (Endgame $60M, Infinity War $39M); RDJ returns as Doctor Doom. Last weekend #1 Zero A.D. $14.4M. Coming Dec 18–20: Doomsday, Dune: Part Three (83% of 45M seats, EntTelligence); Angry Birds 3 Dec 23.
+
+### Sports / Deaths / Current Events
+Sports: UC football (6–6) vs Alabama (9–3) Gasparilla Bowl Fri 2:30 ET ESPN, Raymond James; Bengals 30–20 KC, at CAR Sun; TNF SF 31–21 LAC (13–1); Sat SEA at PHI 5 FOX, CHI at BUF 8:20 CBS; CFP first round Fri Indiana at BYU 8 ET ESPN; UC hoops 10–1 hosts Clemson Sat 9, Xavier at Marquette Sat 6:30; Duke 99–64 Grambling; MLS Cup Fri NE at VAN 9 ET FOX/Apple; NBA Dec 17 PHI 111–108 DAL, ATL 122–115 at DEN, POR 108–100 at IND, Spurs 23–5 best record; NHL NJ 2–1 TOR (26–9–0), EDM 5–1 DAL, UTA 1–0 CAR, CHI–OTT in Düsseldorf Dec 18; MLB lockout week 3; PSG won Intercontinental Cup 2–0 Mamelodi Sundowns. Deaths (Wikipedia Deaths in 2026, Dec 11–18): Lee Majors 87, Paul Martin 88, Pat Vegas 85, Harvey Goldsmith 80, Deen Castronovo 62, Michael Durrell 87, José E. Serrano 83, Robin Dixon 91, Susan Walsh 64, Jim Fox 83, Monte Moore 96, Raoni Metuktire 94. News: Congress overrode Epstein Files Transparency Act II veto (House 415–5, Tuberville lone Senate no; Blanche says DOJ will challenge); Sara Duterte convicted 15–4–1 and removed; Iran hit 8+ tankers in 24 hours; Burnham Lords-to-senate proposal; Poundland rescued (~10,500 jobs); Asiana final flight, merged into Korean Air; Asansol mine toll 33; Huancavelica landslide 19 dead; Gaza storms 18 dead; Gibraltar first woman chief minister Gemma Arias-Vasquez.
+
+### Notes
+Run fired Friday Dec 18, 2026 (~12:06 UTC); header dated Friday, December 18, 2026. Dec 18 not previously used for This Day in History. No current chart used: Hot 100 and Billboard 200 dated Dec 19 and Netflix week ending Dec 13 had all already appeared on earlier sheets, so a 4th evergreen list was used. 6 songs: Spotify IDs from kworb artist song pages (Wikidata P1902 artist IDs), all oEmbed-verified; Apple IDs from the iTunes Search API. Cloud git push succeeded. No local trivia folder connected. Pruned table rows and per-run sections dated before Sep 25.
+
+_Last updated: December 18, 2026_
