@@ -22,6 +22,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 21 | Tajikistan | Dushanbe (name means "Monday," for its Monday market) |
+| Dec 21 | Bhutan | Thimphu (no traffic lights; police direct traffic) |
+| Dec 21 | Belarus | Minsk (Lee Harvey Oswald lived there 1960–62) |
+| Dec 21 | Madagascar | Antananarivo ("City of the Thousand"; "Tana") |
 | Dec 18 | Nepal | Kathmandu (Everest base city; only non-rectangular national flag) |
 | Dec 18 | Guyana | Georgetown (only English-official country in South America) |
 | Dec 18 | North Macedonia | Skopje (Mother Teresa birthplace, 1910) |
@@ -258,10 +262,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 28 | Kosovo | Pristina (Europe's newest capital — independence declared 2008; youngest population in Europe by median age) |
 | Sep 28 | Tuvalu | Funafuti (one of the smallest/lowest-lying countries; major national revenue from licensing the .tv internet domain) |
 | Sep 28 | Mauritius | Port Louis (island where the dodo lived and was wiped out within ~a century of Dutch arrival) |
-| Sep 25 | Nauru | No official capital — the only country without one; government sits in Yaren district (whole country ~8 sq mi) |
-| Sep 25 | Netherlands | Amsterdam (constitutional capital) but The Hague is the seat of government, parliament, Supreme Court and the monarch |
-| Sep 25 | Togo | Lomé (sits directly on the Ghana border) |
-| Sep 25 | Indonesia | Jakarta, officially being replaced by Nusantara on Borneo; Jakarta sinking up to 10 in/yr in places |
 
 
 
@@ -273,6 +273,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Show | Character | Actor |
 |------|------|-----------|-------|
+| Dec 21 | Maverick (1957–62) | Bret Maverick | James Garner |
+| Dec 21 | The Big Valley (1965–69) | Victoria Barkley | Barbara Stanwyck |
+| Dec 21 | Good Times (1974–79) | J.J. Evans ("Dy-no-mite!") | Jimmie Walker |
+| Dec 21 | The A-Team (1983–87) | B.A. Baracus | Mr. T |
+| Dec 21 | Growing Pains (1985–92) | Dr. Jason Seaver | Alan Thicke (wrote Diff'rent Strokes and Facts of Life themes) |
+| Dec 21 | Sliders (1995–2000) | Quinn Mallory | Jerry O'Connell (Vern in Stand by Me) |
 | Dec 18 | The Invaders (1967–68) | David Vincent | Roy Thinnes |
 | Dec 18 | Starsky & Hutch (1975–79) | Ken "Hutch" Hutchinson | David Soul (No. 1 hit "Don't Give Up on Us") |
 | Dec 18 | Vega$ (1978–81) | Dan Tanna | Robert Urich |
@@ -620,12 +626,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 28 | Gimme a Break! (1981–87) | Nell Harper | Nell Carter (Tony winner for Ain't Misbehavin'; Joey Lawrence's first regular role) |
 | Sep 28 | MacGyver (1985–92) | Angus MacGyver | Richard Dean Anderson (first name withheld until season 7) |
 | Sep 28 | 3rd Rock from the Sun (1996–2001) | Dick Solomon | John Lithgow (three Emmys for the role) |
-| Sep 25 | Julia (1968–71) | Julia Baker | Diahann Carroll (first Black woman to star in a network series in a non-servant role; Tony winner 1962) |
-| Sep 25 | The Monkees (1966–68) | drummer / himself | Micky Dolenz (child actor in Circus Boy at 11; couldn't play drums when cast; 1967 Emmy for Outstanding Comedy) |
-| Sep 25 | Chico and the Man (1974–78) | Chico Rodriguez | Freddie Prinze (just turned 20 at premiere; son Freddie Prinze Jr. was 10 months old when he died in 1977) |
-| Sep 25 | Knight Rider (1982–86) | Michael Knight | David Hasselhoff (KITT voiced by William Daniels — later Mr. Feeny — uncredited by his own request) |
-| Sep 25 | The Equalizer (1985–89) | Robert McCall | Edward Woodward (The Wicker Man; heart attack mid-run, Robert Mitchum filled in) |
-| Sep 25 | A Different World (1987–93) | Whitley Gilbert | Jasmine Guy (trained dancer; Debbie Allen took over directing in S2) |
 
 
 
@@ -639,6 +639,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Topic / Question | Answer |
 |------|-----------------|--------|
+| Dec 21 | British PM born Dec 21, 1804, novelist (Coningsby, Sybil) | Benjamin Disraeli |
+| Dec 21 | Narnia under the White Witch: "always winter and never ___" | Christmas (The Lion, the Witch and the Wardrobe) |
+| Dec 21 | Andersen tale behind Disney's Frozen | "The Snow Queen" |
+| Dec 21 | "There's a certain Slant of light, / Winter Afternoons" | Emily Dickinson |
+| Dec 21 | Robinson Crusoe's companion named for a weekday; author | Friday; Daniel Defoe |
+| Dec 21 | Two Bookers, Wolf Hall and Bring Up the Bodies | Hilary Mantel |
 | Dec 18 | Paul Klee (born Dec 18, 1879) taught with Kandinsky at which school | The Bauhaus |
 | Dec 18 | Pen name of H. H. Munro ("The Open Window") | Saki |
 | Dec 18 | Fictional republic in The Handmaid's Tale (Atwood) | Gilead |
@@ -992,12 +998,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 28 | Ten-play "Pittsburgh Cycle" playwright | August Wilson (Pulitzers for Fences and The Piano Lesson; one play per decade of the 20th century) |
 | Sep 28 | Chilean poet, 1971 Nobel | Pablo Neruda (pen name; born Ricardo Eliécer Neftalí Reyes Basoalto, likely after Czech writer Jan Neruda) |
 | Sep 28 | Inventor of the mobile (sculpture) | Alexander Calder (trained mechanical engineer; Duchamp coined the name "mobile" in 1931) |
-| Sep 25 | Moulin Rouge posters / modern advertising art | Henri de Toulouse-Lautrec (broken thighbones left him ~4'8"; died at 36) |
-| Sep 25 | First woman to win the Pulitzer for Fiction | Edith Wharton, 1921, The Age of Innocence (jury had voted for Main Street; trustees overruled) |
-| Sep 25 | Pictures at an Exhibition / Night on Bald Mountain composer | Modest Mussorgsky (1874 solo piano; famous version is Ravel's 1922 orchestration) |
-| Sep 25 | "so much depends / upon / a red wheel / barrow" poet | William Carlos Williams (full-time pediatrician in Rutherford NJ for 40+ years) |
-| Sep 25 | A Raisin in the Sun (1959) playwright | Lorraine Hansberry (first play by a Black woman on Broadway; title from Hughes's "Harlem"; died at 34) |
-| Sep 25 | "The past is a foreign country: they do things differently there" opener | The Go-Between, L.P. Hartley, 1953 |
 
 
 
@@ -1010,6 +1010,16 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Category | Topic/Fact |
 |------|----------|-----------|
+| Dec 21 | Science | Newgrange (older than Stonehenge/Great Pyramid) lit inside only around winter solstice |
+| Dec 21 | Geography | Utqiaġvik (Barrow), Alaska: sun sets mid-Nov, about two months of polar night |
+| Dec 21 | Space | Apollo 8 crew read Genesis on Christmas Eve 1968, then most-watched broadcast |
+| Dec 21 | Movies | Snow White "Disney's Folly"; honorary Oscar with seven miniature statuettes |
+| Dec 21 | Music | Frankie Valli's "Grease" (1978) written by Barry Gibb |
+| Dec 21 | Tennis | Chris Evert (born Dec 21, 1954) won a Slam title 13 straight years, 1974–86 |
+| Dec 21 | Pop Culture | Samuel L. Jackson (born Dec 21, 1948) was an usher at MLK's funeral |
+| Dec 21 | Books | Phileas Fogg wins wager Dec 21, 1872, by gaining a day traveling east |
+| Dec 21 | Food | Coquito means "little coconut" (Puerto Rican holiday drink) |
+| Dec 21 | Hockey | Antti Niemi went from Chicago backup to 2010 Stanley Cup champion |
 | Dec 18 | Sports | 1932 first NFL playoff game moved indoors to Chicago Stadium, 80-yard dirt field after a circus |
 | Dec 18 | Music | Keith Richards dreamed the Satisfaction riff; tape had ~40 min of snoring |
 | Dec 18 | Movies | Spielberg rejected by USC film school; Cal State Long Beach degree 2002 |
@@ -1619,20 +1629,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 28 | Weather | Hottest air temperature ever officially recorded: 134°F, Furnace Creek, Death Valley, July 10, 1913 — still disputed |
 | Sep 28 | Local (Cincinnati) | American Sign Museum, Camp Washington — only public museum of its kind in the US; indoor "Main Street" of restored neon |
 | Sep 28 | Reds bar-bet | Eric Davis homered in his first World Series at-bat (2-run shot off Dave Stewart, Game 1, 1990); lacerated a kidney in Game 4, left in an Oakland hospital and paid his own way home — start of his feud with Marge Schott |
-| Sep 25 | Space | Every planet lined up side by side just fits in the Earth–Moon gap (~238,000 mi of planets vs ~239,000 mi) |
-| Sep 25 | Science | Bismuth listed as heaviest stable element for 200 yrs; caught decaying in 2003, half-life ~1 billion times the age of the universe |
-| Sep 25 | Geography | Reno, Nevada is farther west than Los Angeles (California's coast swings east below Point Conception) |
-| Sep 25 | Animals | Axolotl regrows limbs, jaw, spinal cord and brain tissue, never leaves its larval form; critically endangered near Mexico City |
-| Sep 25 | Body | Each eye has a blind spot where the optic nerve exits the retina; the brain paints in the missing patch |
-| Sep 25 | Food | Every vanilla pod outside Mexico is hand-pollinated; technique worked out in 1841 by Edmond Albius, a 12-year-old enslaved boy on Réunion |
-| Sep 25 | Language | "Mortgage" = Old French "dead pledge" |
-| Sep 25 | History | Last US Civil War pension paid until 2020 — Irene Triplett, $73.13/month, father fought for both sides |
-| Sep 25 | Math | Monty Hall problem — switching wins 2/3; ~10,000 readers wrote to tell Marilyn vos Savant she was wrong, ~1,000 with PhDs |
-| Sep 25 | Sports | Indy 500 milk tradition began with Louis Meyer's buttermilk in 1936; a dairy exec saw the photo and made it permanent |
-| Sep 25 | Pop Culture | "The Twist" (Chubby Checker) is the only song to hit #1 on the Hot 100 in two separate runs (1960 and 1962) |
-| Sep 25 | Weather | Mawsynram, India — wettest inhabited place, ~467 in/yr; huts roofed with grass to muffle the rain noise |
-| Sep 25 | Local (Cincinnati) | Mount Airy Forest (1911) — first municipal reforestation project in the US; ~1,470 acres, over a million trees on exhausted farmland |
-| Sep 25 | Reds bar-bet | Only double no-hitter in MLB history — Fred Toney (CIN) vs. Hippo Vaughn (CHC), May 2, 1917; Vaughn lost his in the 10th, Jim Thorpe drove in the run, Toney finished a 10-inning no-no, Reds 1–0 |
 
 
 
@@ -1644,6 +1640,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Calendar Date Used for "This Day in History" |
 |------|----------------------------------------------|
+| Dec 21 | December 21 (Pilgrims land at Plymouth 1620; Snow White premiere, Carthay Circle 1937; de Gaulle elected Fifth Republic president 1958; Apollo 8 launch 1968; Pan Am 103 Lockerbie 1988, 270 killed; winter solstice 3:50 p.m. EST. Born: Disraeli, Phil Donahue, Jane Fonda, Frank Zappa, Samuel L. Jackson, Chris Evert, Ray Romano, Florence Griffith Joyner, Kiefer Sutherland, Emmanuel Macron) |
 | Dec 18 | December 18 (New Jersey 3rd state 1787; 13th Amendment certified 1865; first NFL playoff game Bears 9–0 Portsmouth 1932; Project SCORE 1958; Argentina wins World Cup 2022. Born: Ty Cobb, Keith Richards, Spielberg, Brad Pitt, Steve Austin, Sia, Katie Holmes, Christina Aguilera, Billie Eilish) |
 | Dec 17 | December 17 (Bolívar dies Santa Marta 1830; Wright brothers first flights Kill Devil Hills 1903; The Simpsons series premiere "Simpsons Roasting on an Open Fire" 1989; Bouazizi self-immolation sparks Arab Spring 2010. Born: Beethoven (bapt.), Pope Francis, Eugene Levy, Bill Pullman, Milla Jovovich) |
 | Dec 16 | December 16, evening rerun (Cromwell Lord Protector 1653; Great White Fleet departs Hampton Roads 1907; United/TWA mid-air collision over NYC, 134 dead 1960; Operation Desert Fox begins 1998) |
@@ -1703,7 +1700,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 30 | September 30 (James Dean killed near Cholame CA 1955 — 71st anniv, first posthumous acting Oscar nominee; Babe Ruth's 60th HR off Tom Zachary 1927; The Flintstones premiere on ABC 1960, first prime-time animated series, Winston sponsor; also Magic Flute premiere 1791, Morton ether 1846, Hoover Dam dedicated 1935, James Meredith/Ole Miss 1962, Clemente 3,000th hit 1972, Cheers premiere 1982) |
 | Sep 29 | September 29 (Willie Mays' "The Catch" in Game 1 of the 1954 World Series — 72nd anniv; Chicago Tylenol murders begin 1982, source of tamper-evident packaging; Rudolf Diesel vanishes from a steamer 1913. Also noted: Hindenburg Line breached 1918 after a 56-hour bombardment, Babi Yar massacre begins 1941, Stacy Allison first American woman to summit Everest 1988, Dow falls a then-record 777.68 points in 2008, Gene Autry born 1907) |
 | Sep 28 | September 28 (Alexander Fleming discovers penicillin at St Mary's, London 1928 — 98th anniv; Ted Williams goes 6-for-8 in a doubleheader to finish at .406 in 1941 — 85th anniv, last .400 season; Paul Henderson's Summit Series Game 8 winner in Moscow with 34 seconds left, 1972. Also noted: siege of Yorktown begins 1781 (245th), first round-the-world flight completed in Seattle 1924 after 175 days, MS Estonia sinks in the Baltic 1994 killing 852, Rabin and Arafat sign Oslo II 1995, SpaceX Falcon 1 first privately developed liquid-fueled rocket to orbit 2008) |
-| Sep 25 | September 25 (first Tommy John surgery, Dr. Frank Jobe on Tommy John 1974 — odds put at 1 in 100, John won 164 more games; Publick Occurrences, first American newspaper, Boston 1690, shut down after one issue; Sonny Liston KOs Floyd Patterson in 2:06 at Comiskey 1962. Also noted: Congress sends 12 amendments to the states 1789, Little Rock Nine's first full day 1957, Arnold Palmer dies 2016, Stamford Bridge 1066) |
 
 
 
@@ -1714,6 +1710,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | National Days |
 |------|--------------|
+| Dec 21 | Crossword Puzzle Day; Humbug Day; National Flashlight Day; Phileas Fogg Win a Wager Day; National French Fried Shrimp Day; National Coquito Day; National Maine Day; Yule; National Homeless Persons' Remembrance Day; Winter Solstice |
 | Dec 18 | National Ugly Christmas Sweater Day; Answer the Telephone Like Buddy the Elf Day; National Twin Day; National Underdog Day; National Roast Suckling Pig Day; Qatar National Day; International Migrants Day; UN Arabic Language Day |
 | Dec 17 | Wright Brothers Day; National Maple Syrup Day; National Say It Now Day; Saturnalia begins; Bhutan National Day; Las Posadas continues |
 | Dec 16 | National Chocolate-Covered Anything Day; Barbie and Barney Backlash Day; Las Posadas begins; Bahrain National Day; Victory Day (Bangladesh) — evening rerun, same day |
@@ -1773,7 +1770,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 30 | National Chewing Gum Day; National Hot Mulled Cider Day; National Love People Day; Orange Shirt Day; National Women's Health & Fitness Day; National Mud Pack Day |
 | Sep 29 | National Coffee Day; National VFW Day; World Heart Day; Urban National Wildlife Refuge Day; National Silent E Day |
 | Sep 28 | National Drink Beer Day; National Good Neighbor Day; National Family Day; National Strawberry Cream Pie Day; National North Carolina Day; National Prop Trading Day; International Poke Day; World Rabies Day; International Day for Universal Access to Information (UNESCO) |
-| Sep 25 | National Comic Book Day; National One-Hit Wonder Day; National Quesadilla Day; National Lobster Day; National Daughter's Day; Math Storytelling Day; National Tune-Up Day; National Research Administrator Day; National Open the Magic Day; National Gay Men's HIV/AIDS Awareness Day (last Friday in September) |
 
 
 ---
@@ -1786,6 +1782,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | List | Top 3 |
 |------|------|-------|
+| Dec 21 | Most populous cities, UN World Urbanization Prospects 2025 (evergreen) | Jakarta ~42M; Dhaka ~40M; Tokyo ~33M |
+| Dec 21 | Planets with the most moons, NASA 2026 (evergreen) | Saturn 293; Jupiter 115; Uranus 29 |
+| Dec 21 | Most Olympic medals by an individual through 2026 (evergreen) | Michael Phelps 28; Larisa Latynina 18; Marit Bjørgen 15 |
+| Dec 21 | Most Daytona 500 wins through 2026 (evergreen, used in place of a current chart) | Richard Petty 7; Cale Yarborough 4; Allison, Jarrett, Gordon, Hamlin 3 each |
 | Dec 18 | Best-selling albums of all time, reported sales (evergreen) | Thriller (Michael Jackson) ~70M; Back in Black (AC/DC) ~50M; The Dark Side of the Moon (Pink Floyd) ~45M |
 | Dec 18 | Highest waterfalls (evergreen) | Angel Falls 979 m; Tugela Falls ~947 m; Tres Hermanas 914 m |
 | Dec 18 | Most abundant elements in the universe by mass (evergreen) | Hydrogen ~74%; Helium ~24%; Oxygen ~1% |
@@ -1860,6 +1860,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 21 | First basketball game Dec 21, 1891, Springfield YMCA school, peach baskets | James Naismith |
+| Dec 21 | Conrad Hubert's company selling David Misell's 1899 flashlight became | Eveready |
+| Dec 21 | Edward H. Johnson (Edison partner) 1882 first electric lights on | A Christmas tree (80 red, white and blue bulbs) |
+| Dec 21 | Danish toy company, Billund 1932, "leg godt" | Lego (Ole Kirk Christiansen) |
+| Dec 21 | French tire company 1889, guidebook 1900 | Michelin (André and Édouard) |
+| Dec 21 | Akron tire company 1898 (Frank Seiberling), named for vulcanization inventor | Goodyear (Charles Goodyear) |
 | Dec 18 | DreamWorks SKG 1994, the K and G with Spielberg | Jeffrey Katzenberg and David Geffen |
 | Dec 18 | Wallpaper cleaner from Kutol Products, Cincinnati | Play-Doh (toy from 1956) |
 | Dec 18 | Spencer Silver's weak glue (1968) + Art Fry's hymnal bookmarks | Post-it Notes (national 1980) |
@@ -2213,12 +2219,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 28 | KFC franchising | Harland Sanders started at 62 after a new interstate bypassed his Corbin KY restaurant; "Colonel" is an honorary Kentucky commission, not military |
 | Sep 28 | L.L. Bean guarantee | 1912 Maine Hunting Shoe — stitching failed, 90 of the first 100 pairs returned; Bean refunded all and made it policy |
 | Sep 28 | Kings Island (Local) | Opened April 29, 1972 — Taft Broadcasting moved from flood-prone Coney Island; The Racer restarted the coaster industry, The Beast (1979) still the longest wooden coaster |
-| Sep 25 | Pyrex | Corning Glass Works, 1915; borosilicate developed for railroad lantern globes; Bessie Littleton baked a cake in a sawed-off battery jar |
-| Sep 25 | Vaseline | Robert Chesebrough, patented 1872, from "rod wax" on oil derricks; ate a spoonful daily, lived to 96 |
-| Sep 25 | Chuck Taylor / Converse All Star | Converse founded 1908; Chuck Taylor a semi-pro player hired as salesman 1921, name on the ankle patch 1932, never got a royalty |
-| Sep 25 | Red Bull | Dietrich Mateschitz, Austria 1987, adapted from Thai Krating Daeng ("red gaur") after it cured his jet lag |
-| Sep 25 | First drive-thru-only restaurant | In-N-Out, 1948, Baldwin Park CA; Harry & Esther Snyder's two-way speaker box, no indoor seating, no carhops |
-| Sep 25 | Cintas (Local) | 1929, Richard "Doc" Farmer collecting and laundering Cincinnati factory rags; now a Fortune 500 uniform company in Mason OH |
 
 
 
@@ -2229,6 +2229,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Song | Artist | Year |
 |------|------|--------|------|
+| Dec 21 | Cannonball | The Breeders | 1993 |
+| Dec 21 | Run-Around | Blues Traveler | 1994 |
+| Dec 21 | Champagne Supernova | Oasis | 1995 |
+| Dec 21 | Don't Speak | No Doubt | 1996 |
+| Dec 21 | Seven Nation Army | The White Stripes | 2003 |
+| Dec 21 | I Gotta Feeling | Black Eyed Peas | 2009 |
 | Dec 18 | Jump Around | House of Pain | 1992 |
 | Dec 18 | Black Hole Sun | Soundgarden | 1994 |
 | Dec 18 | Love Is Strong | The Rolling Stones | 1994 |
@@ -2565,12 +2571,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Sep 28 | Mambo No. 5 (A Little Bit of...) | Lou Bega | 1999 |
 | Sep 28 | Hot in Herre | Nelly | 2002 |
 | Sep 28 | Bleeding Love | Leona Lewis | 2007 |
-| Sep 25 | Tennessee | Arrested Development | 1992 |
-| Sep 25 | Shimmer | Fuel | 1998 |
-| Sep 25 | Inside Out | Eve 6 | 1998 |
-| Sep 25 | Try Again | Aaliyah | 2000 |
-| Sep 25 | Fat Lip | Sum 41 | 2001 |
-| Sep 25 | 1985 | Bowling for Soup | 2004 |
 
 ---
 
@@ -2749,11 +2749,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 
 
-
-## September 25, 2026 (v73)
-
-### Notes
-Friday run (daily cadence). Reds 74-85 verified from the MLB Stats API standings + schedule endpoints (W1 streak, last 10 4-6, 26.0 GB, 5th NL Central, eliminated); last night 7-6 win at Atlanta; today at Toronto 7:07 p.m. ET, first of the final three. Box office weekend still Sept 18-20 (Resident Evil, $60.15M) - fifth run on the same weekend, so the fun fact was rotated again to Cregger having never seen any of the six prior RE films, building from RE2/3/4, the $80M budget and the Prague/Dariusz Wolski IMAX shoot; the Sep 21/22/23/24 framings were all avoided. First-draft picks were checked against the full memory log and a large batch were caught as repeats and replaced: TV (Peyton Place/Mia Farrow used Aug 5, Ben Casey/Vince Edwards used Aug 6 -> Julia and The Monkees); Arts (Goya used Jul 9, Chopin used Jul 8, Saint-Saens used Jul 9 -> Toulouse-Lautrec, Mussorgsky); Founded (parking meter used Jul 9, fortune cookie used Aug 20 -> Pyrex, In-N-Out drive-thru); General (narwhal tusk used Aug 11, Stanley Cup misspellings used Aug 13, vanilla used Aug 12 and Aug 27 in the old framing, space-smells-like-seared-steak used Aug 13, Olympic art competitions used Aug 20, Findlay Market used Sep 3, Spring Grove used Sep 1, Martha the passenger pigeon used Sep 8 -> Earth-Moon planet gap, Indy 500 milk, a new vanilla angle centered on Edmond Albius, Mount Airy Forest); Music ("Complicated"/Avril Lavigne used Jul 6 -> "1985"/Bowling for Soup). Capitals were all-world and all fresh on the first pass. All 6 Spotify IDs oEmbed-verified in-session; all 6 Apple Music IDs from the iTunes Search API - no drops this run, every song resolved first try. Sept 25 not previously used for This Day in History. New local Founded entry: Cintas. New local General entry: Mount Airy Forest. New Reds bar-bet: the 1917 Toney/Vaughn double no-hitter. Sports card covers NFL (Falcons 35-14 Packers on TNF; Bengals 2-0, at Pittsburgh Sunday), MLB final weekend (Brewers to 100 wins; AL Central and AL West both live), Presidents Cup (US 3-2 after Thursday four-ball at Medinah), NCAA Week 5 AP top five, NHL opener Sept 29 on the new 84-game schedule, WNBA playoffs, MLS Decision Day Oct 3. No 12-week pruning needed (oldest table rows Aug 13). Pruned thursday-trivia-2026-09-16.html per the 7-file archive window.
 
 ## September 28, 2026 (v74)
 
@@ -3568,4 +3563,18 @@ Sports: UC football (6–6) vs Alabama (9–3) Gasparilla Bowl Fri 2:30 ET ESPN,
 ### Notes
 Run fired Friday Dec 18, 2026 (~12:06 UTC); header dated Friday, December 18, 2026. Dec 18 not previously used for This Day in History. No current chart used: Hot 100 and Billboard 200 dated Dec 19 and Netflix week ending Dec 13 had all already appeared on earlier sheets, so a 4th evergreen list was used. 6 songs: Spotify IDs from kworb artist song pages (Wikidata P1902 artist IDs), all oEmbed-verified; Apple IDs from the iTunes Search API. Cloud git push succeeded. No local trivia folder connected. Pruned table rows and per-run sections dated before Sep 25.
 
-_Last updated: December 18, 2026_
+## December 21, 2026 (v132)
+
+### NFL
+ESPN byteam 2026, splitId 0, pulled Mon Dec 21 before MNF (NE at KC): Detroit Lions 404.4 yds/g (5,662 total, 14 GP, 1st in total); top 5 Lions / 49ers 400.4 (5,606, 14) / Panthers 399.2 (5,589, 14) / Bears 398.1 (5,573, 14) / Bills 391.9 (5,486, 14). Bengals 376.3 yds/g 8th, 5,268 total 7th (computed from sorted totals; ESPN totalYards rank array mirrors per-game order), 9–5 after 45–20 loss at CAR. Next: Sat Dec 26 at IND 4:30 p.m. EST, NFL Network (ESPN schedule API).
+
+### Box Office
+Avengers: Doomsday $365M domestic opening estimate (record, passing Brand New Day $360.1M), ~$975M worldwide; Dune: Part Three $78M (~$181M WW); Sunrise on the Reaping $6M. Fun fact used: Marvel holds top five domestic openings; 41% RT critics, 83% audience, B CinemaScore. Coming Dec 23–27: Angry Birds 3 (Dec 23), Werwulf (Eggers, Dec 25), Jumanji 3 (Dec 25).
+
+### Sports / Deaths / Current Events
+Sports: CAR 45–20 CIN; BUF 34–28 CHI; SEA 25–17 PHI; DET 27–24 MIN; DEN 31–30 LV; MNF NE at KC; Alabama 37–27 UC Gasparilla (Keelon Russell 4 TD record); CFP first round BYU 31–21 Indiana, Iowa 25–24 Tennessee, Texas 44–18 Boise State, Miami 35–33 2OT Texas Tech; QFs BYU–Georgia Peach, Iowa–Notre Dame Cotton, Texas–Wake Forest Rose, Miami–Utah Fiesta; UC hoops 63–50 Clemson (11–1, 9 straight, Collins 22), hosts Marist Tue; Marquette 75–53 Xavier; Whitecaps 1–0 Revolution first MLS Cup (Laborda); Spurs 24–6, Celtics 118–115 Pistons, Lakers 114–106 Nuggets, Raptors 108–106 Rockets; McDavid 1,300th point; Flyers 4–1 Bruins 5 straight; MLB lockout final 2026 session Dec 17 no movement ($258.2M cap / $180.2M floor proposal); PNC Championship Team Duval 27-under. Deaths (dead-people.com list, major names confirmed by news searches): Frankie Valli 92, Lance Henriksen 86, Geneviève Bujold 84, Antti Niemi 43, Craig Perret 75, Márta Mészáros 95, Solomon H. Snyder 87, Chavalit Yongchaiyudh 95, Gilbert Padilla 98, Socorro Ramos 103, Bobby Barth 74. News: UN Security Council failed 11th straw poll for Guterres successor, caretaker planned (Catherine Pollard floated), term ends Dec 31; Mangione federal sentence 35 years 5 months; Trump says US troops may leave South Korea; drones hit three ships in Romanian Black Sea waters; UNSC phased one-year UNIFIL exit; France 70,000 police for protests, budget forced through; Asansol mine toll 50; Huancavelica landslide 21; Ecuador floods 11.
+
+### Notes
+Run fired Monday Dec 21, 2026 (~12:06 UTC); header dated Monday, December 21, 2026. Dec 21 not previously used for This Day in History. No current chart used: Billboard charts dated Dec 19 and Netflix week ending Dec 13 had all appeared on earlier sheets, so a 4th evergreen list was used. 6 songs: Spotify IDs from kworb artist song pages (Breeders and Blues Traveler artist IDs via Wikidata P1902), all oEmbed-verified; Apple IDs from the iTunes Search API. Wikipedia API rate-limited (429) from the shell. Cloud git push succeeded. No local trivia folder connected. Pruned table rows and per-run sections dated before Sep 28.
+
+_Last updated: December 21, 2026_
