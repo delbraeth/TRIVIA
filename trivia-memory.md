@@ -22,6 +22,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 24 | Bahrain | Manama (King Fahd Causeway to Saudi Arabia, 1986) |
+| Dec 24 | Benin | Porto-Novo (government mostly in Cotonou; Dahomey until 1975) |
+| Dec 24 | Palau | Ngerulmud (on Babeldaob; replaced Koror 2006) |
+| Dec 24 | Netherlands | Amsterdam (constitutional capital; government in The Hague) |
 | Dec 23 | Liberia | Monrovia (named for James Monroe) |
 | Dec 23 | Trinidad and Tobago | Port of Spain (Carnival, steelpan) |
 | Dec 23 | Kosovo | Pristina (Bill Clinton Boulevard; uses euro) |
@@ -258,10 +262,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 1 | Vanuatu | Port Vila (formerly New Hebrides, Anglo-French condominium until 1980 — two police forces, two legal systems) |
 | Oct 1 | Liechtenstein | Vaduz (doubly landlocked, with Uzbekistan; major false-teeth exporter) |
 | Oct 1 | Cabo Verde | Praia (Santiago island; Cesária Évora, the "Barefoot Diva") |
-| Sep 30 | Sierra Leone | Freetown (founded 1792 for formerly enslaved people incl. Black Loyalists resettled from Nova Scotia; huge natural harbor) |
-| Sep 30 | Lesotho | Maseru (only country entirely above 1,000 m; enclaved by South Africa) |
-| Sep 30 | Samoa | Apia (Robert Louis Stevenson buried on Mount Vaea; skipped Fri Dec 30, 2011 by crossing the date line) |
-| Sep 30 | Luxembourg | Luxembourg City (world's last grand duchy; first country with free nationwide public transport, 2020) |
 
 
 
@@ -273,6 +273,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Show | Character | Actor |
 |------|------|-----------|-------|
+| Dec 24 | Dennis the Menace (1959–63) | Dennis Mitchell | Jay North |
+| Dec 24 | Peyton Place (1964–69) | Allison MacKenzie | Mia Farrow (left 1966, married Sinatra) |
+| Dec 24 | Baretta (1975–78) | Det. Tony Baretta (cockatoo Fred) | Robert Blake |
+| Dec 24 | Scarecrow and Mrs. King (1983–87) | Amanda King | Kate Jackson |
+| Dec 24 | Who's the Boss? (1984–92) | Angela Bower | Judith Light |
+| Dec 24 | 3rd Rock from the Sun (1996–2001) | Dick Solomon (3 Emmys) | John Lithgow |
 | Dec 23 | My Three Sons (1960–72) | Steve Douglas | Fred MacMurray |
 | Dec 23 | Ben Casey (1961–66) | Dr. Ben Casey | Vince Edwards |
 | Dec 23 | The Carol Burnett Show (1967–78) | Regular ("The Dentist" sketch with Harvey Korman) | Tim Conway |
@@ -620,12 +626,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 1 | Square Pegs (1982–83) | Patty Greene | Sarah Jessica Parker |
 | Oct 1 | All My Children | Erica Kane | Susan Lucci |
 | Oct 1 | Xena: Warrior Princess (1995–2001) | Xena | Lucy Lawless |
-| Sep 30 | McMillan & Wife (1971–77) | Commissioner Stewart McMillan | Rock Hudson |
-| Sep 30 | Police Woman (1974–78) | Sgt. Pepper Anderson | Angie Dickinson |
-| Sep 30 | The Bionic Woman (1976–78) | Jaime Sommers | Lindsay Wagner |
-| Sep 30 | General Hospital | Luke Spencer | Anthony Geary |
-| Sep 30 | Dr. Quinn, Medicine Woman (1993–98) | Dr. Michaela Quinn | Jane Seymour |
-| Sep 30 | Car 54, Where Are You? (1961–63) | Officer Gunther Toody | Joe E. Ross |
 
 
 
@@ -639,6 +639,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Topic / Question | Answer |
 |------|-----------------|--------|
+| Dec 24 | Michael Holroyd (died this week) four-volume biography subject | George Bernard Shaw |
+| Dec 24 | Stephenie Meyer (born Dec 24, 1973) vampire saga | Twilight |
+| Dec 24 | Matthew Arnold (born Dec 24, 1822) "The sea is calm tonight" | "Dover Beach" (1867) |
+| Dec 24 | 1930 painting modeled on painter's sister and dentist | Grant Wood, American Gothic |
+| Dec 24 | Sargent 1884 portrait of Virginie Gautreau | Madame X |
+| Dec 24 | Composer died 3 months after Carmen premiere 1875 | Georges Bizet |
 | Dec 23 | William Kennedy (died Dec 22) 1984 Pulitzer novel, Francis Phelan, Albany 1938 | Ironweed |
 | Dec 23 | Van Gogh cut ear Dec 23, 1888 in Arles after fight with | Paul Gauguin |
 | Dec 23 | Humperdinck opera premiered Weimar Dec 23, 1893, Richard Strauss conducting | Hansel and Gretel |
@@ -992,12 +998,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 1 | First American woman to win the Nobel in Literature | Pearl S. Buck (1938; The Good Earth, 1932 Pulitzer) |
 | Oct 1 | Dracula author and day job | Bram Stoker — Lyceum Theatre business manager for Henry Irving |
 | Oct 1 | "Auld Lang Syne" poet | Robert Burns (1788; Burns Night Jan 25) |
-| Sep 30 | "All children, except one, grow up" opener | Peter Pan (Peter and Wendy, 1911) — J.M. Barrie (rights given to Great Ormond Street Hospital, 1929) |
-| Sep 30 | The Gleaners (1857) painter | Jean-François Millet |
-| Sep 30 | William Tell Overture composer | Gioachino Rossini (1829, his last opera) |
-| Sep 30 | "Casey at the Bat" (1888) poet | Ernest Lawrence Thayer |
-| Sep 30 | Lonesome Dove (1986 Pulitzer) author | Larry McMurtry |
-| Sep 30 | Hester Prynne / The Scarlet Letter (1850) | Nathaniel Hawthorne (added the 'w' to distance himself from Salem judge John Hathorne) |
 
 
 
@@ -1010,6 +1010,16 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Category | Topic/Fact |
 |------|----------|-----------|
+| Dec 24 | Food | Japan KFC Christmas, 1974 "Kentucky for Christmas" campaign |
+| Dec 24 | Books | Iceland Jólabókaflóð, Christmas Eve book flood |
+| Dec 24 | Food | Feast of the Seven Fishes, Italian-American Christmas Eve |
+| Dec 24 | Plants | Poinsettia named for Joel Roberts Poinsett, first US minister to Mexico |
+| Dec 24 | Music | Bing Crosby "White Christmas" best-selling single, 50M+ (Guinness) |
+| Dec 24 | TV | "Regift" popularized by Seinfeld "The Label Maker" (1995) |
+| Dec 24 | Basketball | Knicks most Christmas Day games, first in 1947 |
+| Dec 24 | TV | Ryan Seacrest (born Dec 24, 1974) New Year's Rockin' Eve after Dick Clark; Wheel of Fortune 2024 |
+| Dec 24 | Music | Ricky Martin (born Dec 24, 1971) joined Menudo at 12 |
+| Dec 24 | Business | Howard Hughes (born Dec 24, 1905) Hughes Tool Co. drill bit |
 | Dec 23 | TV | Festivus, Seinfeld "The Strike" 1997; pole, Airing of Grievances, Feats of Strength; Dan O'Keefe's father 1966 |
 | Dec 23 | Movies | Clint Eastwood mayor of Carmel-by-the-Sea 1986–88 |
 | Dec 23 | Movies | "Go ahead, make my day" — Sudden Impact (1983), only Dirty Harry film Eastwood directed |
@@ -1614,16 +1624,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 1 | History | Gutzon Borglum died March 1941; son Lincoln finished Mount Rushmore |
 | Oct 1 | Hoax | 1934 Loch Ness "Surgeon's Photograph" was a toy submarine with a model head; confessed 1994 |
 | Oct 1 | Local | Goetta — pork/beef + pinhead oats; Glier's in Covington; Goettafest |
-| Sep 30 | Animals | Wood frogs freeze solid in winter — heart and breathing stop; glucose protects cells |
-| Sep 30 | Geography | Chimborazo's summit is the point farthest from Earth's center (equatorial bulge), not Everest |
-| Sep 30 | Language | "Goodbye" is a contraction of "God be with ye" |
-| Sep 30 | Sports | Don Larsen's 1956 WS perfect game is the only postseason perfect game; Halladay's 2010 NLDS no-hitter vs the Reds was the 2nd postseason no-hitter |
-| Sep 30 | Pop Culture | Mister Rogers' cardigans were hand-knitted by his mother; one is in the Smithsonian |
-| Sep 30 | History | The Hundred Years' War lasted 116 years (1337–1453); name coined in the 1800s |
-| Sep 30 | Space | Sunsets on Mars are blue (dust scatters blue light forward) |
-| Sep 30 | Body | Humans appear to be the only animals that blush (Darwin: 'most human of all expressions') |
-| Sep 30 | Food | Nachos improvised 1943 by Ignacio 'Nacho' Anaya, Piedras Negras, Mexico |
-| Sep 30 | Local (Cincinnati) | 1937 Ohio River flood crested at 79.99 ft on Jan 26 — city record; 'Black Sunday' Mill Creek fire |
 
 
 
@@ -1635,6 +1635,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Calendar Date Used for "This Day in History" |
 |------|----------------------------------------------|
+| Dec 24 | December 24 (Treaty of Ghent 1814; Christmas Truce 1914; Libya independence 1951; Apollo 8 Earthrise photo 1968; Soviet invasion of Afghanistan begins 1979. Born: Kit Carson, Matthew Arnold, Howard Hughes, Ava Gardner, Mary Higgins Clark, Ricky Martin, Stephenie Meyer, Ryan Seacrest, Louis Tomlinson) |
 | Dec 23 | December 23 (Washington resigns commission at Annapolis 1783; USS Pueblo crew freed, Bridge of No Return 1968; Immaculate Reception, Steelers 13–7 Raiders 1972; Voyager nonstop unrefueled round-the-world flight lands 1986; Slovenia independence referendum 88.5% 1990. Born: Joseph Smith, Madam C.J. Walker, Chet Baker, Akihito, Harry Shearer, Susan Lucci, Jim Harbaugh, Eddie Vedder, Carla Bruni, Corey Haim, Finn Wolfhard) |
 | Dec 22 | December 22 (Embargo Act 1807; Sherman offers Savannah as Christmas gift 1864; Dreyfus convicted 1894; coelacanth caught off South Africa 1938; Colo born at Columbus Zoo, first zoo-born gorilla 1956; Brandenburg Gate reopens 1989; DADT repeal signed 2010) |
 | Dec 21 | December 21 (Pilgrims land at Plymouth 1620; Snow White premiere, Carthay Circle 1937; de Gaulle elected Fifth Republic president 1958; Apollo 8 launch 1968; Pan Am 103 Lockerbie 1988, 270 killed; winter solstice 3:50 p.m. EST. Born: Disraeli, Phil Donahue, Jane Fonda, Frank Zappa, Samuel L. Jackson, Chris Evert, Ray Romano, Florence Griffith Joyner, Kiefer Sutherland, Emmanuel Macron) |
@@ -1694,7 +1695,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 5 | October 5 (Dr. No premieres in London and Beatles release "Love Me Do" 1962 — 64th anniv; Monty Python's Flying Circus premieres on BBC 1969; Chief Joseph surrenders at Bear Paw, "I will fight no more forever" 1877; also Barry Bonds 71st/72nd HR 2001, Truman first televised White House address 1947, Steve Jobs dies 2011) |
 | Oct 2 | October 2 (Peanuts debuts in seven newspapers 1950 — 76th anniv, Schulz wanted "Li'l Folks"; Thurgood Marshall sworn in as first Black Supreme Court justice 1967; HMS Beagle returns Darwin to Falmouth 1836 — 190th anniv. Also noted: Gandhi born 1869; Alfred Hitchcock Presents 1955; The Twilight Zone premiere 1959; Woodrow Wilson stroke 1919) |
 | Oct 1 | October 1 (Walt Disney World opens 1971 — 55th anniv, $3.50 adult admission, ~27,000 acres via dummy companies; Roger Maris 61st HR off Tracy Stallard 1961, 23,154 fans, Frick "separate record"; Ford Model T introduced 1908 at $850. Also noted: Ruth called shot 1932, Jimmy Carter born 1924, Carson's first Tonight Show 1962, EPCOT 1982, Nigeria & Cyprus independence 1960) |
-| Sep 30 | September 30 (James Dean killed near Cholame CA 1955 — 71st anniv, first posthumous acting Oscar nominee; Babe Ruth's 60th HR off Tom Zachary 1927; The Flintstones premiere on ABC 1960, first prime-time animated series, Winston sponsor; also Magic Flute premiere 1791, Morton ether 1846, Hoover Dam dedicated 1935, James Meredith/Ole Miss 1962, Clemente 3,000th hit 1972, Cheers premiere 1982) |
 
 
 
@@ -1705,6 +1705,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | National Days |
 |------|--------------|
+| Dec 24 | Christmas Eve; National Eggnog Day; National Re-gifting Day; last night of Las Posadas |
 | Dec 23 | Festivus; National Pfeffernüsse Day; National Roots Day; Christmas Movie Marathon Day |
 | Dec 22 | National Date Nut Bread Day; Forefathers' Day |
 | Dec 21 | Crossword Puzzle Day; Humbug Day; National Flashlight Day; Phileas Fogg Win a Wager Day; National French Fried Shrimp Day; National Coquito Day; National Maine Day; Yule; National Homeless Persons' Remembrance Day; Winter Solstice |
@@ -1764,7 +1765,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 5 | National Do Something Nice Day; National Apple Betty Day; National Get Funky Day; National Rhode Island Day; National Child Health Day (first Monday in October); National Consignment Day (first Monday in October); World Teachers' Day |
 | Oct 2 | National Smarties Day; National Name Your Car Day; National Manufacturing Day (first Friday in October); National Body Language Day; National Custodial Worker's Recognition Day; National Fried Scallops Day; National Produce Misting Day; International Day of Non-Violence; World No Alcohol Day |
 | Oct 1 | National Pumpkin Spice Day; National Homemade Cookies Day; National Black Dog Day; National "JIFFY" Mix Day; National Fire Pup Day; National Hair Day; National Green City Day; International Coffee Day; World Vegetarian Day |
-| Sep 30 | National Chewing Gum Day; National Hot Mulled Cider Day; National Love People Day; Orange Shirt Day; National Women's Health & Fitness Day; National Mud Pack Day |
 
 
 ---
@@ -1777,6 +1777,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | List | Top 3 |
 |------|------|-------|
+| Dec 24 | Most expensive paintings sold at auction, as of Nov 2026 (evergreen) | Salvator Mundi (Leonardo) $450.3M; Portrait of Elisabeth Lederer (Klimt) $236.4M; Shot Sage Blue Marilyn (Warhol) $195M |
+| Dec 24 | Most career MLB hits, official MLB totals (evergreen) | Pete Rose 4,256; Ty Cobb 4,189; Hank Aaron 3,771 |
+| Dec 24 | Countries with the most time zones incl. territories, timeanddate.com (evergreen) | France 12; Russia 11; United States 11 |
+| Dec 24 | Netflix US Top 10 TV, week of Dec 14–20, 2026 (current chart) | The Murder of JonBenét Ramsey (limited series); Raising the Cannons S1; The Hunting Wives S2 |
 | Dec 23 | Longest bones in the human body (evergreen) | Femur ~48 cm; Tibia ~43 cm; Fibula ~40 cm |
 | Dec 23 | Largest stadiums by capacity (evergreen) | Narendra Modi Stadium 132,000; Rungrado 1st of May 114,000; Michigan Stadium 107,601 |
 | Dec 23 | Highest capital cities by elevation (evergreen) | La Paz ~3,640 m; Quito ~2,850 m; Bogotá ~2,640 m |
@@ -1863,6 +1867,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 24 | 1955 misprinted Sears Santa phone number, Colorado Springs | NORAD Tracks Santa (Col. Harry Shoup, CONAD) |
+| Dec 24 | Jim Patterson (died this week) 1969 Lexington KY seafood chain | Long John Silver's |
+| Dec 24 | Joshua Lionel Cowen 1901 store-window electric train | Lionel |
+| Dec 24 | Eleanor Abbott 1948 game, recovering from polio in San Diego | Candy Land (Milton Bradley 1949) |
+| Dec 24 | Buddy LaRosa first Cincinnati pizzeria (Westwood) | LaRosa's, 1954 |
+| Dec 24 | Tiger Electronics toy, Dave Hampton & Caleb Chung, Christmas 1998 craze | Furby |
 | Dec 23 | Bell Labs device demonstrated Dec 23, 1947, replaced vacuum tube | Transistor (Bardeen, Brattain, Shockley; Nobel 1956) |
 | Dec 23 | Edward H. Johnson 1882, 80 red/white/blue bulbs | Electric Christmas lights |
 | Dec 23 | Alfred Mosher Butts 1938 "Criss-Crosswords", renamed 1948 | Scrabble |
@@ -2216,12 +2226,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 1 | Twister breakout | Johnny Carson & Eva Gabor on The Tonight Show, 1966 |
 | Oct 1 | Samsung origins | 1938 Daegu trading company — dried fish, vegetables, noodles; "three stars"; electronics 1969 |
 | Oct 1 | Local: United Dairy Farmers | Founded 1938 by Carl Lindner Sr. & children; first store Norwood OH, May 8, 1940 |
-| Sep 30 | Pizza Hut founded | 1958, Wichita KS, Dan & Frank Carney with $600 borrowed from their mother; small sign set the name |
-| Sep 30 | Hewlett-Packard name order | Coin toss, 1939 Palo Alto garage; Disney bought audio oscillators for Fantasia |
-| Sep 30 | Lincoln Logs | John Lloyd Wright (son of Frank Lloyd Wright), 1916, inspired by the Imperial Hotel, Tokyo foundations |
-| Sep 30 | Mr. Potato Head | Hasbro 1952 (George Lerner idea); first toy advertised on TV; used a real potato until the 1964 plastic body |
-| Sep 30 | Kitty Litter | Edward Lowe, 1947, Cassopolis MI — gave a neighbor absorbent clay instead of sand |
-| Sep 30 | Crosley Shelvador (Local) | First refrigerator with shelves in the door, Powel Crosley Jr.'s Cincinnati company, 1930s |
 
 
 
@@ -2232,6 +2236,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Song | Artist | Year |
 |------|------|--------|------|
+| Dec 24 | Black or White | Michael Jackson | 1991 |
+| Dec 24 | Plush | Stone Temple Pilots | 1993 |
+| Dec 24 | Lovefool | The Cardigans | 1996 |
+| Dec 24 | Amazed | Lonestar | 1999 |
+| Dec 24 | How You Remind Me | Nickelback | 2001 |
+| Dec 24 | Bleeding Love | Leona Lewis | 2007 |
 | Dec 23 | Runaway Train | Soul Asylum | 1992 |
 | Dec 23 | Inside Out | Eve 6 | 1998 |
 | Dec 23 | You Get What You Give | New Radicals | 1998 |
@@ -2568,12 +2578,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 1 | Fallin' | Alicia Keys | 2001 |
 | Oct 1 | Unwell | Matchbox Twenty | 2003 |
 | Oct 1 | Party in the U.S.A. | Miley Cyrus | 2009 |
-| Sep 30 | Groove Is in the Heart | Deee-Lite | 1990 |
-| Sep 30 | Tearin' Up My Heart | *NSYNC | 1997 |
-| Sep 30 | Man! I Feel Like a Woman! | Shania Twain | 1999 |
-| Sep 30 | Hate to Say I Told You So | The Hives | 2000 |
-| Sep 30 | The Remedy (I Won't Worry) | Jason Mraz | 2002 |
-| Sep 30 | Unwritten | Natasha Bedingfield | 2004 |
 
 ---
 
@@ -2753,9 +2757,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 
 
-## September 30, 2026 (v76)
-
-### NFL
+## NFL
 Los Angeles Rams 428.7 yds/g (1,286 total, 3 GP), No. 1; top 5 Rams / Chiefs 424.0 / Bears 420.3 / Bills 417.0 / Ravens 415.7 (unchanged from Sep 29 — no games since MNF). Bengals 339.0 yds/g, 1,017 total, 14th in both; 232.0 pass (13th), 91.3 rush (27th); 2-1. Next: Sun Oct 4 vs Jacksonville 1:00 p.m. ET, Paycor Stadium. Source: ESPN team-stats endpoint, splitId '0'; ESPN ranks array matched the computed sort.
 
 ### Box Office
@@ -3587,4 +3589,18 @@ Sports: NBA approves Las Vegas expansion (Nancy Walton Laurie & Bill Laurie, 202
 ### Notes
 Run fired Wednesday Dec 23, 2026 (~12:06 UTC); header dated Wednesday, December 23, 2026. Dec 23 not previously used for This Day in History. Netflix US Top 10 Films, week ending Dec 20 used (last current chart was Billboard 200 on Dec 22). 6 songs: Spotify IDs from kworb artist song pages (artist IDs from kworb listener lists; Wikidata and MusicBrainz unavailable), all oEmbed-verified; Apple IDs from the iTunes Search API. Wikipedia current-events page fetched from the shell (Dec 22). Cloud git push succeeded. No local trivia folder connected. Pruned table rows and per-run sections dated Sep 29.
 
-_Last updated: December 23, 2026_
+## December 24, 2026 (v135)
+
+### NFL
+ESPN byteam 2026, splitId 0, pulled Thu Dec 24 (no games since MNF; Christmas games Fri); all teams 14 GP: Detroit Lions 404.4 yds/g (5,662 total, 1st in total); top 5 Lions / 49ers 400.4 (5,606) / Panthers 399.2 (5,589) / Bears 398.1 (5,573) / Bills 391.9 (5,486). Bengals 376.3 yds/g 8th, 5,268 total 8th, 9–5. Next: Sat Dec 26 at IND 4:30 p.m. EST, NFL Network (ESPN schedule API). Burrow limited (general soreness) but will play; Chase Brown (ankle) has a chance.
+
+### Box Office
+Avengers: Doomsday $456.1M domestic through Tue; record Tuesday $43.5M, record Monday $47.2M, $365.3M opening. Fun fact used: Christmas weekend projected $297M+, would top 2015 record $296.7M (The Force Awakens). Dune: Part Three $99.36M through Tue. NA 2026 box office passed $10B, first since 2019. Coming Dec 25–27: Jumanji: Open World ($45–55M proj.), Werwulf, Mr. Irrelevant (88% RT), Angry Birds Movie 3 (opened Wed Dec 23).
+
+### Sports / Deaths / Current Events
+Sports: Christmas NFL GB at CHI, BUF at DEN (Netflix), LAR at SEA (FOX); Nuggets 132–110 Lakers (Murray 39, ends LAL 5-game streak); Flagg 39 at SAC; Jazz 127–114 at Knicks (Markkanen 30); Bulls 143 at MIA; Christmas NBA Spurs at Knicks, MIA at BOS, PHI at LAL, OKC at MIN, DEN at GSW; bowls Dec 23: Stanford 50–35 Oregon St (Poinsettia), Air Force 31–7 UTSA (Armed Forces), New Mexico 34–20 Liberty (Frisco), Louisiana 31–25 Jacksonville St (New Orleans); No. 14 St. John's 75–68 at Seton Hall, No. 21 UConn 87–63 Georgetown; NHL holiday break, Oilers 58 pts lead; Boxing Day 7 PL games; MLB lockout week 4. Deaths: Clint Eastwood 96, Bobby Shantz 101, Frankie Valli 92, William Kennedy 98, Michael Holroyd 91, Jim Patterson 93, Lance Henriksen 86, Geneviève Bujold 84, Solomon H. Snyder 87, Chavalit Yongchaiyudh 94, Mohamed Mounir 72, Richard Portnow 79, Bobby Barth 74. Current events (Wikipedia Dec 23): Hormuz tankers hit mines; US–China Busan truce extended to July 10, 2027; Catherine Pollard caretaker UN Secretary-General; Tito Sotto confirmed Philippine VP; Kenya Ebola-free; Singapore runaway bus; Finland shoots down drone; Eastwood tributes.
+
+### Notes
+Run fired Thursday Dec 24, 2026 (~12:06 UTC); header dated Thursday, December 24, 2026. Dec 24 not previously used for This Day in History. Netflix US Top 10 TV, week ending Dec 20 used (last current chart was Netflix Films on Dec 23). 6 songs: Spotify IDs from kworb artist song pages (artist IDs from kworb listener lists), all oEmbed-verified; Apple IDs from the iTunes Search API. Wikipedia current-events page fetched from the shell (Dec 22–23); Wikipedia deaths page rate-limited, deaths from dead-people.com last-30-days plus news searches. Cloud git push succeeded via session GitHub connection. No local trivia folder connected. Pruned table rows and per-run sections dated before Oct 1.
+
+_Last updated: December 24, 2026_
