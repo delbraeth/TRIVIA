@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivia Night — December 31, 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f0f2f5; color:#1a1a2e; line-height:1.45; padding-bottom:40px; }
+  header { background:linear-gradient(135deg,#5b2a86,#9b1d64); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  header h1 { font-size:26px; letter-spacing:0.5px; }
+  header .date { font-size:14px; opacity:0.9; margin-top:3px; font-weight:600; }
+  .wrap { max-width:1180px; margin:0 auto; padding:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:16px; }
+  .card { background:#fff; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.08); overflow:hidden; border-top:5px solid #ccc; }
+  .card h2 { font-size:16px; padding:11px 16px; background:#fafafa; border-bottom:1px solid #eee; display:flex; align-items:center; gap:8px; }
+  .card .body { padding:12px 16px; font-size:14px; }
+  .card .body p { margin-bottom:7px; }
+  .card .body .q { font-weight:600; }
+  .card .body .a { color:#9b1d64; font-weight:700; }
+  ul { list-style:none; }
+  li { padding:5px 0; border-bottom:1px solid #f3f3f3; font-size:13.5px; }
+  li:last-child { border-bottom:none; }
+  .tag { display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; color:#fff; background:#9b1d64; padding:1px 6px; border-radius:3px; margin-right:6px; letter-spacing:0.5px; }
+  .reds { border-top-color:#c6011f; } .reds h2 { color:#c6011f; }
+  .nfl { border-top-color:#fb4f14; } .nfl h2 { color:#c13d0c; }
+  .box { border-top-color:#e8a317; } .box h2 { color:#b87800; }
+  .sports { border-top-color:#1565c0; } .sports h2 { color:#1565c0; }
+  .deaths { border-top-color:#555; } .deaths h2 { color:#444; }
+  .history { border-top-color:#2e7d32; } .history h2 { color:#2e7d32; }
+  .news { border-top-color:#00838f; } .news h2 { color:#00838f; }
+  .cap { border-top-color:#6a1b9a; } .cap h2 { color:#6a1b9a; }
+  .tv { border-top-color:#ad1457; } .tv h2 { color:#ad1457; }
+  .arts { border-top-color:#4527a0; } .arts h2 { color:#4527a0; }
+  .founded { border-top-color:#00695c; } .founded h2 { color:#00695c; }
+  .gen { border-top-color:#37474f; } .gen h2 { color:#37474f; }
+  .music { border-top-color:#1db954; } .music h2 { color:#179443; }
+  .reds-rec { font-size:46px; font-weight:800; color:#c6011f; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-rec { font-size:46px; font-weight:800; color:#fb4f14; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-team { text-align:center; font-size:15px; font-weight:700; color:#1a1a2e; margin-bottom:2px; }
+  .nfl-sub { text-align:center; font-size:13px; color:#555; margin-bottom:10px; }
+  .bengals-box { background:#fff8f4; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; font-size:13px; margin-top:10px; }
+  .next-row { background:#fff6f0; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#a33a08; margin-top:10px; }
+  .today-row { background:#fff4f4; border:1px solid #f2c9c9; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#8a0f1c; }
+  .sub { border-top:1px dashed #ddd; margin-top:12px; padding-top:10px; }
+  .sub h3 { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#b87800; margin-bottom:6px; }
+  .song-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,0.12);gap:8px;}
+  .song-row:last-of-type{border-bottom:none;}
+  .song-info{flex:1;min-width:0;}
+  .song-title{font-weight:700;font-size:14px;color:#1a1a2e;}
+  .song-meta{font-size:12px;color:rgba(0,0,0,0.55);margin-top:1px;}
+  .song-links{display:flex;gap:6px;flex-shrink:0;}
+  .song-links a{text-decoration:none;font-size:11px;font-weight:700;padding:4px 9px;border-radius:4px;white-space:nowrap;}
+  .song-links a.spotify{background:#1db954;color:#fff;}
+  .song-links a.apple{background:#fa233b;color:#fff;}
+  @media print { body { background:#fff; } .card { break-inside:avoid; box-shadow:none; border:1px solid #ddd; } }
+  .top3 { border-top-color:#ef6c00; } .top3 h2 { color:#e65100; }
+  .top3 h4 { font-size:13px; margin:10px 0 3px; color:#1a1a2e; }
+  .top3 h4:first-child { margin-top:0; }
+  .top3 h4 .src { font-weight:400; font-size:11px; color:#888; }
+  .top3 ol { margin:0 0 4px 20px; font-size:13.5px; }
+  .top3 ol li { border-bottom:none; padding:2px 0; }
+</style>
+
+</head>
+<body>
+<header>
+  <div>
+    <h1>🎯 Trivia Night</h1>
+    <div class="date">Reference Sheet — Thursday, December 31, 2026 (New Year's Eve)</div>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px;">
+    <a href="https://delbraeth.github.io/TRIVIA/states" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">STATES</a>
+    <a href="https://delbraeth.github.io/TRIVIA/presidents" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">PRESIDENTS</a>
+    <a href="https://delbraeth.github.io/tribond/" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">TRIBOND</a>
+    <div style="font-size: 24px;">🍺</div>
+  </div>
+</header>
+<!-- ARCHIVE-NAV -->
+<div style="background:rgba(0,0,0,0.35); padding:5px 24px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+  <span style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:rgba(255,255,255,0.4);">Archive</span>
+  <a href="./index.html" style="color:#fff; background:rgba(255,255,255,0.22); border:1px solid rgba(255,255,255,0.4); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:700; white-space:nowrap;">Today</a>
+  <a href="./thursday-trivia-2026-12-31.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 31</a>
+  <a href="./thursday-trivia-2026-12-30.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 30</a>
+  <a href="./thursday-trivia-2026-12-29.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 29</a>
+  <a href="./thursday-trivia-2026-12-28.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 28</a>
+  <a href="./thursday-trivia-2026-12-24.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 24</a>
+  <a href="./thursday-trivia-2026-12-23.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 23</a>
+  <a href="./thursday-trivia-2026-12-22.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 22</a>
+</div>
+
+<div class="wrap">
+<div class="grid">
+
+  <div class="card nfl">
+    <h2>🏈 NFL — Most Total Offense</h2>
+    <div class="body">
+      <div class="nfl-rec">403.3</div>
+      <div class="nfl-team">Detroit Lions — yards per game</div>
+      <div class="nfl-sub">6,050 total yards (1st) · 15 games played</div>
+      <ul>
+        <li><span class="tag">1</span><strong>Detroit Lions</strong> — 403.3/g &nbsp;<span style="color:#777;">(6,050 yds, 15 GP)</span></li>
+        <li><span class="tag">2</span><strong>Carolina Panthers</strong> — 395.5/g &nbsp;<span style="color:#777;">(5,933 yds, 15 GP)</span></li>
+        <li><span class="tag">3</span><strong>Buffalo Bills</strong> — 390.6/g &nbsp;<span style="color:#777;">(5,859 yds, 15 GP)</span></li>
+        <li><span class="tag">4</span><strong>San Francisco 49ers</strong> — 389.9/g &nbsp;<span style="color:#777;">(5,849 yds, 15 GP)</span></li>
+        <li><span class="tag">5</span><strong>Chicago Bears</strong> — 387.7/g &nbsp;<span style="color:#777;">(5,816 yds, 15 GP)</span></li>
+      </ul>
+      <div class="bengals-box">🐅 <strong>Bengals:</strong> 372.1 yards per game, <strong>9th</strong> in the NFL. 5,581 total yards, also <strong>9th</strong> (15 games). Record: <strong>10–5</strong>, first in the AFC North. A win tonight clinches the division and ends a three-year playoff drought.</div>
+      <div class="next-row">🎆 TONIGHT: Thursday, Dec 31 vs. Baltimore Ravens · 8:15 p.m. EST (Prime Video)</div>
+      <p style="font-size:11px;color:#888;margin-top:8px;">Source: ESPN team-stats endpoint (own offense, splitId 0), pulled Thursday morning. Every team has played 15 games; Week 17 kicks off tonight in Cincinnati.</p>
+    </div>
+  </div>
+
+  <div class="card box">
+    <h2>🎬 Box Office — Holiday Week</h2>
+    <div class="body">
+      <p><span class="q">#1 <em>Avengers: Doomsday</em></span> (Marvel/Disney) earned <span class="a">$23.1 million</span> on Tuesday, Dec 29, up 8% from Monday. That brings it to <strong>$681.5M</strong> domestic after 12 days, and more than <strong>$1.5 billion</strong> worldwide.</p>
+      <p>💡 <strong>Fun fact:</strong> <em>Doomsday</em> set the domestic opening-weekend record ($365M) while selling <em>fewer</em> tickets than the previous record holder, <em>Spider-Man: Brand New Day</em>: about 22.4 million admissions against 24 million. Pricier premium-format screens made up the difference.</p>
+      <p><strong>Tuesday #2</strong> <em>Jumanji: Open World</em>, $10.3M ($74.5M total) · <strong>#3</strong> <em>Dune: Part Three</em>, $8.8M ($180M total) · <strong>#4</strong> <em>Werwulf</em>, $3.3M.</p>
+      <div class="sub">
+        <h3>Coming This Weekend (Jan 1–3)</h3>
+        <p>A quiet New Year's weekend, with one new wide release:</p>
+        <p><strong><em>Pendulum</em></strong> (Joseph Gordon-Levitt, Phoebe Dynevor, Norman Reedus). A psychological horror film about a new-age cult, opening Friday.</p>
+        <p><strong><em>Werwulf</em></strong> (Robert Eggers; Aaron Taylor-Johnson). A medieval werewolf horror film, in its second weekend.</p>
+        <p><strong><em>Mr. Irrelevant</em></strong> (David Corenswet). The true story of John Tuggle, the last pick of the 1983 NFL draft.</p>
+      </div>
+      <p style="font-size:11px;color:#888;margin-top:8px;">Daily figures from Box Office Mojo (Tuesday, Dec 29).</p>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <h2>🏆 Sports — Past 7 Days</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag" style="background:#fb4f14;">NFL</span>🏙️ <strong>Ravens at Bengals tonight</strong> opens Week 17. A Cincinnati win clinches the AFC North. Elsewhere, the Giants explored a reunion with QB Daniel Jones, who chose to stay in Atlanta.</li>
+        <li><span class="tag" style="background:#6d4c41;">CFP</span><strong>Fiesta Bowl quarterfinal: No. 2 Utah 35, No. 7 Miami 18</strong>. Utah moves on to the semifinals. <strong>New Year's Day quarterfinals:</strong> Iowa vs. Notre Dame (Cotton, noon ET), BYU vs. Georgia (Peach, 4 p.m.), Texas vs. Wake Forest (Rose, 8 p.m.).</li>
+        <li><span class="tag" style="background:#6d4c41;">Bowls</span>No. 23 Auburn routed Louisville 61–17 in the Gator Bowl, and Penn State beat No. 24 Kentucky 27–20 in the Music City Bowl. <strong>Today:</strong> Nebraska vs. Florida (ReliaQuest, noon), UCLA vs. SMU (Sun, 2 p.m.), Ole Miss vs. USC (Las Vegas, 3:45), Missouri vs. Baylor (Texas, 7:30).</li>
+        <li><span class="tag" style="background:#e00122;">NCAA</span>🏙️ <strong>Xavier lost 85–83 at Georgetown</strong>. Dayton beat La Salle 81–66, and Ohio State beat Oregon 94–76. UC hosts Texas Tech on Saturday. Providence upset No. 14 St. John's 79–58, and Purdue beat No. 15 USC 81–76 despite Rodney Rice's 42 points.</li>
+        <li><span class="tag" style="background:#c9082a;">NBA</span>Devin Booker scored 36 as Phoenix beat Philadelphia 123–117. Jaylen Brown, now with the Sixers, also scored 36. RJ Barrett had 35 in Toronto's win over Washington, and Golden State edged Houston 106–105.</li>
+        <li><span class="tag" style="background:#111;">NHL</span>Alex Laferriere scored twice as the Kings beat Toronto 3–2. Florida won in a shootout at Buffalo, and Edmonton beat Boston 4–1. Connor McDavid is on a pace that has people asking whether he can reach 200 points.</li>
+        <li><span class="tag" style="background:#3d195b;">EPL</span>Leaders <strong>Arsenal won 2–1 at Fulham</strong>. Liverpool won 5–2 at Aston Villa, Chelsea beat Ipswich 4–0, and Manchester United beat Sunderland 2–0.</li>
+        <li><span class="tag" style="background:#2e7d32;">Golf</span>Bryson DeChambeau reached a bankruptcy settlement with LIV Golf. Tiger Woods says he'll use his exemption in 2027, which opens the door to more starts.</li>
+        <li><span class="tag" style="background:#00205b;">MLS</span>The LA Galaxy fired general manager Will Kuntz after an outside review. Sporting KC hired Dick Schreuder, the reigning Dutch coach of the year.</li>
+        <li><span class="tag" style="background:#002d72;">MLB</span>The owners' lockout, which began Dec 2, runs into the new year with no deal.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card deaths">
+    <h2>🕯️ Notable Deaths — Past Week</h2>
+    <div class="body">
+      <ul>
+        <li><strong>Philomena Lee</strong>, 93 — Irish adoption-rights advocate whose search for her son inspired the 2013 film <em>Philomena</em> (Judi Dench)</li>
+        <li><strong>Sidney Kimmel</strong>, 98 — film producer (<em>Hell or High Water</em>, <em>The Lincoln Lawyer</em>, <em>Synecdoche, New York</em>)</li>
+        <li><strong>Tatiana Tarasova</strong>, 79 — Russian Hall of Fame figure-skating coach</li>
+        <li><strong>Carmen Salvino</strong>, 93 — bowler and a co-founder of the Professional Bowlers Association</li>
+        <li><strong>Mitch Murray</strong>, 86 — English songwriter of "How Do You Do It?" and "The Night Chicago Died"</li>
+        <li><strong>Norbert Putnam</strong>, 84 — session bassist and co-founder of Quad Studios Nashville</li>
+        <li><strong>Suki Ewers</strong>, 66 — keyboardist for Mazzy Star</li>
+        <li><strong>Terri White</strong>, 78 — Broadway actress and singer (<em>Nunsense</em>, <em>Chicago</em>)</li>
+        <li><strong>Boots Southerland</strong>, 80 — actor in <em>Yellowstone</em>, <em>Sicario</em> and <em>Wyatt Earp</em></li>
+        <li><strong>Dave Pensado</strong>, 79 — Grammy-winning mix engineer</li>
+        <li><strong>Cardinal Justin Rigali</strong>, 91 — Catholic archbishop of St. Louis and then Philadelphia</li>
+        <li><strong>Nelson Skalbania</strong>, 88 — Canadian owner of the Edmonton Oilers, Calgary Flames and Montreal Alouettes</li>
+        <li><strong>Ernesto Colnago</strong>, 94 — founder of the Italian racing-bicycle maker Colnago</li>
+        <li><strong>Vadim Sharifijanov</strong>, 51 — Russian hockey player (New Jersey Devils, Vancouver Canucks)</li>
+        <li><strong>Jonathan Massaquoi</strong>, 38 — Atlanta Falcons defensive end</li>
+        <li><strong>DJ Sammy B</strong>, 59 — DJ of the Jungle Brothers</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card history">
+    <h2>📜 This Day in History — December 31</h2>
+    <div class="body">
+      <ul>
+        <li><strong>1600</strong> — Queen Elizabeth I grants a royal charter to the <strong>East India Company</strong>.</li>
+        <li><strong>1879</strong> — <strong>Thomas Edison</strong> gives the first public demonstration of his incandescent lighting at Menlo Park, New Jersey.</li>
+        <li><strong>1967</strong> — The <strong>Ice Bowl</strong>: the Packers beat the Cowboys 21–17 for the NFL title at Lambeau Field, at about −13°F. Bart Starr scored the winning touchdown on a quarterback sneak with 16 seconds left.</li>
+        <li><strong>1999</strong> — The U.S. hands the <strong>Panama Canal</strong> over to Panama, and <strong>Boris Yeltsin</strong> resigns, making Vladimir Putin Russia's acting president.</li>
+        <li><strong>Born today:</strong> Henri Matisse (1869), George C. Marshall (1880), Anthony Hopkins (1937), John Denver (1943), Ben Kingsley (1943), Tim Matheson (1947), Donna Summer (1948), Bebe Neuwirth (1958), Val Kilmer (1959), Nicholas Sparks (1965), Gong Li (1965).</li>
+        <li>🎉 <strong>New Year's Eve</strong> · <strong>National Champagne Day</strong> · <strong>Make Up Your Mind Day</strong> · <strong>No Interruptions Day</strong> · <strong>Leap Second Time Adjustment Day</strong> · <strong>Hogmanay</strong> (Scotland) · <strong>Ōmisoka</strong> (Japan) · 6th day of <strong>Kwanzaa</strong> (Kuumba, "creativity")</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card news">
+    <h2>📰 Current Events</h2>
+    <div class="body">
+      <ul>
+        <li>🎆 <strong>Dick Clark's New Year's Rockin' Eve</strong> airs tonight at 8 p.m. ET on ABC and, for the first time, Disney+. Ryan Seacrest and Rita Ora host from Times Square, and <strong>Lainey Wilson</strong> performs just before midnight. Charlie Puth and Chaka Khan will be the first acts to perform directly beneath the ball.</li>
+        <li>🏥 <strong>Medicaid work requirements</strong> take effect tomorrow, Jan 1. Expansion enrollees ages 19 to 64 must log 80 hours a month of work, volunteering, job training or school, with exemptions for parents of children under 14, veterans with total disabilities and others.</li>
+        <li>🇨🇺 Fallout continues from the U.S. strikes on <strong>Cuba</strong>. The FAA has scaled back its ban on flights to the island, and there are reports of Americans stranded there.</li>
+        <li>🇮🇷 <strong>Iran warned South Korea</strong> that its navy will be held responsible for the consequences if it moves operations closer to the Strait of Hormuz, as the Korean parliament has approved.</li>
+        <li>🇾🇪 The Houthis say a Saudi airstrike on Mocha, Yemen, killed 37 people. In Cameroon, 12 soldiers were killed in a militant ambush near Lake Chad.</li>
+        <li>🇮🇶 Iraq's prime minister ordered units of the Iran-backed militia <strong>Harakat Hezbollah al-Nujaba</strong> placed under the command of the state's Popular Mobilization Forces.</li>
+        <li>🇧🇷 Brazilian footballer <strong>Diógenes</strong> of Santos, his infant son, his mother and a nanny died in a speedboat accident off Búzios; 25 people were rescued.</li>
+        <li>🌧️ Storms are hitting the West Coast, including California, while Erie, Pennsylvania, has no snow on the ground this late in December.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card top3">
+    <h2>🔟 Top 3 of the Top 10</h2>
+    <div class="body">
+      <h4>Top wine-producing countries <span class="src">— OIV, 2025 production</span></h4>
+      <ol>
+        <li><strong>Italy</strong> — 44.4 million hectoliters</li>
+        <li><strong>France</strong> — 36.1 million hectoliters</li>
+        <li><strong>Spain</strong> — 28.7 million hectoliters</li>
+      </ol>
+      <h4>Most Oscar acting nominations <span class="src">— Academy Awards, through the 2026 ceremony</span></h4>
+      <ol>
+        <li><strong>Meryl Streep</strong> — 21 nominations (3 wins)</li>
+        <li><strong>Katharine Hepburn</strong> — 12 (4 wins, the acting record)</li>
+        <li><strong>Jack Nicholson</strong> — 12 (3 wins)</li>
+      </ol>
+      <h4>Hardest minerals <span class="src">— Mohs hardness scale</span></h4>
+      <ol>
+        <li><strong>Diamond</strong> — 10</li>
+        <li><strong>Corundum</strong> (ruby and sapphire) — 9</li>
+        <li><strong>Topaz</strong> — 8</li>
+      </ol>
+      <h4>Netflix US Top 10 — TV <span class="src">— week of Dec 21–27, 2026</span></h4>
+      <ol>
+        <li><strong><em>Raising the Cannons</em></strong>, Season 1 (2nd week in the Top 10)</li>
+        <li><strong><em>Emily in Paris</em></strong>, Season 6 (new this week)</li>
+        <li><strong><em>The Murder of JonBenét Ramsey</em></strong>, limited series (3rd week)</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card cap">
+    <h2>🌍 Capitals</h2>
+    <div class="body">
+      <p><span class="q">Australia</span> → <span class="a">Canberra</span>, not Sydney, even though Sydney Harbour's fireworks are tonight's headline. Canberra was a planned compromise between Sydney and Melbourne, designed by Chicago architects Walter Burley Griffin and Marion Mahony Griffin. Parliament moved there from Melbourne in 1927.</p>
+      <p><span class="q">Pakistan</span> → <span class="a">Islamabad</span>, a planned city built in the 1960s to replace Karachi. Greek planner Constantinos Doxiadis laid it out, and it is home to the huge Faisal Mosque.</p>
+      <p><span class="q">Egypt</span> → <span class="a">Cairo</span>, whose Arabic name al-Qāhira means "the Victorious." It is the largest city in the Arab world.</p>
+      <p><span class="q">Barbados</span> → <span class="a">Bridgetown</span>. Barbados became a republic in 2021, and George Washington's only trip outside North America was to Barbados, in 1751.</p>
+    </div>
+  </div>
+
+  <div class="card tv">
+    <h2>📺 Classic TV — Actors &amp; Roles</h2>
+    <div class="body">
+      <p><span class="q">Who played the icy psychiatrist Dr. Lilith Sternin, Frasier's wife, on <em>Cheers</em> (and later <em>Frasier</em>)?</span> → <span class="a">Bebe Neuwirth</span>, born today in 1958 (two Emmys for the role)</p>
+      <p><span class="q">Which actor, born today in 1947, was the original voice of the boy adventurer in <em>Jonny Quest</em> (1964–65)?</span> → <span class="a">Tim Matheson</span> (later Otter in <em>Animal House</em>)</p>
+      <p><span class="q">Who played Jim Rockford's weaselly ex-cellmate Angel Martin on <em>The Rockford Files</em>?</span> → <span class="a">Stuart Margolin</span> (two Emmys)</p>
+      <p><span class="q">Who played Agnes DiPesto, the receptionist who answered the phone in rhyme, on <em>Moonlighting</em>?</span> → <span class="a">Allyce Beasley</span></p>
+      <p><span class="q">Which Texas-born actor played the very British majordomo Jonathan Higgins on <em>Magnum, P.I.</em>?</span> → <span class="a">John Hillerman</span> (Emmy, 1987)</p>
+      <p><span class="q">Who played Florence Johnston, the wisecracking maid on <em>The Jeffersons</em>?</span> → <span class="a">Marla Gibbs</span></p>
+    </div>
+  </div>
+
+  <div class="card arts">
+    <h2>🎨 Arts &amp; Literature</h2>
+    <div class="body">
+      <p><span class="q">Which French painter, born today in 1869, led the Fauves and in his last years made paper cut-outs such as <em>The Snail</em>, calling it "painting with scissors"?</span> → <span class="a">Henri Matisse</span></p>
+      <p><span class="q">Noah and Allie are the lovers in which 1996 debut novel by Nicholas Sparks (born today, 1965)?</span> → <span class="a"><em>The Notebook</em></span></p>
+      <p><span class="q">Which Russian author was pressured by the Soviet government into turning down the 1958 Nobel Prize, after <em>Doctor Zhivago</em> was published abroad?</span> → <span class="a">Boris Pasternak</span></p>
+      <p><span class="q">Junot Díaz (born today, 1968) won the 2008 Pulitzer for fiction for which novel?</span> → <span class="a"><em>The Brief Wondrous Life of Oscar Wao</em></span></p>
+      <p><span class="q">Which Manet painting (1882) shows a barmaid behind a counter of champagne bottles, with the crowd reflected in the mirror behind her?</span> → <span class="a"><em>A Bar at the Folies-Bergère</em></span></p>
+      <p><span class="q">Which 1844 Charles Dickens story, the follow-up to <em>A Christmas Carol</em>, is set on New Year's Eve and named for church bells?</span> → <span class="a"><em>The Chimes</em></span></p>
+    </div>
+  </div>
+
+  <div class="card founded">
+    <h2>🏭 Founded &amp; Invented</h2>
+    <div class="body">
+      <p><span class="q">Which Philadelphia bank, chartered by the Continental Congress on Dec 31, 1781, was the first commercial bank in the U.S.?</span> → <span class="a">Bank of North America</span> (organized by Robert Morris)</p>
+      <p><span class="q">Which Champagne house was founded in Épernay in 1743 by wine merchant Claude Moët?</span> → <span class="a">Moët &amp; Chandon</span></p>
+      <p><span class="q">Brothers George and William Penrose founded which Irish crystal maker in 1783? Its triangles cover the Times Square ball.</span> → <span class="a">Waterford Crystal</span></p>
+      <p><span class="q">Which cymbal maker, one of the world's oldest companies, was founded in Constantinople in 1623 and is now based in Massachusetts?</span> → <span class="a">Zildjian</span></p>
+      <p><span class="q">Kimberly-Clark introduced which product in 1924 as a disposable cold-cream remover, before buyers started using it to blow their noses?</span> → <span class="a">Kleenex</span></p>
+      <p><span class="q">What was Times Square called before it was renamed in 1904 for the newspaper that moved there?</span> → <span class="a">Longacre Square</span></p>
+    </div>
+  </div>
+
+  <div class="card gen">
+    <h2>🧩 General Trivia</h2>
+    <div class="body">
+      <ul>
+        <li>🏴󠁧󠁢󠁳󠁣󠁴󠁿 In Scotland's <strong>Hogmanay</strong> custom of <strong>first-footing</strong>, the first visitor after midnight brings luck for the year, especially a tall, dark-haired man carrying coal, shortbread or whisky.</li>
+        <li>🔔 In Japan on New Year's Eve (<strong>Ōmisoka</strong>), Buddhist temples ring their bells <strong>108 times</strong> in the Joya no Kane ritual, once for each of the 108 earthly desires.</li>
+        <li>🍽️ Danes save chipped dishes to <strong>smash against friends' front doors</strong> on New Year's Eve, then jump off chairs at midnight to "leap" into the new year.</li>
+        <li>🔥 In Ecuador, families build life-size effigies called <strong>años viejos</strong> ("old years") and burn them at midnight to leave the past year behind.</li>
+        <li>🌊 Brazilians dress in <strong>white</strong> for New Year's Eve, and many jump over <strong>seven waves</strong> at the beach as an offering to the sea goddess Iemanjá.</li>
+        <li>🎊 About <strong>3,000 pounds of confetti</strong> will fall on Times Square at midnight, many pieces carrying wishes written by visitors. The ball is covered in about 5,000 Waterford crystals.</li>
+        <li>⏱️ The last <strong>leap second</strong> was added on Dec 31, 2016. In 2022, the world's timekeepers voted to stop adding them by 2035.</li>
+        <li>🎭 <strong>Anthony Hopkins</strong> turns 89 today. He became the oldest Best Actor winner at 83, for <em>The Father</em> (2021).</li>
+        <li>🎸 <strong>John Denver</strong> and <strong>Ben Kingsley</strong> were both born on Dec 31, 1943. Denver was born Henry John Deutschendorf Jr. in Roswell, New Mexico, and Kingsley was born Krishna Pandit Bhanji.</li>
+        <li>🪩 <strong>Donna Summer</strong>, the "Queen of Disco," was born LaDonna Adrian Gaines in Boston on Dec 31, 1948.</li>
+        <li>🫘 Tomorrow, many Southerners will eat <strong>Hoppin' John</strong> (black-eyed peas and rice) for luck, with collard greens for money.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card music">
+    <h2>🎵 Song &amp; Artist (1990–2010) — Playing Rockin' Eve Tonight</h2>
+    <div class="body">
+      <div class="song-row"><div class="song-info"><div class="song-title">End of the Road</div><div class="song-meta">Boyz II Men · 1992 · Boomerang soundtrack / Cooleyhighharmony</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/794U3ttupMPMfgZo0CT6NF" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/album/end-of-the-road/1440776595?i=1440776985" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Boot Scootin' Boogie</div><div class="song-meta">Brooks &amp; Dunn · 1992 · Brand New Man</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/7Fq9RwQxSn3kW85PrDUf0M" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/album/boot-scootin-boogie/291896481?i=291896534" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Tonight, Tonight</div><div class="song-meta">The Smashing Pumpkins · 1996 · Mellon Collie and the Infinite Sadness</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/4s3m0Ku8CPtIxHT6OeO6WT" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/album/tonight-tonight/1455510683?i=1455510867" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Hot in Herre</div><div class="song-meta">Nelly · 2002 · Nellyville</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/1b8UATJNyX4om6MeAFiHZw" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/album/hot-in-herre/1440735154?i=1440735156" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">So Sick</div><div class="song-meta">Ne-Yo · 2006 · In My Own Words</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/5OSUgpGlw3sS6vd3v2q4IB" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/album/so-sick/1440783129?i=1440783502" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Low (feat. T-Pain)</div><div class="song-meta">Flo Rida · 2007 · Mail on Sunday</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/0CAfXk7DXMnon4gLudAp7J" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/album/low-feat-t-pain/275496110?i=275496141" target="_blank">Apple</a></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
