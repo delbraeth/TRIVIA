@@ -22,6 +22,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 31 | Australia | Canberra (planned compromise Sydney/Melbourne; Griffins design; Parliament from Melbourne 1927) |
+| Dec 31 | Pakistan | Islamabad (planned 1960s, replaced Karachi; Doxiadis plan; Faisal Mosque) |
+| Dec 31 | Egypt | Cairo (al-Qāhira "the Victorious"; largest Arab-world city) |
+| Dec 31 | Barbados | Bridgetown (republic 2021; Washington's only trip abroad 1751) |
 | Dec 30 | Brazil | Brasília (opened 1960; Lúcio Costa airplane plan, Niemeyer buildings; Rio before) |
 | Dec 30 | Liechtenstein | Vaduz (one of two doubly landlocked countries) |
 | Dec 30 | Tonga | Nukuʻalofa (Tongatapu; among first to ring in New Year) |
@@ -254,10 +258,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 8 | Equatorial Guinea | Malabo (on Bioko Island; only African country with Spanish official; new capital Ciudad de la Paz) |
 | Oct 8 | Saint Vincent and the Grenadines | Kingstown (not Kingston, Jamaica; Pirates of the Caribbean filmed there) |
 | Oct 8 | Gabon | Libreville ("Free Town"; settled 1849 by Africans freed from a captured slave ship) |
-| Oct 7 | Andorra | Andorra la Vella (highest capital in Europe ~1,023 m; co-princes are the French president and the Bishop of Urgell) |
-| Oct 7 | Solomon Islands | Honiara (on Guadalcanal, 1942–43 WWII campaign; JFK's PT-109 sunk in the Solomons 1943) |
-| Oct 7 | Grenada | St. George's ("Isle of Spice", nutmeg on the flag; US invasion October 1983) |
-| Oct 7 | Niger | Niamey (on the Niger River; largest country in West Africa by area; not Nigeria) |
 
 
 
@@ -269,6 +269,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Show | Character | Actor |
 |------|------|-----------|-------|
+| Dec 31 | Cheers / Frasier (1986–93) | Dr. Lilith Sternin | Bebe Neuwirth (born Dec 31, 1958; 2 Emmys) |
+| Dec 31 | Jonny Quest (1964–65) | Jonny Quest (voice) | Tim Matheson (born Dec 31, 1947; Otter in Animal House) |
+| Dec 31 | The Rockford Files (1974–80) | Angel Martin | Stuart Margolin (2 Emmys) |
+| Dec 31 | Moonlighting (1985–89) | Agnes DiPesto | Allyce Beasley (rhyming receptionist) |
+| Dec 31 | Magnum, P.I. (1980–88) | Jonathan Higgins | John Hillerman (Texan; Emmy 1987) |
+| Dec 31 | The Jeffersons (1975–85) | Florence Johnston | Marla Gibbs |
 | Dec 30 | Twin Peaks (1990–91) | Dr. Lawrence Jacoby | Russ Tamblyn (born Dec 30, 1934; Riff in West Side Story) |
 | Dec 30 | The Tracey Ullman Show (1987–90) | Host (Simpsons shorts debuted 1987) | Tracey Ullman (born Dec 30, 1959) |
 | Dec 30 | Mork & Mindy (1978–82) | Mindy McConnell | Pam Dawber |
@@ -610,12 +616,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 8 | V (1983–85) | Diana | Jane Badler (live guinea pig scene) |
 | Oct 8 | One Life to Live | Viki Lord | Erika Slezak (record six Daytime Emmys for Lead Actress; alter ego Niki Smith) |
 | Oct 8 | Party of Five (1994–2000) | Charlie Salinger | Matthew Fox (later Jack on Lost; Jennifer Love Hewitt joined S2) |
-| Oct 7 | Wagon Train (1957–65) | Maj. Seth Adams | Ward Bond (died 1960 mid-run, John McIntire took over; "Wagon Train to the stars" Star Trek pitch) |
-| Oct 7 | The Dukes of Hazzard (1979–85) | Boss Hogg | Sorrell Booke (Yale-trained stage actor) |
-| Oct 7 | Punky Brewster (1984–88) | Punky Brewster | Soleil Moon Frye (dog Brandon) |
-| Oct 7 | Beauty and the Beast (1987–90) | Vincent | Ron Perlman (opposite Linda Hamilton; later Hellboy) |
-| Oct 7 | Due South (1994–99) | Constable Benton Fraser | Paul Gross (deaf half-wolf Diefenbaker) |
-| Oct 7 | Days of Our Lives (deeper cut) | Bo Brady (1992–95 recast) | Robert Kelker-Kelly (died Oct 3, 2026; replaced Peter Reckell) |
 
 
 
@@ -629,6 +629,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Topic / Question | Answer |
 |------|-----------------|--------|
+| Dec 31 | Fauvist born Dec 31, 1869; cut-outs "painting with scissors" (The Snail) | Henri Matisse |
+| Dec 31 | 1996 Nicholas Sparks debut, Noah and Allie | The Notebook |
+| Dec 31 | Pressured to decline 1958 Nobel after Doctor Zhivago | Boris Pasternak |
+| Dec 31 | Junot Díaz 2008 Pulitzer novel | The Brief Wondrous Life of Oscar Wao |
+| Dec 31 | Manet 1882 barmaid, champagne bottles, mirror | A Bar at the Folies-Bergère |
+| Dec 31 | Dickens 1844 New Year's Eve follow-up to A Christmas Carol | The Chimes |
 | Dec 30 | George Eliot pen name, Middlemarch (1871–72) | Mary Ann Evans |
 | Dec 30 | 1904 Chekhov play, Ranevskaya estate auctioned | The Cherry Orchard |
 | Dec 30 | Hardy novel subtitled 'A Pure Woman Faithfully Presented' (1891) | Tess of the d'Urbervilles |
@@ -976,12 +982,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 8 | Gymnopédies (1888) composer | Erik Satie (Vexations marked 840 repetitions; Cage 1963 ~18-hour performance) |
 | Oct 8 | Novel published 1980, 11 years after author's death; 1981 Pulitzer | A Confederacy of Dunces — John Kennedy Toole (Ignatius J. Reilly statue on Canal St.) |
 | Oct 8 | Ichabod Crane / Headless Horseman creator | Washington Irving (The Sketch Book, 1819–20) |
-| Oct 7 | "Hoosier Poet" born Oct 7, 1849; "Little Orphant Annie" | James Whitcomb Riley (Raggedy Ann name from his poems via Johnny Gruelle) |
-| Oct 7 | Eva Marie Saint's Oscar-winning first film (1954, Kazan) | On the Waterfront ("I coulda been a contender"; 8 Oscars) |
-| Oct 7 | Instrument of Yo-Yo Ma, born Oct 7, 1955 in Paris | Cello |
-| Oct 7 | Latvian-born color-field painter with a Houston chapel | Mark Rothko (Rothko Chapel 1971, 14 paintings) |
-| Oct 7 | Last American to win the Nobel in Literature | Louise Glück (2020); Bob Dylan 2016 |
-| Oct 7 | "The sky above the port was the color of television, tuned to a dead channel." | Neuromancer (1984) — William Gibson; "cyberspace" |
 
 
 
@@ -994,6 +994,17 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Category | Topic/Fact |
 |------|----------|-----------|
+| Dec 31 | World | Hogmanay first-footing: tall dark-haired man with coal, shortbread, whisky |
+| Dec 31 | World | Japan Ōmisoka Joya no Kane: temple bells rung 108 times |
+| Dec 31 | World | Denmark: smash dishes on friends' doors, jump off chairs at midnight |
+| Dec 31 | World | Ecuador años viejos effigies burned at midnight |
+| Dec 31 | World | Brazil: wear white, jump seven waves for Iemanjá |
+| Dec 31 | Pop culture | Times Square 3,000 lb confetti with wishes; ball ~5,000 Waterford crystals |
+| Dec 31 | Science | Last leap second Dec 31, 2016; to be abolished by 2035 (2022 vote) |
+| Dec 31 | Film | Anthony Hopkins (born Dec 31, 1937) oldest Best Actor winner at 83, The Father |
+| Dec 31 | Music/Film | John Denver (Deutschendorf, Roswell) & Ben Kingsley (Krishna Bhanji) both born Dec 31, 1943 |
+| Dec 31 | Music | Donna Summer born LaDonna Adrian Gaines, Boston, Dec 31, 1948 |
+| Dec 31 | Food | Hoppin' John black-eyed peas for luck, collards for money on New Year's Day |
 | Dec 30 | Food & drink | Spain's 12 grapes at midnight, Alicante surplus 1909 |
 | Dec 30 | Science | Champagne bottle ~90 psi, ~3x a car tire |
 | Dec 30 | Pop culture | Rose Parade 'Never on Sunday' rule since 1893 (horses outside churches) |
@@ -1588,16 +1599,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 8 | Food | 2006 Massachusetts Fluff-in-schools fight led to a bill to make the Fluffernutter the state sandwich |
 | Oct 8 | Sports | Pittsburgh Pirates' pierogi race (since the 1990s) |
 | Oct 8 | Geography | Socotra (Yemen) dragon's blood trees; about a third of plants endemic |
-| Oct 7 | Science | Spearmint vs caraway smell = mirror-image forms of carvone (chirality, tied to Nobel) |
-| Oct 7 | Medicine | Thalidomide mirror forms; body interconverts them |
-| Oct 7 | Science | Propane is odorless; ethyl mercaptan added for rotten-egg smell |
-| Oct 7 | Words | meth-/eth-/prop-/but- aren't number prefixes; Greek counting starts at pent- |
-| Oct 7 | Food | Starbucks bought the Frappuccino name with Boston's Coffee Connection, 1994 |
-| Oct 7 | Food | Pretzel twist said to resemble arms crossed in prayer (monk legend) |
-| Oct 7 | Tech | White LED bulbs are blue LEDs + yellow phosphor |
-| Oct 7 | Geography | Andorra has no airport and no train station |
-| Oct 7 | Animals | Starfish/sea stars have no blood and no brain; water vascular system |
-| Oct 7 | Nobel | Oldest Nobel laureate John Goodenough, 97 (Chemistry 2019); Kagan 95 in 2026 |
 
 
 
@@ -1609,6 +1610,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Calendar Date Used for "This Day in History" |
 |------|----------------------------------------------|
+| Dec 31 | December 31 (East India Company chartered 1600; Edison public light demo Menlo Park 1879; Ice Bowl Packers 21–17 Cowboys −13°F 1967; Panama Canal handover & Yeltsin resigns 1999. Born: Matisse, George C. Marshall, Anthony Hopkins, John Denver, Ben Kingsley, Tim Matheson, Donna Summer, Bebe Neuwirth, Val Kilmer, Nicholas Sparks, Gong Li) |
 | Dec 30 | December 30 (Gadsden Purchase signed 1853, $10M; Iroquois Theater fire Chicago 1903, 602+ dead, outward doors/panic bars; USSR created 1922; Saddam Hussein executed 2006. Born: Kipling, Bo Diddley, Russ Tamblyn, Sandy Koufax, Michael Nesmith, Davy Jones, Patti Smith, Tracey Ullman, Tiger Woods, LeBron James) |
 | Dec 29 | December 29 (Becket murdered 1170; Texas 28th state 1845; first US YMCA Boston 1851; Wounded Knee Massacre 1890; Second Great Fire of London 1940; Eastern Air Lines Flight 401 Everglades 1972; Havel elected Czechoslovak president 1989. Born: Charles Goodyear, Andrew Johnson, Gladstone, Pablo Casals, Mary Tyler Moore, Jon Voight, Marianne Faithfull, Ted Danson, Jude Law) |
 | Dec 28 | December 28 (Iowa 29th state 1846; Lumière first public paid film screening, Grand Café Paris 1895; Messina earthquake 1908; Greatest Game Ever Played, Colts 23–17 Giants OT, Ameche 1958; Endangered Species Act signed 1973; Elizabeth Jordan Carr first US IVF baby, Norfolk VA 1981. Born: Woodrow Wilson, Stan Lee, Ted Knight, Maggie Smith, Denzel Washington, Ray Bourque, Linus Torvalds, Seth Meyers, John Legend) |
@@ -1667,7 +1669,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 12 | October 12 (Columbus landfall 1492, Rodrigo de Triana on the Pinta, Guanahani/San Salvador; Jesus Christ Superstar opens on Broadway 1971 — 55th anniv; IRA Brighton Grand Hotel bombing 1984, Thatcher unhurt) |
 | Oct 9 | October 9 (Yale chartered as the Collegiate School 1701 — 325th anniv, renamed for Elihu Yale 1718; Washington Monument opens to public 1888 — world's tallest structure until Eiffel Tower, color change ~150 ft; The Phantom of the Opera opens at Her Majesty's Theatre, London 1986 — 40th anniv, Crawford & Brightman; also John Lennon born 1940, Sean Lennon born on his 35th birthday 1975) |
 | Oct 8 | October 8 (Great Chicago Fire begins 1871 — 155th anniv, O'Leary barn on DeKoven St., ~300 dead, ~100,000 homeless; Peshtigo Fire same night, 1,200–2,500 dead, deadliest US wildfire; Cpl. Alvin York captures 132 Germans in the Argonne 1918, Medal of Honor, Gary Cooper Oscar for Sergeant York; also Solzhenitsyn named Nobel Literature laureate 1970) |
-| Oct 7 | October 7 (Georgia Tech 222, Cumberland 0 in 1916 — 110th anniv, coach John Heisman; Luna 3 first far-side Moon photos 1959, Mare Moscoviense; Barry Bonds 73rd HR off Dennis Springer 2001 — 25th anniv; also Poe dies 1849, Cats opens on Broadway 1982, Achille Lauro hijacking 1985, US strikes in Afghanistan 2001, Hamas attack on Israel 2023) |
 
 
 
@@ -1678,6 +1679,7 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | National Days |
 |------|--------------|
+| Dec 31 | New Year's Eve; National Champagne Day; Make Up Your Mind Day; No Interruptions Day; Leap Second Time Adjustment Day; Hogmanay; Ōmisoka; 6th day of Kwanzaa (Kuumba) |
 | Dec 30 | Bacon Day; National Bicarbonate of Soda Day; Falling Needles Family Fest Day; 5th day of Kwanzaa (Nia); Rizal Day (Philippines) |
 | Dec 29 | National Pepper Pot Day; Tick Tock Day; Still Need to Do Day; 4th day of Kwanzaa (Ujamaa) |
 | Dec 28 | National Card Playing Day; National Chocolate Candy Day; Pledge of Allegiance Day; National Short Film Day; Holy Innocents' Day |
@@ -1736,7 +1738,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 12 | Columbus Day / Indigenous Peoples' Day; National Gumbo Day; National Pulled Pork Day; National Farmers Day; National Vermont Day; National Savings Day; National Freethought Day; World Arthritis Day; Spain Fiesta Nacional; Japan Sports Day |
 | Oct 9 | Leif Erikson Day; National Moldy Cheese Day; Fire Prevention Day (Fire Prevention Week Oct 4–10); World Post Day; International Beer and Pizza Day; World Egg Day (second Friday in October); National Curious Events Day |
 | Oct 8 | National Fluffernutter Day; National Pierogi Day; National Hero Day; American Touch Tag Day |
-| Oct 7 | National Chocolate Covered Pretzel Day; National Frappe Day; National Pumpkin Seed Day; National LED Light Day; National Propane Day; Random Acts of Poetry Day; National Walk & Roll to School Day; National Coffee with a Cop Day |
 
 
 ---
@@ -1749,6 +1750,10 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | List | Top 3 |
 |------|------|-------|
+| Dec 31 | Top wine-producing countries, OIV 2025 production (evergreen) | Italy 44.4M hl; France 36.1M hl; Spain 28.7M hl |
+| Dec 31 | Most Oscar acting nominations, through 2026 ceremony (evergreen) | Meryl Streep 21; Katharine Hepburn 12; Jack Nicholson 12 |
+| Dec 31 | Hardest minerals, Mohs scale (evergreen) | Diamond 10; Corundum 9; Topaz 8 |
+| Dec 31 | Netflix US Top 10 TV, week of Dec 21–27, 2026 (current chart) | Raising the Cannons S1; Emily in Paris S6; The Murder of JonBenét Ramsey (limited series) |
 | Dec 30 | Largest companies by revenue, Fortune Global 500 2026 list (evergreen) | Amazon $716.9B; Walmart $713.2B; State Grid $555.4B |
 | Dec 30 | Tallest statues, statue height excl. pedestal (evergreen) | Statue of Unity 182 m; Spring Temple Buddha 128 m; Laykyun Sekkya 115.8 m |
 | Dec 30 | Most career NFL passing TDs, regular season (evergreen) | Tom Brady 649; Drew Brees 571; Aaron Rodgers 543 |
@@ -1851,6 +1856,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Question | Answer |
 |------|----------|--------|
+| Dec 31 | First U.S. commercial bank, chartered Dec 31, 1781, Philadelphia | Bank of North America (Robert Morris) |
+| Dec 31 | Champagne house, Épernay 1743, Claude Moët | Moët & Chandon |
+| Dec 31 | Irish crystal 1783, George & William Penrose | Waterford Crystal |
+| Dec 31 | Cymbal maker, Constantinople 1623, now Massachusetts | Zildjian |
+| Dec 31 | Kimberly-Clark 1924 cold-cream remover | Kleenex |
+| Dec 31 | Times Square's name before 1904 | Longacre Square |
 | Dec 30 | 1893 'Brad's Drink', Caleb Bradham, New Bern NC, renamed 1898 | Pepsi-Cola |
 | Dec 30 | 1957 failed textured wallpaper (Fielding & Chavannes) | Bubble Wrap (Sealed Air 1960) |
 | Dec 30 | William Wrigley Jr. freebie with soap/baking powder, 1890s Chicago | Chewing gum |
@@ -2198,12 +2209,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 8 | First skyscraper | Home Insurance Building, Chicago 1885, William Le Baron Jenney; demolished 1931 |
 | Oct 8 | Warner Bros. incorporated | 1923; first theater a nickelodeon in New Castle, PA |
 | Oct 8 | LensCrafters (Local) | Dean Butler (ex-P&G), 1983; first store Florence KY; HQ Mason OH |
-| Oct 7 | Wurlitzer (Local) | Rudolph Wurlitzer, Cincinnati 1856; theater organs and jukeboxes later built in North Tonawanda NY |
-| Oct 7 | Ford moving assembly line | Highland Park plant, Oct 7, 1913; Model T chassis ~12.5 hrs to ~1.5 hrs |
-| Oct 7 | Greek frappé | Dimitris Vakondios (Nestlé), Thessaloniki International Fair 1957 |
-| Oct 7 | Propane identified | Walter Snelling, US Bureau of Mines, 1910; sold patent for $50,000 |
-| Oct 7 | Bright blue LED | Akasaki, Amano, Nakamura — Nobel Physics 2014 |
-| Oct 7 | First US commercial pretzel bakery | Julius Sturgis, Lititz PA, 1861 |
 
 
 
@@ -2214,6 +2219,12 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 | Week | Song | Artist | Year |
 |------|------|--------|------|
+| Dec 31 | End of the Road | Boyz II Men | 1992 |
+| Dec 31 | Boot Scootin' Boogie | Brooks & Dunn | 1992 |
+| Dec 31 | Tonight, Tonight | The Smashing Pumpkins | 1996 |
+| Dec 31 | Hot in Herre | Nelly | 2002 |
+| Dec 31 | So Sick | Ne-Yo | 2006 |
+| Dec 31 | Low (feat. T-Pain) | Flo Rida | 2007 |
 | Dec 30 | U Can't Touch This | MC Hammer | 1990 |
 | Dec 30 | What Is Love | Haddaway | 1993 |
 | Dec 30 | Macarena (Bayside Boys Remix) | Los del Río | 1996 |
@@ -2544,12 +2555,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 | Oct 8 | Teardrop | Massive Attack | 1998 |
 | Oct 8 | Higher | Creed | 1999 |
 | Oct 8 | Promiscuous | Nelly Furtado feat. Timbaland | 2006 |
-| Oct 7 | Rhythm Is a Dancer | Snap! | 1992 |
-| Oct 7 | The Sign | Ace of Base | 1993 |
-| Oct 7 | Lump | The Presidents of the United States of America | 1995 |
-| Oct 7 | Blue (Da Ba Dee) | Eiffel 65 | 1999 |
-| Oct 7 | Breathe | Faith Hill | 1999 |
-| Oct 7 | Complicated | Avril Lavigne | 2002 |
 
 ---
 
@@ -2729,19 +2734,6 @@ _Tracks previously used questions to avoid repetition. Updated automatically eac
 
 
 
-## October 7, 2026 (v81)
-
-### NFL
-Chicago Bears 440.3 yds/g (1,761 total, 4 GP), No. 1; top 5 Bears / Rams 427.3 / Chiefs 421.5 and Panthers 421.5 (tied) / Ravens 411.0 — unchanged, no games since MNF. Bengals 367.0 yds/g and 1,468 total, 11th in both; 277.5 pass (5th), 74.3 rush (31st); 2-2. Next: Sun Oct 11 at Miami 1:00 p.m. ET, FOX; bye Oct 18; at Baltimore Oct 25; vs Atlanta in Madrid (Bernabéu) Nov 8 9:30 a.m. ET. ESPN team-stats endpoint, splitId '0'; ranks array matched. Bar-bet used: Bears 1st rushing (196.3) but 15th passing; Panthers 1st passing (301.3); Titans last (270.5).
-
-### Box Office
-Weekend Oct 2-4 still latest: #1 Verity $32.6M (~$64M worldwide, $40M budget); Resident Evil $12.5M; Heart of the Beast $11.0M; Primetime $8.0M; Digger $8.0M. Fun fact used: director Michael Showalter co-wrote Wet Hot American Summer and directed The Big Sick; score by Volker Bertelmann (Oscar, All Quiet on the Western Front). Coming Oct 9-11: The Social Reckoning (tracking $8-13M; Jeremy Strong as Zuckerberg), Other Mommy, Treasure Trekkers, Fjord.
-
-### Sports / Deaths / Current Events
-MLB DS (MLB Stats API): LAD 3-1 at ATL (Hernández, Freeman HR; Yamamoto W, Díaz S), LAD leads 2-1; SD 4-3 MIL, MIL leads 2-1; CWS 2-0 CLE, TB 2-0 NYY; Wed: CLE at CWS 4 ET, LAD at ATL 6, TB at NYY 8, MIL at SD 10. NHL Oct 6: Leafs 5-4 OT Predators (Gavin McKenna first NHL goal, Matthews OT winner), Rangers 5-2 Islanders (Lafrenière hat trick, Varlamov first game in 676 days). NBA preseason: Jaylen Brown 76ers debut 22 pts, LaMelo Ball Wolves debut, Cameron Boozer. WNBA SF G2 Wed (ATL, GS lead 1-0). Shanghai Masters Oct 7-18 (Zverev top seed). NCAA Sat Texas-Oklahoma, Georgia at Alabama; Bearcats 4-1 idle. Baycurrent Classic Oct 8-11. Deaths (Wikipedia Deaths in 2026 wikitext): Eva Marie Saint 102 (Oct 6; BGSU 1946), Mary Louise Weller 79, Robert Kelker-Kelly 62, Jeffrey Archer 86, Jim Bakker 86, Sam McDowell 84; also Freddie Jackson, George Fenton, Dennis Hastert, Dennis Franchione, Richard Morecroft. Current events: Nobel Chemistry to Henri Kagan (95) and Kenso Soai (asymmetric autocatalysis/non-linear effects); Literature Thu Oct 8, Peace Fri Oct 9; Quebec election Oct 5 — CAQ lost all 79 seats, PQ 7 to 59 (minority) under St-Pierre Plamondon; SCOTUS heard Suncor v. Boulder County; Kenya first Ebola case; NY measles disaster emergency; Ukraine 650+ drones at Moscow region.
-
-### Notes
-Wednesday run (daily cadence). Oct 7 not previously used for This Day in History. Cloud git push refused by the proxy again; commits pushed from the connected device shell. All 6 Spotify IDs oEmbed-verified (artist confirmed on embed page); Apple Music IDs from the iTunes Search API (device shell; cloud got non-JSON responses). Lady Gaga "Poker Face" and Beyoncé "Single Ladies" originals not found cleanly, swapped for Faith Hill "Breathe". Capitals Montenegro and Nigeria found in older run sections and skipped. No table rows older than 12 weeks remained to prune. Pruned thursday-trivia-2026-09-28.html per the 7-file archive window.
 
 ## October 8, 2026 (v82)
 
@@ -3549,4 +3541,18 @@ Sports (ESPN scoreboard APIs): Week 17 opens NYE BAL at CIN; LAL 131–113 HOU (
 ### Notes
 Run fired Wednesday Dec 30, 2026 (~12:06 UTC); header dated Wednesday, December 30, 2026. Dec 30 not previously used for This Day in History. Netflix US Top 10 Films, week ending Dec 27 used (last current chart was Billboard 200 on Dec 29). 6 songs: Spotify IDs from kworb artist song pages (artist IDs from kworb listener lists), all oEmbed-verified; Apple IDs from the iTunes Search/Lookup API (search API returned 403 for some queries; Macarena via artist lookup). Tag Team "Whoomp!" replaced (no kworb artist page). Cloud git push succeeded via session GitHub connection. No local trivia folder connected. Pruned table rows and per-run sections dated Oct 6 (12-week window). Pruned sheet: thursday-trivia-2026-12-18.html.
 
-_Last updated: December 30, 2026_
+## December 31, 2026 (v139)
+
+### NFL
+ESPN byteam 2026, splitId 0, pulled Thu Dec 31 (no games since MNF); all teams 15 GP: Detroit Lions 403.3 yds/g (6,050 total, 1st); top 5 Lions / Panthers 395.5 (5,933) / Bills 390.6 (5,859) / 49ers 389.9 (5,849) / Bears 387.7 (5,816). Bengals 372.1 yds/g 9th, 5,581 total 9th, 10–5. Next: Thu Dec 31 vs BAL 8:15 p.m. EST, Prime Video (ESPN schedule API); win clinches AFC North, ends 3-year playoff drought.
+
+### Box Office
+Avengers: Doomsday $23.1M Tuesday Dec 29 (+8.2%), $681.5M domestic after 12 days, >$1.5B WW. Fun fact used: record $365M opening with ~22.4M admissions vs Spider-Man: Brand New Day's 24M (premium pricing). Jumanji: Open World $10.3M ($74.5M), Dune: Part Three $8.8M ($180M), Werwulf $3.3M. Coming Jan 1–3: Pendulum, plus Werwulf and Mr. Irrelevant holdovers.
+
+### Sports / Deaths / Current Events
+Sports (ESPN scoreboard/news APIs): Fiesta CFP QF Utah 35–18 Miami; Jan 1 QFs Iowa–Notre Dame (Cotton), BYU–Georgia (Peach), Texas–Wake Forest (Rose); Gator Auburn 61–17 Louisville; Music City Penn State 27–20 Kentucky; NYE bowls Nebraska–Florida, UCLA–SMU, Ole Miss–USC, Missouri–Baylor; Xavier lost 85–83 at Georgetown, Dayton 81–66 La Salle, Ohio State 94–76 Oregon, Providence 79–58 St. John's, Purdue 81–76 USC (Rice 42); PHX 123–117 PHI (Booker 36, Jaylen Brown 36), TOR over WSH (Barrett 35), GS 106–105 HOU; LA 3–2 TOR (Laferriere 2), FLA SO at BUF, EDM 4–1 BOS; EPL Arsenal 2–1 at Fulham, Liverpool 5–2 at Villa, Chelsea 4–0 Ipswich, Man Utd 2–0 Sunderland; DeChambeau–LIV bankruptcy settlement, Tiger exemption 2027; Galaxy fire GM Will Kuntz, Sporting KC hire Dick Schreuder; Giants explored Daniel Jones reunion; MLB lockout continues. Deaths (Wikipedia Deaths in 2026, Dec 24–31): Philomena Lee 93, Sidney Kimmel 98, Tatiana Tarasova 79, Carmen Salvino 93, Mitch Murray 86, Norbert Putnam 84, Suki Ewers 66, Terri White 78, Boots Southerland 80, Dave Pensado 79, Justin Rigali 91, Nelson Skalbania 88, Ernesto Colnago 94, Vadim Sharifijanov 51, Jonathan Massaquoi 38, DJ Sammy B 59. News: Rockin' Eve (Seacrest & Rita Ora; Lainey Wilson headliner; Puth & Chaka Khan first under the ball; first Disney+ stream); Medicaid work requirements Jan 1 (80 hrs/mo, ages 19–64 expansion); Cuba strikes fallout, FAA eases ban; Iran warns South Korean navy over Hormuz; Houthis say Saudi strike on Mocha killed 37; Cameroon 12 soldiers killed near Lake Chad; Iraq PM puts Nujaba under PMF; footballer Diógenes killed in Búzios boat accident; West Coast storms.
+
+### Notes
+Run fired Thursday Dec 31, 2026 (~12:06 UTC); header dated Thursday, December 31, 2026 (New Year's Eve). Dec 31 not previously used for This Day in History. Netflix US Top 10 TV week ending Dec 27 used (last current chart Netflix Films on Dec 30). Music themed to Rockin' Eve 2027 performers; Spotify IDs from kworb artist song pages, all oEmbed-verified; Apple IDs from iTunes Search API. Hilary Duff "Come Clean" dropped (no kworb artist page), replaced with Ne-Yo "So Sick". Cloud git push succeeded via session GitHub connection. No local trivia folder connected. Pruned table rows and per-run sections dated Oct 7 (12-week window). Pruned sheet: thursday-trivia-2026-12-21.html.
+
+_Last updated: December 31, 2026_
