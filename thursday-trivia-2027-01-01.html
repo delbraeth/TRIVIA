@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivia Night — January 1, 2027</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f0f2f5; color:#1a1a2e; line-height:1.45; padding-bottom:40px; }
+  header { background:linear-gradient(135deg,#5b2a86,#9b1d64); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  header h1 { font-size:26px; letter-spacing:0.5px; }
+  header .date { font-size:14px; opacity:0.9; margin-top:3px; font-weight:600; }
+  .wrap { max-width:1180px; margin:0 auto; padding:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:16px; }
+  .card { background:#fff; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.08); overflow:hidden; border-top:5px solid #ccc; }
+  .card h2 { font-size:16px; padding:11px 16px; background:#fafafa; border-bottom:1px solid #eee; display:flex; align-items:center; gap:8px; }
+  .card .body { padding:12px 16px; font-size:14px; }
+  .card .body p { margin-bottom:7px; }
+  .card .body .q { font-weight:600; }
+  .card .body .a { color:#9b1d64; font-weight:700; }
+  ul { list-style:none; }
+  li { padding:5px 0; border-bottom:1px solid #f3f3f3; font-size:13.5px; }
+  li:last-child { border-bottom:none; }
+  .tag { display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; color:#fff; background:#9b1d64; padding:1px 6px; border-radius:3px; margin-right:6px; letter-spacing:0.5px; }
+  .reds { border-top-color:#c6011f; } .reds h2 { color:#c6011f; }
+  .nfl { border-top-color:#fb4f14; } .nfl h2 { color:#c13d0c; }
+  .box { border-top-color:#e8a317; } .box h2 { color:#b87800; }
+  .sports { border-top-color:#1565c0; } .sports h2 { color:#1565c0; }
+  .deaths { border-top-color:#555; } .deaths h2 { color:#444; }
+  .history { border-top-color:#2e7d32; } .history h2 { color:#2e7d32; }
+  .news { border-top-color:#00838f; } .news h2 { color:#00838f; }
+  .cap { border-top-color:#6a1b9a; } .cap h2 { color:#6a1b9a; }
+  .tv { border-top-color:#ad1457; } .tv h2 { color:#ad1457; }
+  .arts { border-top-color:#4527a0; } .arts h2 { color:#4527a0; }
+  .founded { border-top-color:#00695c; } .founded h2 { color:#00695c; }
+  .gen { border-top-color:#37474f; } .gen h2 { color:#37474f; }
+  .music { border-top-color:#1db954; } .music h2 { color:#179443; }
+  .reds-rec { font-size:46px; font-weight:800; color:#c6011f; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-rec { font-size:46px; font-weight:800; color:#fb4f14; text-align:center; line-height:1; margin:6px 0 2px; }
+  .nfl-team { text-align:center; font-size:15px; font-weight:700; color:#1a1a2e; margin-bottom:2px; }
+  .nfl-sub { text-align:center; font-size:13px; color:#555; margin-bottom:10px; }
+  .bengals-box { background:#fff8f4; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; font-size:13px; margin-top:10px; }
+  .next-row { background:#fff6f0; border:1px solid #f7cdb4; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#a33a08; margin-top:10px; }
+  .today-row { background:#fff4f4; border:1px solid #f2c9c9; border-radius:8px; padding:9px 12px; text-align:center; font-size:13.5px; font-weight:600; color:#8a0f1c; }
+  .sub { border-top:1px dashed #ddd; margin-top:12px; padding-top:10px; }
+  .sub h3 { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#b87800; margin-bottom:6px; }
+  .song-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,0.12);gap:8px;}
+  .song-row:last-of-type{border-bottom:none;}
+  .song-info{flex:1;min-width:0;}
+  .song-title{font-weight:700;font-size:14px;color:#1a1a2e;}
+  .song-meta{font-size:12px;color:rgba(0,0,0,0.55);margin-top:1px;}
+  .song-links{display:flex;gap:6px;flex-shrink:0;}
+  .song-links a{text-decoration:none;font-size:11px;font-weight:700;padding:4px 9px;border-radius:4px;white-space:nowrap;}
+  .song-links a.spotify{background:#1db954;color:#fff;}
+  .song-links a.apple{background:#fa233b;color:#fff;}
+  @media print { body { background:#fff; } .card { break-inside:avoid; box-shadow:none; border:1px solid #ddd; } }
+  .top3 { border-top-color:#ef6c00; } .top3 h2 { color:#e65100; }
+  .top3 h4 { font-size:13px; margin:10px 0 3px; color:#1a1a2e; }
+  .top3 h4:first-child { margin-top:0; }
+  .top3 h4 .src { font-weight:400; font-size:11px; color:#888; }
+  .top3 ol { margin:0 0 4px 20px; font-size:13.5px; }
+  .top3 ol li { border-bottom:none; padding:2px 0; }
+</style>
+
+</head>
+<body>
+<header>
+  <div>
+    <h1>🎯 Trivia Night</h1>
+    <div class="date">Reference Sheet — Friday, January 1, 2027 (New Year's Day)</div>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px;">
+    <a href="https://delbraeth.github.io/TRIVIA/states" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">STATES</a>
+    <a href="https://delbraeth.github.io/TRIVIA/presidents" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">PRESIDENTS</a>
+    <a href="https://delbraeth.github.io/tribond/" target="_blank" style="color:#fff; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); padding:6px 12px; border-radius:6px; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:1px;">TRIBOND</a>
+    <div style="font-size: 24px;">🍺</div>
+  </div>
+</header>
+<!-- ARCHIVE-NAV -->
+<div style="background:rgba(0,0,0,0.35); padding:5px 24px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+  <span style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:rgba(255,255,255,0.4);">Archive</span>
+  <a href="./index.html" style="color:#fff; background:rgba(255,255,255,0.22); border:1px solid rgba(255,255,255,0.4); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:700; white-space:nowrap;">Today</a>
+  <a href="./thursday-trivia-2027-01-01.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Jan 1</a>
+  <a href="./thursday-trivia-2026-12-31.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 31</a>
+  <a href="./thursday-trivia-2026-12-30.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 30</a>
+  <a href="./thursday-trivia-2026-12-29.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 29</a>
+  <a href="./thursday-trivia-2026-12-28.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 28</a>
+  <a href="./thursday-trivia-2026-12-24.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 24</a>
+  <a href="./thursday-trivia-2026-12-23.html" style="color:rgba(255,255,255,0.75); background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:2px 9px; border-radius:4px; text-decoration:none; font-size:11px; font-weight:600; white-space:nowrap;">Dec 23</a>
+</div>
+
+<div class="wrap">
+<div class="grid">
+
+  <div class="card nfl">
+    <h2>🏈 NFL — Most Total Offense</h2>
+    <div class="body">
+      <div class="nfl-rec">403.3</div>
+      <div class="nfl-team">Detroit Lions — yards per game</div>
+      <div class="nfl-sub">6,050 total yards (1st) · 15 games played</div>
+      <ul>
+        <li><span class="tag">1</span><strong>Detroit Lions</strong> — 403.3/g &nbsp;<span style="color:#777;">(6,050 yds, 15 GP)</span></li>
+        <li><span class="tag">2</span><strong>Carolina Panthers</strong> — 395.5/g &nbsp;<span style="color:#777;">(5,933 yds, 15 GP)</span></li>
+        <li><span class="tag">3</span><strong>Buffalo Bills</strong> — 390.6/g &nbsp;<span style="color:#777;">(5,859 yds, 15 GP)</span></li>
+        <li><span class="tag">4</span><strong>San Francisco 49ers</strong> — 389.9/g &nbsp;<span style="color:#777;">(5,849 yds, 15 GP)</span></li>
+        <li><span class="tag">5</span><strong>Chicago Bears</strong> — 387.7/g &nbsp;<span style="color:#777;">(5,816 yds, 15 GP)</span></li>
+      </ul>
+      <div class="bengals-box">🐅 <strong>Bengals:</strong> 377.3 yards per game, <strong>6th</strong> in the NFL (up from 9th). 6,037 total yards, <strong>2nd</strong> (16 games, one more than everyone but Baltimore). Record: <strong>11–5, AFC North champions</strong> after last night's <strong>37–30 overtime win over the Ravens</strong>. Joe Burrow threw for 410 yards and 4 TDs, Ja'Marr Chase caught 12 for 185 yards and 3 TDs, and Andrei Iosivas caught the winning 8-yard TD in OT. It's Cincinnati's first division title and playoff berth since 2022.</div>
+      <div class="next-row">🏁 NEXT: Week 18 vs. Cleveland Browns (home) · Sat Jan 9 or Sun Jan 10 · time TBA (the NFL sets Week 18 times after this weekend)</div>
+      <p style="font-size:11px;color:#888;margin-top:8px;">Source: ESPN team-stats endpoint (own offense, splitId 0), pulled Friday morning. The Bengals' 456 yards last night moved them up; the other 30 teams finish Week 17 this weekend.</p>
+    </div>
+  </div>
+
+  <div class="card box">
+    <h2>🎬 Box Office — Holiday Week</h2>
+    <div class="body">
+      <p><span class="q">#1 <em>Avengers: Doomsday</em></span> (Marvel/Disney) made <span class="a">$19.1 million</span> on Wednesday, Dec 30, bringing it to <strong>$700.6M</strong> domestic and <strong>$1.68 billion</strong> worldwide in 13 days.</p>
+      <p>💡 <strong>Fun fact:</strong> <em>Doomsday</em> reached $700M domestic in 13 days, tying the record pace set earlier this year by <em>Spider-Man: Brand New Day</em>. It's already 2026's #2 domestic film, behind only that Spider-Man ($968M).</p>
+      <p><strong>#2</strong> <em>Jumanji: Open World</em>, $8.7M ($83.2M total) · <strong>#3</strong> <em>Dune: Part Three</em>, $8.25M ($181M) · <strong>#4</strong> <em>Angry Birds 3</em>, $3.05M ($26.1M) · <strong>#5</strong> <em>Werwulf</em>, $2.9M ($29.2M).</p>
+      <div class="sub">
+        <h3>Coming This Weekend (Jan 1–3)</h3>
+        <p>A quiet New Year's weekend, with one new wide release:</p>
+        <p><strong><em>Pendulum</em></strong> (Joseph Gordon-Levitt, Phoebe Dynevor, Norman Reedus). A psychological horror film about a new-age cult, opening today.</p>
+        <p><strong><em>Werwulf</em></strong> (Robert Eggers; Aaron Taylor-Johnson). A medieval werewolf horror film, in its second weekend.</p>
+        <p><strong><em>Mr. Irrelevant</em></strong> (David Corenswet). The true story of John Tuggle, the last pick of the 1983 NFL draft.</p>
+      </div>
+      <p style="font-size:11px;color:#888;margin-top:8px;">Daily figures from Deadline via Yahoo Entertainment (Dec 31).</p>
+    </div>
+  </div>
+
+  <div class="card sports">
+    <h2>🏆 Sports — Past 7 Days</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag" style="background:#fb4f14;">NFL</span>🏙️ <strong>Bengals 37, Ravens 30 (OT)</strong> clinched the AFC North. Baltimore led 30–23 in the fourth quarter before Burrow tied it with a 5-yard TD to Chase at 3:00, and a late Jacoby Brissett fumble proved costly. Derrick Henry ran for 109 yards and 2 TDs in the loss. Week 17 continues this weekend, headlined by <strong>Lions at Bears</strong> for the NFC North. The 13–2 Bills are pushing first-year coach Joe Brady for Coach of the Year.</li>
+        <li><span class="tag" style="background:#6d4c41;">CFP</span><strong>Today's quarterfinals:</strong> No. 3 Notre Dame vs. No. 11 Iowa (Cotton, noon ET) · No. 1 Georgia vs. No. 8 BYU (Peach, 4 p.m.) · No. 5 Texas vs. No. 4 Wake Forest (<strong>Rose Bowl, 8 p.m.</strong>, still on despite the storm). No. 2 Utah beat No. 7 Miami 35–18 in the Fiesta Bowl on Tuesday.</li>
+        <li><span class="tag" style="background:#6d4c41;">Bowls</span>No. 21 Ole Miss beat No. 12 USC 35–24 (Las Vegas), No. 15 UCLA shut out SMU 30–0 (Sun), Nebraska edged No. 19 Florida 22–18 (ReliaQuest), and Auburn routed Louisville 61–17 (Gator). <strong>Missouri beat Baylor 31–28 in the Texas Bowl, where a brawl after a late onside kick got seven players ejected.</strong></li>
+        <li><span class="tag" style="background:#e00122;">NCAA</span>🏙️ <strong>UC (13–1)</strong> has won 11 straight and hosts Texas Tech Saturday at noon. Xavier (10–5) hosts Seton Hall Saturday at noon after an 85–83 loss at Georgetown. No. 13 Indiana (14–0) hosts No. 15 USC today.</li>
+        <li><span class="tag" style="background:#c9082a;">NBA</span>The <strong>Spurs (30–6)</strong> lead the West and have won 7 straight. The Lakers are 26–8. Phoenix beat the Knicks 121–102 on New Year's Eve, and Cleveland topped the Clippers 135–123. At the bottom, Milwaukee is 5–30 and Sacramento 4–28.</li>
+        <li><span class="tag" style="background:#111;">NHL</span><strong>Winter Classic:</strong> the Utah Mammoth beat Colorado 2–1 at Utah's Rice-Eccles Stadium (50,034 fans). Vincent Trocheck scored the winner with 44 seconds left. The Capitals beat Columbus 8–3, and at the World Juniors the U.S. and Canada both topped their groups.</li>
+        <li><span class="tag" style="background:#3d195b;">EPL</span>Leaders <strong>Arsenal won 2–1 at Fulham</strong>. Liverpool won 5–2 at Aston Villa, Chelsea beat Ipswich 4–0, and Man United beat Sunderland 2–0. Leeds vs. Everton today.</li>
+        <li><span class="tag" style="background:#2e7d32;">Golf</span>Bryson DeChambeau reached a bankruptcy settlement with LIV Golf that frees him from "any and all service" to the defunct league. Tiger Woods will use his career-money exemption in 2027.</li>
+        <li><span class="tag" style="background:#00a651;">Tennis</span>The Australian Open starts this month without No. 2 Jannik Sinner (knee surgery). Olympic doubles champion John Peers will retire after it.</li>
+        <li><span class="tag" style="background:#002d72;">MLB / MLS</span>The MLB lockout continues, and Manfred told Congress the league has lost money in seven years. Paul Skenes and Livvy Dunne are engaged. In MLS, the LA Galaxy fired GM Will Kuntz after an outside review.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card deaths">
+    <h2>🕯️ Notable Deaths — Past Week</h2>
+    <div class="body">
+      <ul>
+        <li><strong>Louie Pérez</strong>, 73 — drummer, guitarist and chief lyricist of <strong>Los Lobos</strong>; co-wrote "Will the Wolf Survive?" (Dec 31)</li>
+        <li><strong>Caroline Thompson</strong>, 70 — screenwriter of <em>Edward Scissorhands</em> and <em>The Nightmare Before Christmas</em> (Dec 29)</li>
+        <li><strong>Philomena Lee</strong>, 93 — Irish adoption-rights advocate; Judi Dench played her in <em>Philomena</em> (Dec 29)</li>
+        <li><strong>Sidney Kimmel</strong>, 98 — producer of <em>Hell or High Water</em> and <em>The Lincoln Lawyer</em>; founded Jones Apparel Group (Dec 29)</li>
+        <li><strong>Antonio Damasio</strong>, 82 — Portuguese neuroscientist, author of <em>Descartes' Error</em> (Dec 31)</li>
+        <li><strong>John Connolly</strong>, 86 — ex-FBI agent convicted for his role with Whitey Bulger; played by Joel Edgerton in <em>Black Mass</em> (Dec 30)</li>
+        <li><strong>Carmen Salvino</strong>, 93 — bowler and co-founder of the <strong>PBA</strong> (Dec 28)</li>
+        <li><strong>Terri White</strong>, 78 — Broadway actress and singer (<em>Nunsense</em>, <em>Chicago</em>) (Dec 28)</li>
+        <li><strong>Dave Pensado</strong>, 79 — Grammy-winning mix engineer (Mary J. Blige, Beyoncé) (Dec 28)</li>
+        <li><strong>Suki Ewers</strong>, 66 — keyboardist for <strong>Mazzy Star</strong> and Opal (Dec 27)</li>
+        <li><strong>Tatiana Tarasova</strong>, 79 — Hall of Fame figure skating coach (Dec 27)</li>
+        <li><strong>Annette Smith-Knight</strong>, 64 — Hall of Fame Texas Longhorns basketball star (Dec 27)</li>
+        <li><strong>Mitch Murray</strong>, 86 — songwriter of "How Do You Do It?" and "The Night Chicago Died" (Dec 26)</li>
+        <li><strong>Ernesto Colnago</strong>, 94 — founder of Colnago racing bicycles (Dec 26)</li>
+        <li><strong>Cardinal Justin Rigali</strong>, 91, former archbishop of Philadelphia, and <strong>Boots Southerland</strong>, 80, actor (<em>Yellowstone</em>, <em>Sicario</em>) (both Dec 25)</li>
+      </ul>
+      <p style="font-size:11px;color:#888;margin-top:8px;">Still being remembered: Clint Eastwood, 96, who died Dec 22.</p>
+    </div>
+  </div>
+
+  <div class="card history">
+    <h2>📜 This Day in History — January 1</h2>
+    <div class="body">
+      <ul>
+        <li><strong>1863</strong> — Lincoln's <strong>Emancipation Proclamation</strong> takes effect, declaring enslaved people in the Confederate states free.</li>
+        <li><strong>1892</strong> — <strong>Ellis Island</strong> opens. The first immigrant processed is <strong>Annie Moore</strong>, a 17-year-old from County Cork, Ireland, who was given a $10 gold piece.</li>
+        <li><strong>1902</strong> — The first <strong>Rose Bowl</strong> game (the "Tournament East–West" game): Michigan 49, Stanford 0. Stanford quit in the third quarter, and Pasadena held chariot races instead until football returned in 1916.</li>
+        <li><strong>1959</strong> — Dictator <strong>Fulgencio Batista flees Cuba</strong>, and Fidel Castro's revolution takes power.</li>
+        <li><strong>1999</strong> — The <strong>euro</strong> launches in 11 countries as an electronic currency; coins and notes follow in 2002.</li>
+        <li><strong>Born today:</strong> Paul Revere (1735), Betsy Ross (1752), J. Edgar Hoover (1895), J. D. Salinger (1919). <strong>Died:</strong> Hank Williams, 29, in 1953, in the back seat of his Cadillac on the way to a show in Canton, Ohio.</li>
+        <li>🎉 <strong>New Year's Day</strong> · <strong>National Bloody Mary Day</strong> · <strong>National Hangover Day</strong> · <strong>Polar Bear Plunge Day</strong> · <strong>Public Domain Day</strong> · <strong>World Day of Peace</strong> · last day of <strong>Kwanzaa</strong> (Imani, "faith")</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card news">
+    <h2>📰 Current Events</h2>
+    <div class="body">
+      <ul>
+        <li>🌹 <strong>The Rose Parade was postponed for the first time in its 138-year history</strong> as an atmospheric river soaks Southern California. Organizers are aiming for Jan 2. (It was canceled, not postponed, during WWII and COVID.) The Rose Bowl game is still on tonight.</li>
+        <li>🎆 <strong>New Year's Eve:</strong> the Times Square ball dropped on 2027, with Train, Bebe Rexha, Carly Rae Jepsen, Boyz II Men and Lainey Wilson on the Times Square webcast.</li>
+        <li>🇨🇺 The White House sent Congress a <strong>War Powers notice on the U.S. strikes on Cuba</strong>, whose government cut diplomatic ties after the Havana Harbor strike.</li>
+        <li>🚗 <strong>Trade:</strong> Trump raised tariffs on Canadian vehicles and parts from 25% to 35%, signed a law barring Chinese passenger cars from the U.S. market, and ended South Africa's and Rwanda's AGOA trade benefits effective today.</li>
+        <li>📚 <strong>Public Domain Day:</strong> works from 1931 entered the U.S. public domain today, including the films <em>Dracula</em>, <em>Frankenstein</em>, <em>City Lights</em> and <em>M</em>, Faulkner's <em>Sanctuary</em>, <em>The Joy of Cooking</em>, and the song "As Time Goes By."</li>
+        <li>🏥 <strong>Medicaid work requirements</strong> (80 hours a month for expansion adults aged 19–64) take effect today.</li>
+        <li>🏔️ An <strong>avalanche in Gurez, Kashmir</strong> killed at least 65 people. In Turkey, a tour bus plunged off a cliff in Erzurum, killing 23.</li>
+        <li>🇺🇦 Russia and Ukraine began a two-day swap of <strong>1,400 prisoners of war</strong>.</li>
+        <li>💻 South Korea's spy agency says <strong>North Korea stole a record ~$7 billion in crypto</strong> in 2026. Separately, Snap agreed to pay $350M to settle state claims that it harmed kids and teens.</li>
+        <li>⚖️ Panama sentenced ex-president <strong>Ricardo Martinelli</strong> in absentia to 10 years for money laundering in the Odebrecht case.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card top3">
+    <h2>🔟 Top 3 of the Top 10</h2>
+    <div class="body">
+      <h4>Most Rose Bowl wins <span class="src">— Rose Bowl records, through the 2026 game</span></h4>
+      <ol>
+        <li><strong>USC</strong> — 25 wins (34 appearances)</li>
+        <li><strong>Ohio State</strong> — 10 wins</li>
+        <li><strong>Michigan</strong> — 9 wins</li>
+      </ol>
+      <h4>Most-visited countries <span class="src">— UN Tourism, international arrivals in 2024</span></h4>
+      <ol>
+        <li><strong>France</strong> — 102.0 million</li>
+        <li><strong>Spain</strong> — 93.8 million</li>
+        <li><strong>United States</strong> — 72.4 million</li>
+      </ol>
+      <h4>Fastest land animals <span class="src">— top sprint speed</span></h4>
+      <ol>
+        <li><strong>Cheetah</strong> — about 110–120 km/h (~70 mph)</li>
+        <li><strong>Pronghorn</strong> — about 88.5 km/h (55 mph), and it can hold speed far longer than a cheetah</li>
+        <li><strong>Springbok</strong> — about 88 km/h (55 mph)</li>
+      </ol>
+      <h4>Billboard Hot 100 <span class="src">— chart dated Jan 2, 2027</span></h4>
+      <ol>
+        <li><strong>"All I Want for Christmas Is You"</strong> — Mariah Carey</li>
+        <li><strong>"Last Christmas"</strong> — Wham!</li>
+        <li><strong>"Rockin' Around the Christmas Tree"</strong> — Brenda Lee</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card cap">
+    <h2>🌍 Capitals</h2>
+    <div class="body">
+      <p><span class="q">Luxembourg</span> → <span class="a">Luxembourg City</span>. Luxembourg was one of the 11 countries that launched the euro on this day in 1999, and it's home to the EU's Court of Justice.</p>
+      <p><span class="q">Moldova</span> → <span class="a">Chișinău</span>, first recorded in 1436. Moldova lies between Romania and Ukraine.</p>
+      <p><span class="q">Sierra Leone</span> → <span class="a">Freetown</span>, founded in 1792 as a settlement for freed and formerly enslaved people, many of them Black Loyalists from Nova Scotia.</p>
+      <p><span class="q">Solomon Islands</span> → <span class="a">Honiara</span>, on Guadalcanal, scene of the 1942–43 WWII campaign. The city grew up around the former U.S. military base.</p>
+    </div>
+  </div>
+
+  <div class="card tv">
+    <h2>📺 Classic TV — Actors &amp; Roles</h2>
+    <div class="body">
+      <p><span class="q">Happy Days (1974–84): who played Arthur "Fonzie" Fonzarelli?</span><br><span class="a">Henry Winkler</span>. The Fonz's leather jacket is in the Smithsonian, and a 1977 water-ski episode gave us the phrase "jumping the shark."</p>
+      <p><span class="q">The Brady Bunch (1969–74): who played Alice Nelson, the housekeeper?</span><br><span class="a">Ann B. Davis</span>, who had already won two Emmys as Schultzy on <em>The Bob Cummings Show</em>.</p>
+      <p><span class="q">The Dukes of Hazzard (1979–85): who played Boss Jefferson Davis Hogg?</span><br><span class="a">Sorrell Booke</span>, a Columbia graduate trained at the Yale School of Drama.</p>
+      <p><span class="q">Gomer Pyle, U.S.M.C. (1964–69): who played the hollering Gunnery Sgt. Vince Carter?</span><br><span class="a">Frank Sutton</span>, opposite Jim Nabors's Gomer.</p>
+      <p><span class="q">Max Headroom (1987–88, ABC): who played both the stuttering digital host and reporter Edison Carter?</span><br><span class="a">Matt Frewer</span>. The "computer-generated" Max was actually Frewer in prosthetic makeup.</p>
+      <p><span class="q">Another World (1964–99): who won a 1991 Daytime Emmy playing twins Vicky Hudson and Marley Love?</span><br><span class="a">Anne Heche</span></p>
+    </div>
+  </div>
+
+  <div class="card arts">
+    <h2>🎨 Arts &amp; Literature</h2>
+    <div class="body">
+      <p><span class="q">Which 1931 Salvador Dalí painting of melting pocket watches entered the U.S. public domain today?</span><br><span class="a">The Persistence of Memory</span> (MoMA, New York)</p>
+      <p><span class="q">Born Jan 1, 1919, this reclusive author created narrator Holden Caulfield. Name him and the book.</span><br><span class="a">J. D. Salinger, The Catcher in the Rye</span> (1951)</p>
+      <p><span class="q">Which 1931 Herman Hupfeld song, also public domain as of today, did Sam play in <em>Casablanca</em>?</span><br><span class="a">"As Time Goes By"</span></p>
+      <p><span class="q">Which 2017 Nobel laureate wrote <em>The Remains of the Day</em>, narrated by the butler Stevens?</span><br><span class="a">Kazuo Ishiguro</span> (it won the 1989 Booker Prize)</p>
+      <p><span class="q">Which composer's Symphony No. 94 is nicknamed the "Surprise" for its sudden loud chord?</span><br><span class="a">Joseph Haydn</span></p>
+      <p><span class="q">Which Post-Impressionist painted Mont Sainte-Victoire dozens of times and was hailed by Picasso and Matisse as "the father of us all"?</span><br><span class="a">Paul Cézanne</span></p>
+    </div>
+  </div>
+
+  <div class="card founded">
+    <h2>🏭 Founded &amp; Invented</h2>
+    <div class="body">
+      <p><span class="q">Which Pasadena social club staged the first Tournament of Roses on Jan 1, 1890?</span><br><span class="a">The Valley Hunt Club</span>. Members decorated carriages with flowers to show off California's mild winter.</p>
+      <p><span class="q">For National Bloody Mary Day: which bartender claimed to have invented the Bloody Mary at Harry's New York Bar in Paris in the early 1920s?</span><br><span class="a">Fernand "Pete" Petiot</span></p>
+      <p><span class="q">Who founded the Coney Island Polar Bear Club in 1903, the oldest winter-swimming club in the U.S.?</span><br><span class="a">Bernarr Macfadden</span>, a physical-culture publisher</p>
+      <p><span class="q">Which 1931 cookbook did St. Louis widow Irma Rombauer self-publish in a first run of 3,000 copies?</span><br><span class="a">The Joy of Cooking</span> (the 1931 edition entered the public domain today)</p>
+      <p><span class="q">In what year did Walter P. Chrysler found the Chrysler Corporation?</span><br><span class="a">1925</span>, from the remains of the Maxwell Motor Company</p>
+      <p><span class="q">Which Buffalo-area engineer invented the implantable pacemaker after wiring in the wrong resistor by mistake?</span><br><span class="a">Wilson Greatbatch</span> (invented 1958; first implanted 1960)</p>
+    </div>
+  </div>
+
+  <div class="card gen">
+    <h2>🧩 General Trivia</h2>
+    <div class="body">
+      <ul>
+        <li><span class="tag">Sports</span>The Rose Bowl has been played outside Pasadena only twice: <strong>1942 in Durham, N.C.</strong> (Oregon State 20, Duke 16), moved for fear of a Japanese attack after Pearl Harbor, and <strong>2021 in Arlington, Texas</strong>, because of COVID.</li>
+        <li><span class="tag">Science</span>The medical term for a hangover is <strong>veisalgia</strong>, from the Norwegian <em>kveis</em> ("uneasiness after debauchery") and the Greek <em>algia</em> ("pain").</li>
+        <li><span class="tag">History</span>New Year's resolutions date back about <strong>4,000 years to the Babylonians</strong>, who promised their gods at the Akitu festival to repay debts and return borrowed items.</li>
+        <li><span class="tag">Culture</span><strong>Kwanzaa</strong> was created in 1966 by Maulana Karenga. It honors seven principles over seven days, ending today with <em>Imani</em> (faith).</li>
+        <li><span class="tag">Geography</span>Big Diomede (Russia) and Little Diomede (U.S.) are only about <strong>2.4 miles apart</strong>, but the International Date Line runs between them, so they're nicknamed "Tomorrow Island" and "Yesterday Island."</li>
+        <li><span class="tag">Money</span>The bridges and arches on euro banknotes are <strong>fictional</strong>, so no one country would be favored. The Dutch town of Spijkenisse later built real versions of all seven bridges.</li>
+        <li><span class="tag">Science</span><strong>Tardigrades</strong> ("water bears") survived direct exposure to the vacuum of space on a 2007 European satellite mission.</li>
+        <li><span class="tag">Nature</span>A tiger's stripes aren't only in its fur. They're on its <strong>skin</strong> too, and no two tigers have the same pattern.</li>
+        <li><span class="tag">Geography</span><strong>Lake Superior</strong> holds enough water to cover all of North and South America about a foot deep.</li>
+        <li><span class="tag">Hockey</span>The first NHL <strong>Winter Classic</strong> was on Jan 1, 2008, in Buffalo, where Sidney Crosby won it for Pittsburgh in a snowy shootout. Last night's edition in Salt Lake City was the 18th.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card music">
+    <h2>🎵 Song &amp; Artist (1990–2010)</h2>
+    <div class="body">
+      <div class="song-row"><div class="song-info"><div class="song-title">Achy Breaky Heart</div><div class="song-meta">Billy Ray Cyrus · 1992 · Some Gave All</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/2EoIt9vdgFRNW03u5IvFsQ" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/song/achy-breaky-heart/1440756026" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">The Sign</div><div class="song-meta">Ace of Base · 1993 · The Sign</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/3JXzEzQCYrblna7SCaegAm" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/song/the-sign-remastered/964223389" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Self Esteem</div><div class="song-meta">The Offspring · 1994 · Smash</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/1FkoVC85Ds3mFoK0fVqEqP" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/song/self-esteem/1485034811" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Gettin' Jiggy wit It</div><div class="song-meta">Will Smith · 1997 · Big Willie Style</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/0weAUscowxeqDtpCgtbpgp" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/song/gettin-jiggy-wit-it/161525098" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Man! I Feel Like a Woman!</div><div class="song-meta">Shania Twain · 1999 · Come On Over</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/2mqaYmF0XmV8egZB6jQOtN" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/song/man-i-feel-like-a-woman/1445668856" target="_blank">Apple</a></div></div>
+      <div class="song-row"><div class="song-info"><div class="song-title">Chasing Pavements</div><div class="song-meta">Adele · 2008 · 19</div></div><div class="song-links"><a class="spotify" href="https://open.spotify.com/track/0Z5ok0QLLttAKsujOZYOXf" target="_blank">Spotify</a><a class="apple" href="https://music.apple.com/us/song/chasing-pavements/1545382295" target="_blank">Apple</a></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
